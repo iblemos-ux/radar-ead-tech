@@ -8684,33 +8684,65 @@
       "tipo": "Técnico",
       "area": "Desenvolvimento de Sistemas",
       "edital": "Vestibular 2027/1 – Cursos Técnicos Subsequentes EaD (Edital 246/2026 segundo fonte secundária; número não visto em página oficial)",
-      "situacao": "INSCRIÇÕES ENCERRADAS",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
       "inscricaoInicio": "2026-11-23",
-      "inscricaoFim": "2026-11-30",
+      "inscricaoFim": "2027-01-20",
       "cargaHoraria": "NÃO INFORMADO (12 a 24 meses conforme o campus, fonte secundária)",
       "vagas": "1.000 (fonte secundária)",
       "mensalidade": "Gratuito (instituição federal; portal anuncia '5.970 vagas gratuitas')",
-      "taxa": "PENDENTE DE CONFIRMAÇÃO (fonte secundária cita taxa com possibilidade de isenção, valor não informado)",
+      "taxa": "R$ 10,00, com isenção para renda familiar per capita até 1,5 salário mínimo e ensino fundamental em escola pública (fonte secundária)",
       "certificado": "Diploma de técnico de nível médio (IFSULDEMINAS)",
-      "polos": "11 polos de apoio em MG (cidades NÃO INFORMADAS)",
-      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (polos de apoio em MG; restrição de residência não verificada)",
-      "atividadesPresenciais": "PENDENTE DE CONFIRMAÇÃO (fonte secundária diz 'totalmente a distância'; polos de apoio presencial em MG)",
+      "polos": "41 polos de apoio presencial em MG e SP, vinculados ao campus (fonte secundária; nenhum em PE)",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (polos só em MG e SP; restrição de residência não verificada)",
+      "atividadesPresenciais": "Avaliações presenciais nos polos de MG/SP valem 20% da nota das disciplinas (fonte secundária)",
       "aulasSincronas": "NÃO INFORMADO",
-      "provasPresenciais": "Sem prova de seleção (sorteio); avaliações do curso NÃO INFORMADAS",
-      "processoSeletivo": "Sorteio eletrônico; ao menos 50% das vagas para quem cursou o ensino fundamental em escola pública (fonte secundária)",
+      "provasPresenciais": "Sem prova de seleção (sorteio); avaliações presenciais nos polos equivalem a 20% da nota (fonte secundária)",
+      "processoSeletivo": "Sorteio eletrônico por campus; ao menos 50% das vagas para quem cursou o ensino fundamental em escola pública; inscrição confirmada com pagamento da taxa ou isenção (fonte secundária)",
       "viabilidade": "C",
       "linkEdital": "https://portal.ifsuldeminas.edu.br/index.php/institucional-geral/7730-vestibular-2027-1-cursos-tecnicos-subsequentes-ead-2",
       "linkInscricao": "https://inscricaovestibular.ifsuldeminas.edu.br/",
-      "dataVerificacao": "2026-12-01",
+      "dataVerificacao": "2026-12-05",
       "primeiraDeteccao": "2026-11-26",
-      "observacoes": "Oferta confirmada no portal oficial (página inicial: 'Inscrições abertas! São 5970 vagas gratuitas', 'Vestibular 2027/1 - Cursos Técnicos Subsequentes EAD', 'Inscrições até 30/11'; curso listado na página Técnico EaD). ATENÇÃO: prazo divergente — o portal oficial indica inscrições até 30/11/2026, enquanto o PEBSP cita 23/11/2026 a 20/01/2027 (isenção até 08/01/2027; lista final 01/02/2027). Registrado o prazo oficial mais curto. Início das aulas previsto 15/03/2027 (fonte secundária). Falta ler a notícia oficial do vestibular (https://portal.ifsuldeminas.edu.br/index.php/institucional-geral/7730-vestibular-2027-1-cursos-tecnicos-subsequentes-ead-2, erro do servidor na leitura automática) e o edital PDF para confirmar prazo, taxa, polos, encontros presenciais e residência. 26/11 (12h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); buscas não trouxeram fonte oficial alternativa. Pendência mantida. 26/11 (17h58): PEBSP (atualizado 25/11) mantém inscrições 23/11/2026 a 20/01/2027 e isenção até 08/01/2027; portal oficial e vestibular.ifsuldeminas.edu.br seguem sem leitura automática. Pendência mantida. 27/11 (06h58): nova tentativa de ler a notícia oficial do Vestibular 2027/1 EaD (link em linkEdital) e o edital PDF sem sucesso (acesso automático não autorizado nesta execução); prazo divergente 30/11 x 20/01 segue sem confirmação. Falta ler a página oficial do vestibular e o edital PDF. 28/11 (12h58): nova tentativa de ler a notícia oficial e o edital sem sucesso (leitura automática não autorizada); prazo divergente segue sem confirmação. 29/11 (06h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); pendência mantida. 01/12 (06h58): situação alterada para INSCRIÇÕES ENCERRADAS (prazo de inscrição terminou em 30/11/2026).",
+      "observacoes": "Oferta confirmada no portal oficial (página inicial: 'Inscrições abertas! São 5970 vagas gratuitas', 'Vestibular 2027/1 - Cursos Técnicos Subsequentes EAD', 'Inscrições até 30/11'; curso listado na página Técnico EaD). ATENÇÃO: prazo divergente — o portal oficial indica inscrições até 30/11/2026, enquanto o PEBSP cita 23/11/2026 a 20/01/2027 (isenção até 08/01/2027; lista final 01/02/2027). Registrado o prazo oficial mais curto. Início das aulas previsto 15/03/2027 (fonte secundária). Falta ler a notícia oficial do vestibular (https://portal.ifsuldeminas.edu.br/index.php/institucional-geral/7730-vestibular-2027-1-cursos-tecnicos-subsequentes-ead-2, erro do servidor na leitura automática) e o edital PDF para confirmar prazo, taxa, polos, encontros presenciais e residência. 26/11 (12h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); buscas não trouxeram fonte oficial alternativa. Pendência mantida. 26/11 (17h58): PEBSP (atualizado 25/11) mantém inscrições 23/11/2026 a 20/01/2027 e isenção até 08/01/2027; portal oficial e vestibular.ifsuldeminas.edu.br seguem sem leitura automática. Pendência mantida. 27/11 (06h58): nova tentativa de ler a notícia oficial do Vestibular 2027/1 EaD (link em linkEdital) e o edital PDF sem sucesso (acesso automático não autorizado nesta execução); prazo divergente 30/11 x 20/01 segue sem confirmação. Falta ler a página oficial do vestibular e o edital PDF. 28/11 (12h58): nova tentativa de ler a notícia oficial e o edital sem sucesso (leitura automática não autorizada); prazo divergente segue sem confirmação. 29/11 (06h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); pendência mantida. 01/12 (06h58): situação alterada para INSCRIÇÕES ENCERRADAS (prazo de inscrição terminou em 30/11/2026). 05/12 (12h58): REABERTO como AGUARDANDO CONFIRMAÇÃO OFICIAL. Três fontes secundárias independentes (PEBSP p=52790 de 26/11 e p=52995 de 01/12; Rádio Itatiaia de 24/11) citam o Edital 246/2026 com inscrições de 23/11/2026 a 20/01/2027 (17h59), pedido de isenção até 08/01/2027, pagamento da taxa de R$ 10 até 22/01/2027, lista preliminar 27/01/2027, sorteio eletrônico por campus e 41 polos de apoio presencial em MG e SP, com 20% da nota das disciplinas em avaliações presenciais nos polos. O banner 'Inscrições até 30/11' visto antes no portal oficial pode ter sido de outra etapa; a data registrada passou a 20/01/2027 até confirmação. Dados de fonte secundária; edital oficial não verificado (portal e PDF do IFSULDEMINAS sem leitura automática). Falta ler o Edital 246/2026 (portal.ifsuldeminas.edu.br, artigo 7715) e vestibular.ifsuldeminas.edu.br. Se as avaliações presenciais em polos de MG/SP se confirmarem, tende a D.",
       "fontes": [
         "https://portal.ifsuldeminas.edu.br/index.php",
         "https://portal.ifsuldeminas.edu.br/index.php/vestibular-proen/341-graduacoes-e-tecnicos-ead/5225-tecnico-ead",
         "https://portal.ifsuldeminas.edu.br/index.php/institucional-geral/7730-vestibular-2027-1-cursos-tecnicos-subsequentes-ead-2",
-        "https://www.pebsp.com/ifsuldeminas-abre-59-mil-vagas-em-12-cursos-tecnicos-ead/"
+        "https://www.pebsp.com/ifsuldeminas-abre-59-mil-vagas-em-12-cursos-tecnicos-ead/",
+        "https://www.pebsp.com/?p=52790",
+        "https://www.pebsp.com/?p=52995",
+        "https://www.itatiaia.com.br/suldeminas/ifsuldeminas-abre-5-970-vagas-em-12-cursos-tecnicos-gratuitos-ead/"
       ],
-      "marcos": []
+      "marcos": [
+        {
+          "evento": "Pedido de isenção da taxa",
+          "data": "2027-01-08"
+        },
+        {
+          "evento": "Pagamento da taxa",
+          "data": "2027-01-22"
+        },
+        {
+          "evento": "Lista preliminar",
+          "data": "2027-01-27"
+        },
+        {
+          "evento": "Resultado final",
+          "data": "2027-02-01"
+        },
+        {
+          "evento": "Sorteio eletrônico",
+          "data": "2027-02-02"
+        },
+        {
+          "evento": "Matrícula",
+          "data": "2027-02-03"
+        },
+        {
+          "evento": "Início das aulas",
+          "data": "2027-03-15"
+        }
+      ]
     },
     {
       "id": "ifsuldeminas-246-2026-informatica-muzambinho",
@@ -8720,33 +8752,61 @@
       "tipo": "Técnico",
       "area": "Informática",
       "edital": "Vestibular 2027/1 – Cursos Técnicos Subsequentes EaD (Edital 246/2026 segundo fonte secundária; número não visto em página oficial)",
-      "situacao": "INSCRIÇÕES ENCERRADAS",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
       "inscricaoInicio": "2026-11-23",
-      "inscricaoFim": "2026-11-30",
+      "inscricaoFim": "2027-01-20",
       "cargaHoraria": "NÃO INFORMADO (12 a 24 meses conforme o campus, fonte secundária)",
       "vagas": "300 (fonte secundária)",
       "mensalidade": "Gratuito (instituição federal; portal anuncia '5.970 vagas gratuitas')",
-      "taxa": "PENDENTE DE CONFIRMAÇÃO (fonte secundária cita taxa com possibilidade de isenção, valor não informado)",
+      "taxa": "R$ 10,00, com isenção para renda familiar per capita até 1,5 salário mínimo e ensino fundamental em escola pública (fonte secundária)",
       "certificado": "Diploma de técnico de nível médio (IFSULDEMINAS)",
-      "polos": "6 polos de apoio em MG (cidades NÃO INFORMADAS)",
-      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (polos de apoio em MG; restrição de residência não verificada)",
-      "atividadesPresenciais": "PENDENTE DE CONFIRMAÇÃO (fonte secundária diz 'totalmente a distância'; polos de apoio presencial em MG)",
+      "polos": "41 polos de apoio presencial em MG e SP, vinculados ao campus (fonte secundária; nenhum em PE)",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (polos só em MG e SP; restrição de residência não verificada)",
+      "atividadesPresenciais": "Avaliações presenciais nos polos de MG/SP valem 20% da nota das disciplinas (fonte secundária)",
       "aulasSincronas": "NÃO INFORMADO",
-      "provasPresenciais": "Sem prova de seleção (sorteio); avaliações do curso NÃO INFORMADAS",
-      "processoSeletivo": "Sorteio eletrônico; ao menos 50% das vagas para quem cursou o ensino fundamental em escola pública (fonte secundária)",
+      "provasPresenciais": "Sem prova de seleção (sorteio); avaliações presenciais nos polos equivalem a 20% da nota (fonte secundária)",
+      "processoSeletivo": "Sorteio eletrônico por campus; ao menos 50% das vagas para quem cursou o ensino fundamental em escola pública; inscrição confirmada com pagamento da taxa ou isenção (fonte secundária)",
       "viabilidade": "C",
       "linkEdital": "https://portal.ifsuldeminas.edu.br/index.php/institucional-geral/7730-vestibular-2027-1-cursos-tecnicos-subsequentes-ead-2",
       "linkInscricao": "https://inscricaovestibular.ifsuldeminas.edu.br/",
-      "dataVerificacao": "2026-12-01",
+      "dataVerificacao": "2026-12-05",
       "primeiraDeteccao": "2026-11-26",
-      "observacoes": "Oferta confirmada no portal oficial (página inicial: 'Inscrições abertas! São 5970 vagas gratuitas', 'Vestibular 2027/1 - Cursos Técnicos Subsequentes EAD', 'Inscrições até 30/11'; curso listado na página Técnico EaD). ATENÇÃO: prazo divergente — o portal oficial indica inscrições até 30/11/2026, enquanto o PEBSP cita 23/11/2026 a 20/01/2027 (isenção até 08/01/2027; lista final 01/02/2027). Registrado o prazo oficial mais curto. Início das aulas previsto conforme calendário do campus (fonte secundária). Falta ler a notícia oficial do vestibular (https://portal.ifsuldeminas.edu.br/index.php/institucional-geral/7730-vestibular-2027-1-cursos-tecnicos-subsequentes-ead-2, erro do servidor na leitura automática) e o edital PDF para confirmar prazo, taxa, polos, encontros presenciais e residência. 26/11 (12h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); buscas não trouxeram fonte oficial alternativa. Pendência mantida. 26/11 (17h58): PEBSP (atualizado 25/11) mantém inscrições 23/11/2026 a 20/01/2027 e isenção até 08/01/2027; portal oficial e vestibular.ifsuldeminas.edu.br seguem sem leitura automática. Pendência mantida. 27/11 (06h58): nova tentativa de ler a notícia oficial do Vestibular 2027/1 EaD (link em linkEdital) e o edital PDF sem sucesso (acesso automático não autorizado nesta execução); prazo divergente 30/11 x 20/01 segue sem confirmação. Falta ler a página oficial do vestibular e o edital PDF. 29/11 (06h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); pendência mantida. 01/12 (06h58): situação alterada para INSCRIÇÕES ENCERRADAS (prazo de inscrição terminou em 30/11/2026).",
+      "observacoes": "Oferta confirmada no portal oficial (página inicial: 'Inscrições abertas! São 5970 vagas gratuitas', 'Vestibular 2027/1 - Cursos Técnicos Subsequentes EAD', 'Inscrições até 30/11'; curso listado na página Técnico EaD). ATENÇÃO: prazo divergente — o portal oficial indica inscrições até 30/11/2026, enquanto o PEBSP cita 23/11/2026 a 20/01/2027 (isenção até 08/01/2027; lista final 01/02/2027). Registrado o prazo oficial mais curto. Início das aulas previsto conforme calendário do campus (fonte secundária). Falta ler a notícia oficial do vestibular (https://portal.ifsuldeminas.edu.br/index.php/institucional-geral/7730-vestibular-2027-1-cursos-tecnicos-subsequentes-ead-2, erro do servidor na leitura automática) e o edital PDF para confirmar prazo, taxa, polos, encontros presenciais e residência. 26/11 (12h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); buscas não trouxeram fonte oficial alternativa. Pendência mantida. 26/11 (17h58): PEBSP (atualizado 25/11) mantém inscrições 23/11/2026 a 20/01/2027 e isenção até 08/01/2027; portal oficial e vestibular.ifsuldeminas.edu.br seguem sem leitura automática. Pendência mantida. 27/11 (06h58): nova tentativa de ler a notícia oficial do Vestibular 2027/1 EaD (link em linkEdital) e o edital PDF sem sucesso (acesso automático não autorizado nesta execução); prazo divergente 30/11 x 20/01 segue sem confirmação. Falta ler a página oficial do vestibular e o edital PDF. 29/11 (06h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); pendência mantida. 01/12 (06h58): situação alterada para INSCRIÇÕES ENCERRADAS (prazo de inscrição terminou em 30/11/2026). 05/12 (12h58): REABERTO como AGUARDANDO CONFIRMAÇÃO OFICIAL. Três fontes secundárias independentes (PEBSP p=52790 de 26/11 e p=52995 de 01/12; Rádio Itatiaia de 24/11) citam o Edital 246/2026 com inscrições de 23/11/2026 a 20/01/2027 (17h59), pedido de isenção até 08/01/2027, pagamento da taxa de R$ 10 até 22/01/2027, lista preliminar 27/01/2027, sorteio eletrônico por campus e 41 polos de apoio presencial em MG e SP, com 20% da nota das disciplinas em avaliações presenciais nos polos. O banner 'Inscrições até 30/11' visto antes no portal oficial pode ter sido de outra etapa; a data registrada passou a 20/01/2027 até confirmação. Dados de fonte secundária; edital oficial não verificado (portal e PDF do IFSULDEMINAS sem leitura automática). Falta ler o Edital 246/2026 (portal.ifsuldeminas.edu.br, artigo 7715) e vestibular.ifsuldeminas.edu.br. Se as avaliações presenciais em polos de MG/SP se confirmarem, tende a D.",
       "fontes": [
         "https://portal.ifsuldeminas.edu.br/index.php",
         "https://portal.ifsuldeminas.edu.br/index.php/vestibular-proen/341-graduacoes-e-tecnicos-ead/5225-tecnico-ead",
         "https://portal.ifsuldeminas.edu.br/index.php/institucional-geral/7730-vestibular-2027-1-cursos-tecnicos-subsequentes-ead-2",
-        "https://www.pebsp.com/ifsuldeminas-abre-59-mil-vagas-em-12-cursos-tecnicos-ead/"
+        "https://www.pebsp.com/ifsuldeminas-abre-59-mil-vagas-em-12-cursos-tecnicos-ead/",
+        "https://www.pebsp.com/?p=52790",
+        "https://www.pebsp.com/?p=52995",
+        "https://www.itatiaia.com.br/suldeminas/ifsuldeminas-abre-5-970-vagas-em-12-cursos-tecnicos-gratuitos-ead/"
       ],
-      "marcos": []
+      "marcos": [
+        {
+          "evento": "Pedido de isenção da taxa",
+          "data": "2027-01-08"
+        },
+        {
+          "evento": "Pagamento da taxa",
+          "data": "2027-01-22"
+        },
+        {
+          "evento": "Lista preliminar",
+          "data": "2027-01-27"
+        },
+        {
+          "evento": "Resultado final",
+          "data": "2027-02-01"
+        },
+        {
+          "evento": "Sorteio eletrônico",
+          "data": "2027-02-10"
+        },
+        {
+          "evento": "Matrícula",
+          "data": "2027-02-15"
+        }
+      ]
     },
     {
       "id": "ifsuldeminas-246-2026-manutencao-suporte-informatica-machado",
@@ -8756,33 +8816,65 @@
       "tipo": "Técnico",
       "area": "Informática / Suporte",
       "edital": "Vestibular 2027/1 – Cursos Técnicos Subsequentes EaD (Edital 246/2026 segundo fonte secundária; número não visto em página oficial)",
-      "situacao": "INSCRIÇÕES ENCERRADAS",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
       "inscricaoInicio": "2026-11-23",
-      "inscricaoFim": "2026-11-30",
+      "inscricaoFim": "2027-01-20",
       "cargaHoraria": "NÃO INFORMADO (12 a 24 meses conforme o campus, fonte secundária)",
       "vagas": "400 (fonte secundária)",
       "mensalidade": "Gratuito (instituição federal; portal anuncia '5.970 vagas gratuitas')",
-      "taxa": "PENDENTE DE CONFIRMAÇÃO (fonte secundária cita taxa com possibilidade de isenção, valor não informado)",
+      "taxa": "R$ 10,00, com isenção para renda familiar per capita até 1,5 salário mínimo e ensino fundamental em escola pública (fonte secundária)",
       "certificado": "Diploma de técnico de nível médio (IFSULDEMINAS)",
-      "polos": "10 polos de apoio em MG (cidades NÃO INFORMADAS)",
-      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (polos de apoio em MG; restrição de residência não verificada)",
-      "atividadesPresenciais": "PENDENTE DE CONFIRMAÇÃO (fonte secundária diz 'totalmente a distância'; polos de apoio presencial em MG)",
+      "polos": "41 polos de apoio presencial em MG e SP, vinculados ao campus (fonte secundária; nenhum em PE)",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (polos só em MG e SP; restrição de residência não verificada)",
+      "atividadesPresenciais": "Avaliações presenciais nos polos de MG/SP valem 20% da nota das disciplinas (fonte secundária)",
       "aulasSincronas": "NÃO INFORMADO",
-      "provasPresenciais": "Sem prova de seleção (sorteio); avaliações do curso NÃO INFORMADAS",
-      "processoSeletivo": "Sorteio eletrônico; ao menos 50% das vagas para quem cursou o ensino fundamental em escola pública (fonte secundária)",
+      "provasPresenciais": "Sem prova de seleção (sorteio); avaliações presenciais nos polos equivalem a 20% da nota (fonte secundária)",
+      "processoSeletivo": "Sorteio eletrônico por campus; ao menos 50% das vagas para quem cursou o ensino fundamental em escola pública; inscrição confirmada com pagamento da taxa ou isenção (fonte secundária)",
       "viabilidade": "C",
       "linkEdital": "https://portal.ifsuldeminas.edu.br/index.php/institucional-geral/7730-vestibular-2027-1-cursos-tecnicos-subsequentes-ead-2",
       "linkInscricao": "https://inscricaovestibular.ifsuldeminas.edu.br/",
-      "dataVerificacao": "2026-12-01",
+      "dataVerificacao": "2026-12-05",
       "primeiraDeteccao": "2026-11-26",
-      "observacoes": "Oferta confirmada no portal oficial (página inicial: 'Inscrições abertas! São 5970 vagas gratuitas', 'Vestibular 2027/1 - Cursos Técnicos Subsequentes EAD', 'Inscrições até 30/11'; curso listado na página Técnico EaD). ATENÇÃO: prazo divergente — o portal oficial indica inscrições até 30/11/2026, enquanto o PEBSP cita 23/11/2026 a 20/01/2027 (isenção até 08/01/2027; lista final 01/02/2027). Registrado o prazo oficial mais curto. Início das aulas previsto 05/04/2027 (fonte secundária). Falta ler a notícia oficial do vestibular (https://portal.ifsuldeminas.edu.br/index.php/institucional-geral/7730-vestibular-2027-1-cursos-tecnicos-subsequentes-ead-2, erro do servidor na leitura automática) e o edital PDF para confirmar prazo, taxa, polos, encontros presenciais e residência. 26/11 (12h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); buscas não trouxeram fonte oficial alternativa. Pendência mantida. 26/11 (17h58): PEBSP (atualizado 25/11) mantém inscrições 23/11/2026 a 20/01/2027 e isenção até 08/01/2027; portal oficial e vestibular.ifsuldeminas.edu.br seguem sem leitura automática. Pendência mantida. 27/11 (06h58): nova tentativa de ler a notícia oficial do Vestibular 2027/1 EaD (link em linkEdital) e o edital PDF sem sucesso (acesso automático não autorizado nesta execução); prazo divergente 30/11 x 20/01 segue sem confirmação. Falta ler a página oficial do vestibular e o edital PDF. 29/11 (06h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); pendência mantida. 01/12 (06h58): situação alterada para INSCRIÇÕES ENCERRADAS (prazo de inscrição terminou em 30/11/2026).",
+      "observacoes": "Oferta confirmada no portal oficial (página inicial: 'Inscrições abertas! São 5970 vagas gratuitas', 'Vestibular 2027/1 - Cursos Técnicos Subsequentes EAD', 'Inscrições até 30/11'; curso listado na página Técnico EaD). ATENÇÃO: prazo divergente — o portal oficial indica inscrições até 30/11/2026, enquanto o PEBSP cita 23/11/2026 a 20/01/2027 (isenção até 08/01/2027; lista final 01/02/2027). Registrado o prazo oficial mais curto. Início das aulas previsto 05/04/2027 (fonte secundária). Falta ler a notícia oficial do vestibular (https://portal.ifsuldeminas.edu.br/index.php/institucional-geral/7730-vestibular-2027-1-cursos-tecnicos-subsequentes-ead-2, erro do servidor na leitura automática) e o edital PDF para confirmar prazo, taxa, polos, encontros presenciais e residência. 26/11 (12h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); buscas não trouxeram fonte oficial alternativa. Pendência mantida. 26/11 (17h58): PEBSP (atualizado 25/11) mantém inscrições 23/11/2026 a 20/01/2027 e isenção até 08/01/2027; portal oficial e vestibular.ifsuldeminas.edu.br seguem sem leitura automática. Pendência mantida. 27/11 (06h58): nova tentativa de ler a notícia oficial do Vestibular 2027/1 EaD (link em linkEdital) e o edital PDF sem sucesso (acesso automático não autorizado nesta execução); prazo divergente 30/11 x 20/01 segue sem confirmação. Falta ler a página oficial do vestibular e o edital PDF. 29/11 (06h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); pendência mantida. 01/12 (06h58): situação alterada para INSCRIÇÕES ENCERRADAS (prazo de inscrição terminou em 30/11/2026). 05/12 (12h58): REABERTO como AGUARDANDO CONFIRMAÇÃO OFICIAL. Três fontes secundárias independentes (PEBSP p=52790 de 26/11 e p=52995 de 01/12; Rádio Itatiaia de 24/11) citam o Edital 246/2026 com inscrições de 23/11/2026 a 20/01/2027 (17h59), pedido de isenção até 08/01/2027, pagamento da taxa de R$ 10 até 22/01/2027, lista preliminar 27/01/2027, sorteio eletrônico por campus e 41 polos de apoio presencial em MG e SP, com 20% da nota das disciplinas em avaliações presenciais nos polos. O banner 'Inscrições até 30/11' visto antes no portal oficial pode ter sido de outra etapa; a data registrada passou a 20/01/2027 até confirmação. Dados de fonte secundária; edital oficial não verificado (portal e PDF do IFSULDEMINAS sem leitura automática). Falta ler o Edital 246/2026 (portal.ifsuldeminas.edu.br, artigo 7715) e vestibular.ifsuldeminas.edu.br. Se as avaliações presenciais em polos de MG/SP se confirmarem, tende a D.",
       "fontes": [
         "https://portal.ifsuldeminas.edu.br/index.php",
         "https://portal.ifsuldeminas.edu.br/index.php/vestibular-proen/341-graduacoes-e-tecnicos-ead/5225-tecnico-ead",
         "https://portal.ifsuldeminas.edu.br/index.php/institucional-geral/7730-vestibular-2027-1-cursos-tecnicos-subsequentes-ead-2",
-        "https://www.pebsp.com/ifsuldeminas-abre-59-mil-vagas-em-12-cursos-tecnicos-ead/"
+        "https://www.pebsp.com/ifsuldeminas-abre-59-mil-vagas-em-12-cursos-tecnicos-ead/",
+        "https://www.pebsp.com/?p=52790",
+        "https://www.pebsp.com/?p=52995",
+        "https://www.itatiaia.com.br/suldeminas/ifsuldeminas-abre-5-970-vagas-em-12-cursos-tecnicos-gratuitos-ead/"
       ],
-      "marcos": []
+      "marcos": [
+        {
+          "evento": "Pedido de isenção da taxa",
+          "data": "2027-01-08"
+        },
+        {
+          "evento": "Pagamento da taxa",
+          "data": "2027-01-22"
+        },
+        {
+          "evento": "Lista preliminar",
+          "data": "2027-01-27"
+        },
+        {
+          "evento": "Resultado final",
+          "data": "2027-02-01"
+        },
+        {
+          "evento": "Sorteio eletrônico",
+          "data": "2027-02-10"
+        },
+        {
+          "evento": "Matrícula",
+          "data": "2027-02-15"
+        },
+        {
+          "evento": "Início das aulas",
+          "data": "2027-04-05"
+        }
+      ]
     },
     {
       "id": "ifnmg-teofilootoni-243-2026-inteligencia-artificial",
@@ -9245,7 +9337,7 @@
   "verificacoes": [
     {
       "data": "2026-12-05",
-      "resumo": "06h58 (portais N/NE; cerca de 15 itens de agregadores conferidos via busca, pois a leitura direta de páginas segue não autorizada): nenhuma oportunidade nova confirmada. Conferidos e fora do escopo ou já registrados: IFPE seleções EaD (editais 11, 16 e 22/2026 de anos/funções anteriores), IFCE ResTIC 61 Jogos (já registrado), IF Baiano técnicos EaD 2027 (já registrados), IFMA técnicos EaD (edição de maio), PEBSP USP/Esalq IA na Educação e IF Goiano especialização IA (já registrados), Ifes especialização IA 200 vagas (edição de 2025). UFRB Bacharelado em Sistemas de Informação EaD (Edital 041/2025, nov/2025) não registrado como referência: curso não confirmado em texto oficial legível (PDF bloqueado). Situação atualizada para encerrada: IF Baiano Santo Estêvão (2) e IFSULDEMINAS Poços 229/2026. Pendências C revisadas: IFS-Cepedi ResTIC 56, USP/FEA IA Generativa e IFNMG 243/2026 (2); mantidas em C (fontes oficiais sem leitura automática). Alertas de prazo enviados (1 e 3 dias).",
+      "resumo": "06h58 (portais N/NE; cerca de 15 itens de agregadores conferidos via busca, pois a leitura direta de páginas segue não autorizada): nenhuma oportunidade nova confirmada. Conferidos e fora do escopo ou já registrados: IFPE seleções EaD (editais 11, 16 e 22/2026 de anos/funções anteriores), IFCE ResTIC 61 Jogos (já registrado), IF Baiano técnicos EaD 2027 (já registrados), IFMA técnicos EaD (edição de maio), PEBSP USP/Esalq IA na Educação e IF Goiano especialização IA (já registrados), Ifes especialização IA 200 vagas (edição de 2025). UFRB Bacharelado em Sistemas de Informação EaD (Edital 041/2025, nov/2025) não registrado como referência: curso não confirmado em texto oficial legível (PDF bloqueado). Situação atualizada para encerrada: IF Baiano Santo Estêvão (2) e IFSULDEMINAS Poços 229/2026. Pendências C revisadas: IFS-Cepedi ResTIC 56, USP/FEA IA Generativa e IFNMG 243/2026 (2); mantidas em C (fontes oficiais sem leitura automática). Alertas de prazo enviados (1 e 3 dias). 12h58 (portais CO/SE; leitura direta só de páginas vindas de busca; cerca de 25 itens de agregadores conferidos, incluindo toda a página inicial do PEBSP): nenhuma oportunidade nova. Conferidos e fora do escopo: IFG Edital 22/2026 PROEX (FIC presencial Pronatec), IFG PROPPG 29/2026 (banco de especialistas), IFMG SJE 1201/2026 (especializações em educação/meio ambiente), IFES Cefor 102/2026 e UVA 65/2026 (especializações em educação), IFSC 23–26/DEING/2027 (gestão pública, educação), UEPA 168/2026, IFSULDEMINAS 229/2026 (gestão/educação), Avamec (5 formações sem TI). IFSULDEMINAS Edital 246/2026 (3 técnicos de TI EaD) reaberto como AGUARDANDO CONFIRMAÇÃO OFICIAL: três fontes secundárias citam inscrições até 20/01/2027 (antes registrado até 30/11). Pendências C revisadas: IFNMG 243/244/2026 (2) e USP/Esalq IA na Educação; mantidas (fontes oficiais sem leitura automática).",
       "novas": 0,
       "fontesConsultadas": [
         "https://selecoes.ead.ifpe.edu.br/",
@@ -9253,7 +9345,13 @@
         "https://www.pebsp.com/",
         "https://www.ufrb.edu.br/portal/",
         "https://www.ifs.edu.br/",
-        "https://www.ifnmg.edu.br/ead/editais-de-selecao-de-alunos"
+        "https://www.ifnmg.edu.br/ead/editais-de-selecao-de-alunos",
+        "https://www.pebsp.com/?p=52790",
+        "https://www.pebsp.com/?p=52995",
+        "https://www.itatiaia.com.br/suldeminas/ifsuldeminas-abre-5-970-vagas-em-12-cursos-tecnicos-gratuitos-ead/",
+        "https://www.ifg.edu.br/attachments/article/46758/Edital 22 - 2026 - 3 retificacao.pdf",
+        "https://www.pebsp.com/?p=52928",
+        "https://www.pebsp.com/?p=52782"
       ]
     },
     {
@@ -10754,5 +10852,5 @@
       "resumo": "16 oportunidades no acervo. Carga inicial: 6 (3 graduações UFMS, 2 técnicos IF Baiano, 1 curso livre EV.G). Madrugada: +8, entre elas Sistemas para Internet EaD do IFRN (até 25/10, B) e técnicos IF Baiano em Catu (até 20/11), Valença, Guanambi (D) e Itaberaba; +1 Técnico em Informática IF Baiano Santa Inês (até 16/10, C). 06h58: +1 Técnico em IA EaD do IFNMG (até 23/10), D por 20% de carga presencial em polos MG/GO. Pendentes de confirmação oficial: FIC IA IFSULDEMINAS e 'IA para Todos os Pernambucanos' (Secti-PE). 10h54 (sob demanda): +2. Técnico em Informática para Internet EaD do IFCE (até 23/10, C, possível 20% presencial no CE) e ADS EaD UAB do IF Goiano (até 27/10, seleção por ordem de inscrição), D por avaliações presenciais em polos de GO. 11h07 (sob demanda): nenhuma novidade. 12h58: +1 Tecnologia em Sistemas de Computação EaD (UFF/CEDERJ 2027/1, até 29/10), D por provas presenciais periódicas em polos do RJ. Conferidos também IF Sudeste MG 2027.1 (sem curso EaD de TI aberto) e Tecnologia em IA EaD do IFCE (inscrições encerradas em 08/10, encontros presenciais no CE). 16h32: nenhuma novidade (sem publicações novas no domingo; conferidos IF Baiano Alagoinhas/Guanambi/Santa Inês, IF Sudeste MG EaD 2027.1, IFNMG, UEG, IFSertãoPE e UFRPE). 17h: incluído como referência o ADS EaD/UAB do IFSertãoPE (Edital 94/2026, polos em PE), encerrado em 01/08/2026. Registros de referência (encerrados): IFCE Tecnologia em IA EaD (Edital 5/2026, até 08/10) e UEG Desenvolvimento de Sistemas para Internet EaD (vestibular 2025/2). 17h15: escopo ampliado para especializações em dados e IA. +2: Especialização em Análise de Dados e IA da UFMA (até 13/10, D por exigência de residência no MA) e, como referência, Especialização em IA do IFMG Formiga (encerrada em 30/09, 100% EaD, viabilidade A). 17h24 (sob demanda, foco em especializações e Hora Brasil): +4 registros de referência (encerrados): Especialização em Análise Estratégica de Dados do IFMG Formiga (100% EaD, até 23/02/2026, A), Especialização em Ciência de Dados EaD do IFSP Campinas/UAB (até 17/05/2026, C, polos em SP), Especialização em IA EaD do IFES São Mateus (até 19/12/2025, C, provável residência no ES) e extensão 'IA-1: Conceitos e Prompts' da UFPB (até 30/08/2026, C). Descartadas por serem presenciais: Especialização em IA Aplicada do IFG Anápolis (até 25/10), IA na Educação do IFRS Erechim e Ciência de Dados do IFRN Natal-Central. FIC Fundamentos de IA do IFSULDEMINAS Inconfidentes (turma 3, até 18/10) segue pendente: portal oficial inacessível. 17h58: nenhuma oportunidade nova aberta; +2 registros de referência (encerrados em 02/10/2026): técnicos subsequentes EaD em Informática/Redes do IF Baiano Xique-Xique (Edital 08/2026) e Governador Mangabeira (Edital 11/2026)."
     }
   ],
-  "ultimaExecucao": "2026-12-05T06:58:00-03:00"
+  "ultimaExecucao": "2026-12-05T12:58:00-03:00"
 }
