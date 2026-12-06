@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-05",
+  "atualizadoEm": "2026-12-06",
   "oportunidades": [
     {
       "id": "see-pe-etepac-ead-2027-1-desenvolvimento-sistemas",
@@ -2276,7 +2276,7 @@
       "vagas": "NÃO INFORMADO",
       "mensalidade": "Gratuito",
       "taxa": "Sem taxa",
-      "dataVerificacao": "2026-11-02",
+      "dataVerificacao": "2026-12-06",
       "primeiraDeteccao": "2026-10-17",
       "marcos": [
         {
@@ -2291,7 +2291,7 @@
       "estado": "MS",
       "tipo": "Livre",
       "area": "Inteligência Artificial",
-      "situacao": "INSCRIÇÕES ABERTAS",
+      "situacao": "INSCRIÇÕES ENCERRADAS",
       "inscricaoInicio": "",
       "inscricaoFim": "2026-12-05",
       "cargaHoraria": "30 h",
@@ -2305,7 +2305,7 @@
       "viabilidade": "A",
       "linkEdital": "https://www.ifms.edu.br/noticias/2026/confira-lista-de-cursos-livres-disponiveis",
       "linkInscricao": "https://cursoslivres.ifms.edu.br/index.php",
-      "observacoes": "02/11 (06h58): oferta CONFIRMADA em fonte oficial (notícia do IFMS de 03/09/2026 e página dos Cursos Livres); viabilidade C→A. Inscrições até 05/12/2026 e conclusão até 17/12/2026, sem o que o certificado não é emitido. Há prazo mínimo de inscrição antes da emissão do certificado (4 a 12 dias, conforme o curso). Turmas semestrais: janeiro a junho e julho a dezembro.",
+      "observacoes": "02/11 (06h58): oferta CONFIRMADA em fonte oficial (notícia do IFMS de 03/09/2026 e página dos Cursos Livres); viabilidade C→A. Inscrições até 05/12/2026 e conclusão até 17/12/2026, sem o que o certificado não é emitido. Há prazo mínimo de inscrição antes da emissão do certificado (4 a 12 dias, conforme o curso). Turmas semestrais: janeiro a junho e julho a dezembro. 06/12 (06h58): situação atualizada para encerrada (prazo de inscrição terminou em 05/12/2026).",
       "fontes": [
         "https://www.ifms.edu.br/noticias/2026/confira-lista-de-cursos-livres-disponiveis",
         "https://cursoslivres.ifms.edu.br/index.php"
@@ -2315,7 +2315,7 @@
       "vagas": "NÃO INFORMADO",
       "mensalidade": "Gratuito",
       "taxa": "Sem taxa",
-      "dataVerificacao": "2026-11-02",
+      "dataVerificacao": "2026-12-06",
       "primeiraDeteccao": "2026-10-17",
       "marcos": [
         {
@@ -2330,7 +2330,7 @@
       "estado": "MS",
       "tipo": "Livre",
       "area": "Ciência de Dados",
-      "situacao": "INSCRIÇÕES ABERTAS",
+      "situacao": "INSCRIÇÕES ENCERRADAS",
       "inscricaoInicio": "",
       "inscricaoFim": "2026-12-05",
       "cargaHoraria": "45 h",
@@ -2344,7 +2344,7 @@
       "viabilidade": "A",
       "linkEdital": "https://www.ifms.edu.br/noticias/2026/confira-lista-de-cursos-livres-disponiveis",
       "linkInscricao": "https://cursoslivres.ifms.edu.br/index.php",
-      "observacoes": "02/11 (06h58): oferta CONFIRMADA em fonte oficial (notícia do IFMS de 03/09/2026 e página dos Cursos Livres); viabilidade C→A. Inscrições até 05/12/2026 e conclusão até 17/12/2026, sem o que o certificado não é emitido. Há prazo mínimo de inscrição antes da emissão do certificado (4 a 12 dias, conforme o curso). Turmas semestrais: janeiro a junho e julho a dezembro.",
+      "observacoes": "02/11 (06h58): oferta CONFIRMADA em fonte oficial (notícia do IFMS de 03/09/2026 e página dos Cursos Livres); viabilidade C→A. Inscrições até 05/12/2026 e conclusão até 17/12/2026, sem o que o certificado não é emitido. Há prazo mínimo de inscrição antes da emissão do certificado (4 a 12 dias, conforme o curso). Turmas semestrais: janeiro a junho e julho a dezembro. 06/12 (06h58): situação atualizada para encerrada (prazo de inscrição terminou em 05/12/2026).",
       "fontes": [
         "https://www.ifms.edu.br/noticias/2026/confira-lista-de-cursos-livres-disponiveis",
         "https://cursoslivres.ifms.edu.br/index.php"
@@ -5221,8 +5221,8 @@
         "https://www.ifms.edu.br/noticias/2026/confira-lista-de-cursos-livres-disponiveis",
         "https://cursoslivres.ifms.edu.br/index.php"
       ],
-      "observacoes": "Listado na notícia oficial do IFMS de 03/09/2026. Inscrições até 05/12/2026 e conclusão até 17/12/2026. Curso sem tutoria, no ritmo do cursista. O conteúdo pode pressupor uso de placa Arduino ou software próprio: confira a descrição do curso na plataforma.",
-      "situacao": "INSCRIÇÕES ABERTAS",
+      "observacoes": "Listado na notícia oficial do IFMS de 03/09/2026. Inscrições até 05/12/2026 e conclusão até 17/12/2026. Curso sem tutoria, no ritmo do cursista. O conteúdo pode pressupor uso de placa Arduino ou software próprio: confira a descrição do curso na plataforma. 06/12 (06h58): situação atualizada para encerrada (prazo de inscrição terminou em 05/12/2026).",
+      "situacao": "INSCRIÇÕES ENCERRADAS",
       "certificado": "Certificado gratuito emitido pelo próprio cursista na plataforma: exige concluir até 17/12/2026 e 60% de aproveitamento (nota mínima 6,0, duas tentativas)",
       "polos": "Não se aplica (plataforma on-line)",
       "pePodeParticipar": "Sim. Página oficial dos Cursos Livres: \"não é preciso ser aluno do IFMS\"; basta criar conta na plataforma",
@@ -5233,7 +5233,7 @@
       "viabilidade": "A",
       "linkEdital": "https://www.ifms.edu.br/noticias/2026/confira-lista-de-cursos-livres-disponiveis",
       "linkInscricao": "https://cursoslivres.ifms.edu.br/index.php",
-      "dataVerificacao": "2026-11-02",
+      "dataVerificacao": "2026-12-06",
       "marcos": [
         {
           "evento": "Prazo final para concluir o curso",
@@ -5260,8 +5260,8 @@
         "https://www.ifms.edu.br/noticias/2026/confira-lista-de-cursos-livres-disponiveis",
         "https://cursoslivres.ifms.edu.br/index.php"
       ],
-      "observacoes": "Listado na notícia oficial do IFMS de 03/09/2026. Inscrições até 05/12/2026 e conclusão até 17/12/2026. Curso sem tutoria, no ritmo do cursista. O conteúdo pode pressupor uso de placa Arduino ou software próprio: confira a descrição do curso na plataforma.",
-      "situacao": "INSCRIÇÕES ABERTAS",
+      "observacoes": "Listado na notícia oficial do IFMS de 03/09/2026. Inscrições até 05/12/2026 e conclusão até 17/12/2026. Curso sem tutoria, no ritmo do cursista. O conteúdo pode pressupor uso de placa Arduino ou software próprio: confira a descrição do curso na plataforma. 06/12 (06h58): situação atualizada para encerrada (prazo de inscrição terminou em 05/12/2026).",
+      "situacao": "INSCRIÇÕES ENCERRADAS",
       "certificado": "Certificado gratuito emitido pelo próprio cursista na plataforma: exige concluir até 17/12/2026 e 60% de aproveitamento (nota mínima 6,0, duas tentativas)",
       "polos": "Não se aplica (plataforma on-line)",
       "pePodeParticipar": "Sim. Página oficial dos Cursos Livres: \"não é preciso ser aluno do IFMS\"; basta criar conta na plataforma",
@@ -5272,7 +5272,7 @@
       "viabilidade": "A",
       "linkEdital": "https://www.ifms.edu.br/noticias/2026/confira-lista-de-cursos-livres-disponiveis",
       "linkInscricao": "https://cursoslivres.ifms.edu.br/index.php",
-      "dataVerificacao": "2026-11-02",
+      "dataVerificacao": "2026-12-06",
       "marcos": [
         {
           "evento": "Prazo final para concluir o curso",
@@ -5299,8 +5299,8 @@
         "https://www.ifms.edu.br/noticias/2026/confira-lista-de-cursos-livres-disponiveis",
         "https://cursoslivres.ifms.edu.br/index.php"
       ],
-      "observacoes": "Listado na notícia oficial do IFMS de 03/09/2026. Inscrições até 05/12/2026 e conclusão até 17/12/2026. Curso sem tutoria, no ritmo do cursista.",
-      "situacao": "INSCRIÇÕES ABERTAS",
+      "observacoes": "Listado na notícia oficial do IFMS de 03/09/2026. Inscrições até 05/12/2026 e conclusão até 17/12/2026. Curso sem tutoria, no ritmo do cursista. 06/12 (06h58): situação atualizada para encerrada (prazo de inscrição terminou em 05/12/2026).",
+      "situacao": "INSCRIÇÕES ENCERRADAS",
       "certificado": "Certificado gratuito emitido pelo próprio cursista na plataforma: exige concluir até 17/12/2026 e 60% de aproveitamento (nota mínima 6,0, duas tentativas)",
       "polos": "Não se aplica (plataforma on-line)",
       "pePodeParticipar": "Sim. Página oficial dos Cursos Livres: \"não é preciso ser aluno do IFMS\"; basta criar conta na plataforma",
@@ -5311,7 +5311,7 @@
       "viabilidade": "A",
       "linkEdital": "https://www.ifms.edu.br/noticias/2026/confira-lista-de-cursos-livres-disponiveis",
       "linkInscricao": "https://cursoslivres.ifms.edu.br/index.php",
-      "dataVerificacao": "2026-11-02",
+      "dataVerificacao": "2026-12-06",
       "marcos": [
         {
           "evento": "Prazo final para concluir o curso",
@@ -8271,7 +8271,7 @@
       "vagas": "NÃO INFORMADO",
       "mensalidade": "Gratuito",
       "taxa": "Sem taxa",
-      "dataVerificacao": "2026-11-19",
+      "dataVerificacao": "2026-12-06",
       "primeiraDeteccao": "2026-11-19",
       "marcos": [
         {
@@ -8286,7 +8286,7 @@
       "estado": "MS",
       "tipo": "Livre",
       "area": "Programação / Robótica",
-      "situacao": "INSCRIÇÕES ABERTAS",
+      "situacao": "INSCRIÇÕES ENCERRADAS",
       "inscricaoInicio": "",
       "inscricaoFim": "2026-12-05",
       "cargaHoraria": "20 h",
@@ -8300,7 +8300,7 @@
       "viabilidade": "A",
       "linkEdital": "https://www.ifms.edu.br/noticias/2026/confira-lista-de-cursos-livres-disponiveis",
       "linkInscricao": "https://cursoslivres.ifms.edu.br/curso.php?id=550",
-      "observacoes": "Curso livre do IFMS (lista oficial de 2026/2); identificado a partir do Hora Brasil (19/11/2026) e confirmado na notícia oficial do IFMS. Inscrições até 05/12/2026 e conclusão até 17/12/2026 para emitir o certificado.",
+      "observacoes": "Curso livre do IFMS (lista oficial de 2026/2); identificado a partir do Hora Brasil (19/11/2026) e confirmado na notícia oficial do IFMS. Inscrições até 05/12/2026 e conclusão até 17/12/2026 para emitir o certificado. 06/12 (06h58): situação atualizada para encerrada (prazo de inscrição terminou em 05/12/2026).",
       "fontes": [
         "https://www.ifms.edu.br/noticias/2026/confira-lista-de-cursos-livres-disponiveis",
         "https://cursoslivres.ifms.edu.br/curso.php?id=550",
@@ -8452,7 +8452,7 @@
       ]
     },
     {
-      "dataVerificacao": "2026-11-25",
+      "dataVerificacao": "2026-12-06",
       "primeiraDeteccao": "2026-11-19",
       "id": "ifbaiano-urucuca-15-2026-informatica",
       "curso": "Técnico em Informática (subsequente EaD)",
@@ -8478,7 +8478,7 @@
       "viabilidade": "C",
       "linkEdital": "https://www.ifbaiano.edu.br/unidades/urucuca/files/2026/11/Edital.pdf",
       "linkInscricao": "https://ingresso.ifbaiano.edu.br/concursos/subsequentes-ead-polos-ibirataia-gandu-urucuca-2027/",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: ingresso.ifbaiano.edu.br e ifbaiano.edu.br bloqueiam leitura automática (robots); títulos das páginas oficiais aparecem na busca. Edital nº 15/2026 do Campus Uruçuca (diferente do 11/2026 já registrado), polos Ibirataia e Gandu; turno diverge na fonte (noturno/diurno) e matrícula citada como 15 a 19/01/2027, antes do resultado final — inconsistência a esclarecer. Falta ler https://www.ifbaiano.edu.br/unidades/urucuca/files/2026/11/Edital.pdf. Tende a D (encontros presenciais no polo na BA). 25/11 (06h59): nova tentativa de leitura do edital oficial sem sucesso (acesso automático não autorizado); pendência mantida.",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: ingresso.ifbaiano.edu.br e ifbaiano.edu.br bloqueiam leitura automática (robots); títulos das páginas oficiais aparecem na busca. Edital nº 15/2026 do Campus Uruçuca (diferente do 11/2026 já registrado), polos Ibirataia e Gandu; turno diverge na fonte (noturno/diurno) e matrícula citada como 15 a 19/01/2027, antes do resultado final — inconsistência a esclarecer. Falta ler https://www.ifbaiano.edu.br/unidades/urucuca/files/2026/11/Edital.pdf. Tende a D (encontros presenciais no polo na BA). 25/11 (06h59): nova tentativa de leitura do edital oficial sem sucesso (acesso automático não autorizado); pendência mantida. 06/12 (06h58): nova tentativa de leitura da fonte oficial sem sucesso (pedido de acesso automático não respondido); pendência mantida.",
       "fontes": [
         "https://www.f5cariri.com.br/2026/11/instituto-federal-abre-440-vagas.html",
         "https://www.ifbaiano.edu.br/unidades/urucuca/2026/11/16/if-baiano-abre-440-vagas-em-cursos-tecnicos-ead-nos-polos-de-ibirataia-e-gandu/"
@@ -8499,7 +8499,7 @@
       ]
     },
     {
-      "dataVerificacao": "2026-11-25",
+      "dataVerificacao": "2026-12-06",
       "primeiraDeteccao": "2026-11-19",
       "id": "ifbaiano-urucuca-15-2026-redes",
       "curso": "Técnico em Redes de Computadores (subsequente EaD)",
@@ -8525,7 +8525,7 @@
       "viabilidade": "C",
       "linkEdital": "https://www.ifbaiano.edu.br/unidades/urucuca/files/2026/11/Edital.pdf",
       "linkInscricao": "https://ingresso.ifbaiano.edu.br/concursos/subsequentes-ead-polos-ibirataia-gandu-urucuca-2027/",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: ingresso.ifbaiano.edu.br e ifbaiano.edu.br bloqueiam leitura automática (robots); títulos das páginas oficiais aparecem na busca. Edital nº 15/2026 do Campus Uruçuca (diferente do 11/2026 já registrado), polos Ibirataia e Gandu; turno diverge na fonte (noturno/diurno) e matrícula citada como 15 a 19/01/2027, antes do resultado final — inconsistência a esclarecer. Falta ler https://www.ifbaiano.edu.br/unidades/urucuca/files/2026/11/Edital.pdf. Tende a D (encontros presenciais no polo na BA). 25/11 (06h59): nova tentativa de leitura do edital oficial sem sucesso (acesso automático não autorizado); pendência mantida.",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: ingresso.ifbaiano.edu.br e ifbaiano.edu.br bloqueiam leitura automática (robots); títulos das páginas oficiais aparecem na busca. Edital nº 15/2026 do Campus Uruçuca (diferente do 11/2026 já registrado), polos Ibirataia e Gandu; turno diverge na fonte (noturno/diurno) e matrícula citada como 15 a 19/01/2027, antes do resultado final — inconsistência a esclarecer. Falta ler https://www.ifbaiano.edu.br/unidades/urucuca/files/2026/11/Edital.pdf. Tende a D (encontros presenciais no polo na BA). 25/11 (06h59): nova tentativa de leitura do edital oficial sem sucesso (acesso automático não autorizado); pendência mantida. 06/12 (06h58): nova tentativa de leitura da fonte oficial sem sucesso (pedido de acesso automático não respondido); pendência mantida.",
       "fontes": [
         "https://www.f5cariri.com.br/2026/11/instituto-federal-abre-440-vagas.html",
         "https://www.ifbaiano.edu.br/unidades/urucuca/2026/11/16/if-baiano-abre-440-vagas-em-cursos-tecnicos-ead-nos-polos-de-ibirataia-e-gandu/"
@@ -8901,9 +8901,9 @@
       "viabilidade": "C",
       "linkEdital": "https://documento.ifnmg.edu.br/action.php?kt_path_info=ktcore.actions.document.view&fDocumentId=86052",
       "linkInscricao": "https://www.ifnmg.edu.br/ead/editais-de-selecao-de-alunos",
-      "dataVerificacao": "2026-12-05",
+      "dataVerificacao": "2026-12-06",
       "primeiraDeteccao": "2026-11-26",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: páginas e documento do IFNMG não puderam ser lidos automaticamente. Tende a D (presença semanal em polo de MG). Cronograma da fonte: resultado preliminar 15/12, final 17/12, edital de matrícula 18/12/2026. 26/11 (12h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); buscas não trouxeram fonte oficial alternativa. Pendência mantida. 26/11 (17h58): páginas oficiais seguem sem leitura automática; pendência mantida. 27/11 (12h58): PEBSP (27/11) informa que o Edital 244/2026 retifica o 243/2026; inscrições on-line e gratuitas de 27/11 a 08/12/2026 (itens 6.8 e 6.18, segundo a fonte); 'momentos presenciais intensivos semanais, obrigatórios para estudos e avaliações' nos polos de MG. Portal e documento oficial do IFNMG seguem sem leitura automática (falta ler o Edital 244/2026 em ifnmg.edu.br/ead/editais-de-selecao-de-alunos). Se confirmado, passa a D. 27/11 (17h58): segunda matéria do PEBSP (670 vagas em 5 polos de MG) confirma os mesmos dados; edital oficial segue não lido. Pendência mantida. 28/11 (12h58): documento oficial do IFNMG (fDocumentId=86052) segue sem leitura automática; pendência mantida. 29/11 (06h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); pendência mantida. 30/11 (12h58): PEBSP (30/11) repete Edital 244/2026, inscrições até 08/12/2026 e encontros presenciais semanais obrigatórios nos polos de MG; páginas oficiais do IFNMG seguem sem leitura automática. Pendência mantida. 01/12 (06h58): nova tentativa de leitura da fonte oficial (link em linkEdital/linkInscricao) sem sucesso: acesso automático não autorizado nesta execução. Pendência mantida. 02/12 (06h58): nova busca por fonte oficial legível sem sucesso (páginas/PDFs oficiais sem leitura automática nesta execução). Pendência mantida. 03/12 (06h58): PEBSP (27/11, p=52862) detalha polos e vagas do Técnico em IA: Carlos Chagas (40), Itaipé (40), Nanuque (40) e Governador Valadares (50), 170 vagas, todos em MG, EaD semipresencial noturno; página oficial ifnmg.edu.br/ead/editais-de-selecao-de-alunos segue sem leitura automática. Pendência mantida (tende a D). 04/12 (06h58): PEBSP (27/11, p=52849) repete: Edital 244/2026 retifica o 243/2026, semipresencial noturno com momentos presenciais intensivos semanais nos polos de MG, inscrições até 08/12. Página oficial do IFNMG segue sem leitura automática; mantida em C (tende a D). 04/12 (12h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada); pendência mantida. 05/12 (06h58): nova tentativa de leitura da fonte oficial sem sucesso (leitura automática não autorizada); buscas não trouxeram fonte oficial alternativa. Pendência mantida.",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: páginas e documento do IFNMG não puderam ser lidos automaticamente. Tende a D (presença semanal em polo de MG). Cronograma da fonte: resultado preliminar 15/12, final 17/12, edital de matrícula 18/12/2026. 26/11 (12h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); buscas não trouxeram fonte oficial alternativa. Pendência mantida. 26/11 (17h58): páginas oficiais seguem sem leitura automática; pendência mantida. 27/11 (12h58): PEBSP (27/11) informa que o Edital 244/2026 retifica o 243/2026; inscrições on-line e gratuitas de 27/11 a 08/12/2026 (itens 6.8 e 6.18, segundo a fonte); 'momentos presenciais intensivos semanais, obrigatórios para estudos e avaliações' nos polos de MG. Portal e documento oficial do IFNMG seguem sem leitura automática (falta ler o Edital 244/2026 em ifnmg.edu.br/ead/editais-de-selecao-de-alunos). Se confirmado, passa a D. 27/11 (17h58): segunda matéria do PEBSP (670 vagas em 5 polos de MG) confirma os mesmos dados; edital oficial segue não lido. Pendência mantida. 28/11 (12h58): documento oficial do IFNMG (fDocumentId=86052) segue sem leitura automática; pendência mantida. 29/11 (06h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); pendência mantida. 30/11 (12h58): PEBSP (30/11) repete Edital 244/2026, inscrições até 08/12/2026 e encontros presenciais semanais obrigatórios nos polos de MG; páginas oficiais do IFNMG seguem sem leitura automática. Pendência mantida. 01/12 (06h58): nova tentativa de leitura da fonte oficial (link em linkEdital/linkInscricao) sem sucesso: acesso automático não autorizado nesta execução. Pendência mantida. 02/12 (06h58): nova busca por fonte oficial legível sem sucesso (páginas/PDFs oficiais sem leitura automática nesta execução). Pendência mantida. 03/12 (06h58): PEBSP (27/11, p=52862) detalha polos e vagas do Técnico em IA: Carlos Chagas (40), Itaipé (40), Nanuque (40) e Governador Valadares (50), 170 vagas, todos em MG, EaD semipresencial noturno; página oficial ifnmg.edu.br/ead/editais-de-selecao-de-alunos segue sem leitura automática. Pendência mantida (tende a D). 04/12 (06h58): PEBSP (27/11, p=52849) repete: Edital 244/2026 retifica o 243/2026, semipresencial noturno com momentos presenciais intensivos semanais nos polos de MG, inscrições até 08/12. Página oficial do IFNMG segue sem leitura automática; mantida em C (tende a D). 04/12 (12h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada); pendência mantida. 05/12 (06h58): nova tentativa de leitura da fonte oficial sem sucesso (leitura automática não autorizada); buscas não trouxeram fonte oficial alternativa. Pendência mantida. 06/12 (06h58): nova tentativa de leitura da fonte oficial sem sucesso (pedido de acesso automático não respondido); pendência mantida.",
       "fontes": [
         "https://www.f5cariri.com.br/2026/11/instituto-federal-abre-720-vagas-em.html",
         "https://www.pebsp.com/ifnmg-abre-selecao-para-curso-tecnico-em-inteligencia-artificial-ead/",
@@ -8946,9 +8946,9 @@
       "viabilidade": "C",
       "linkEdital": "https://documento.ifnmg.edu.br/action.php?kt_path_info=ktcore.actions.document.view&fDocumentId=86052",
       "linkInscricao": "https://www.ifnmg.edu.br/ead/editais-de-selecao-de-alunos",
-      "dataVerificacao": "2026-12-05",
+      "dataVerificacao": "2026-12-06",
       "primeiraDeteccao": "2026-11-26",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: páginas e documento do IFNMG não puderam ser lidos automaticamente. Tende a D (presença semanal em polo de MG). Cronograma da fonte: resultado preliminar 15/12, final 17/12, edital de matrícula 18/12/2026. 26/11 (12h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); buscas não trouxeram fonte oficial alternativa. Pendência mantida. 26/11 (17h58): páginas oficiais seguem sem leitura automática; pendência mantida. 27/11 (12h58): PEBSP (27/11) informa que o Edital 244/2026 retifica o 243/2026; inscrições on-line e gratuitas de 27/11 a 08/12/2026 (itens 6.8 e 6.18, segundo a fonte); 'momentos presenciais intensivos semanais, obrigatórios para estudos e avaliações' nos polos de MG. Portal e documento oficial do IFNMG seguem sem leitura automática (falta ler o Edital 244/2026 em ifnmg.edu.br/ead/editais-de-selecao-de-alunos). Se confirmado, passa a D. 27/11 (17h58): segunda matéria do PEBSP (670 vagas em 5 polos de MG) confirma os mesmos dados; edital oficial segue não lido. Pendência mantida. 29/11 (06h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); pendência mantida. 03/12 (06h58): página oficial do IFNMG segue sem leitura automática; pendência mantida. 04/12 (06h58): PEBSP (27/11, p=52849) repete: Edital 244/2026 retifica o 243/2026, semipresencial noturno com momentos presenciais intensivos semanais nos polos de MG, inscrições até 08/12. Página oficial do IFNMG segue sem leitura automática; mantida em C (tende a D). 04/12 (12h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada); pendência mantida. 05/12 (06h58): nova tentativa de leitura da fonte oficial sem sucesso (leitura automática não autorizada); buscas não trouxeram fonte oficial alternativa. Pendência mantida.",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: páginas e documento do IFNMG não puderam ser lidos automaticamente. Tende a D (presença semanal em polo de MG). Cronograma da fonte: resultado preliminar 15/12, final 17/12, edital de matrícula 18/12/2026. 26/11 (12h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); buscas não trouxeram fonte oficial alternativa. Pendência mantida. 26/11 (17h58): páginas oficiais seguem sem leitura automática; pendência mantida. 27/11 (12h58): PEBSP (27/11) informa que o Edital 244/2026 retifica o 243/2026; inscrições on-line e gratuitas de 27/11 a 08/12/2026 (itens 6.8 e 6.18, segundo a fonte); 'momentos presenciais intensivos semanais, obrigatórios para estudos e avaliações' nos polos de MG. Portal e documento oficial do IFNMG seguem sem leitura automática (falta ler o Edital 244/2026 em ifnmg.edu.br/ead/editais-de-selecao-de-alunos). Se confirmado, passa a D. 27/11 (17h58): segunda matéria do PEBSP (670 vagas em 5 polos de MG) confirma os mesmos dados; edital oficial segue não lido. Pendência mantida. 29/11 (06h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada nesta execução); pendência mantida. 03/12 (06h58): página oficial do IFNMG segue sem leitura automática; pendência mantida. 04/12 (06h58): PEBSP (27/11, p=52849) repete: Edital 244/2026 retifica o 243/2026, semipresencial noturno com momentos presenciais intensivos semanais nos polos de MG, inscrições até 08/12. Página oficial do IFNMG segue sem leitura automática; mantida em C (tende a D). 04/12 (12h58): nova tentativa de leitura das páginas oficiais sem sucesso (leitura automática não autorizada); pendência mantida. 05/12 (06h58): nova tentativa de leitura da fonte oficial sem sucesso (leitura automática não autorizada); buscas não trouxeram fonte oficial alternativa. Pendência mantida. 06/12 (06h58): nova tentativa de leitura da fonte oficial sem sucesso (pedido de acesso automático não respondido); pendência mantida.",
       "fontes": [
         "https://www.f5cariri.com.br/2026/11/instituto-federal-abre-720-vagas-em.html",
         "https://www.pebsp.com/ifnmg-abre-selecao-para-curso-tecnico-em-inteligencia-artificial-ead/",
@@ -9250,8 +9250,8 @@
       "viabilidade": "C",
       "linkEdital": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=110400209&cod_edicao=26001&numseqofeedi=1",
       "linkInscricao": "https://mbauspesalq.com/minicursos",
-      "dataVerificacao": "2026-12-04",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a página do curso no Apolo/USP e a página de minicursos do MBA USP/Esalq (links acima) não puderam ser lidas automaticamente em 30/11 (12h58). Curso de IA aplicada à educação, mais voltado a professores e gestores do que à formação técnica em computação. Atenção: o curso começaria em 01/12/2026, antes do fim da inscrição (09/12), o que precisa ser conferido no Apolo; falta confirmar carga horária, público-alvo e se as atividades ao vivo são obrigatórias ou ficam gravadas. 01/12 (06h58): nova tentativa de leitura da fonte oficial (link em linkEdital/linkInscricao) sem sucesso: acesso automático não autorizado nesta execução. Pendência mantida. 02/12 (06h58): nova busca por fonte oficial legível sem sucesso (páginas/PDFs oficiais sem leitura automática nesta execução). Pendência mantida. 03/12 (06h58): PEBSP (28/11, p=52902) confirma 8.000 vagas, inscrições até 09/12/2026, aulas de 01 a 14/12/2026, público-alvo docentes, coordenadores, diretores e gestores escolares e profissionais de tecnologias educacionais, sem exigência de graduação; página de inscrição do MBA USP/Esalq e Apolo seguem sem leitura automática. Pendência mantida. 04/12/2026 (17h58): PEBSP (28/11/2026) reitera inscrições até 09/12, aulas de 01/12 a 14/12 e link https://mbauspesalq.com/minicursos/ia-na-educacao-o-que-professores-e-gestores-precisam-saber-para-usar-avaliar-e-decidir; essa página e a do Apolo continuam sem leitura automática autorizada. Mantida em C.",
+      "dataVerificacao": "2026-12-06",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a página do curso no Apolo/USP e a página de minicursos do MBA USP/Esalq (links acima) não puderam ser lidas automaticamente em 30/11 (12h58). Curso de IA aplicada à educação, mais voltado a professores e gestores do que à formação técnica em computação. Atenção: o curso começaria em 01/12/2026, antes do fim da inscrição (09/12), o que precisa ser conferido no Apolo; falta confirmar carga horária, público-alvo e se as atividades ao vivo são obrigatórias ou ficam gravadas. 01/12 (06h58): nova tentativa de leitura da fonte oficial (link em linkEdital/linkInscricao) sem sucesso: acesso automático não autorizado nesta execução. Pendência mantida. 02/12 (06h58): nova busca por fonte oficial legível sem sucesso (páginas/PDFs oficiais sem leitura automática nesta execução). Pendência mantida. 03/12 (06h58): PEBSP (28/11, p=52902) confirma 8.000 vagas, inscrições até 09/12/2026, aulas de 01 a 14/12/2026, público-alvo docentes, coordenadores, diretores e gestores escolares e profissionais de tecnologias educacionais, sem exigência de graduação; página de inscrição do MBA USP/Esalq e Apolo seguem sem leitura automática. Pendência mantida. 04/12/2026 (17h58): PEBSP (28/11/2026) reitera inscrições até 09/12, aulas de 01/12 a 14/12 e link https://mbauspesalq.com/minicursos/ia-na-educacao-o-que-professores-e-gestores-precisam-saber-para-usar-avaliar-e-decidir; essa página e a do Apolo continuam sem leitura automática autorizada. Mantida em C. 06/12 (06h58): nova tentativa de leitura da fonte oficial sem sucesso (pedido de acesso automático não respondido); pendência mantida.",
       "fontes": [
         "https://www.pebsp.com/ia-na-educacao-usp-abre-8-mil-vagas-gratuitas-e-online/",
         "https://www.pebsp.com/?p=52902"
@@ -9335,6 +9335,21 @@
     }
   ],
   "verificacoes": [
+    {
+      "data": "2026-12-06",
+      "resumo": "06h58 (portais N/NE; cerca de 20 itens de agregadores conferidos via busca, leitura direta de páginas não autorizada): nenhuma oportunidade nova. Conferidos e já registrados ou encerrados: IFRN Sistemas para Internet EaD 2027 (Edital 55/2026, encerrado em 25/10), IFRN técnicos EaD 2027 (90 vagas, encerrado, sem TI confirmado), IFPE 2027.1 (Edital 41/2026, já registrado), UFPE CIn/CRIAR cursos de extensão (já registrados), IF Goiano especialização IA e IFC técnico (já registrados), IF Baiano técnicos EaD 2027 e IFMS técnicos semipresenciais (já registrados). Situação atualizada para encerrada: 6 cursos livres do IFMS (prazo 05/12). Pendências C revisadas: IF Baiano Uruçuca (2), IFNMG 243/2026 (2) e USP/Esalq IA na Educação; mantidas (fontes oficiais sem leitura automática). Alerta de prazo: USP/Esalq IA na Educação (3 dias, aguardando confirmação oficial).",
+      "novas": 0,
+      "fontesConsultadas": [
+        "https://www.pebsp.com/",
+        "https://portal.ifrn.edu.br/campus/reitoria/processo-seletivos-estude-no-ifrn/sistemas-para-internet/",
+        "https://portaln10.com.br/educacao/cursos-bolsas/ifrn-50-vagas-sistemas-internet-ead-2027-353116/",
+        "https://www.pebsp.com/ifrn-encerra-inscricoes-com-90-vagas-para-cursos-tecnicos-ead-nesta-segunda/",
+        "https://www.diariodepernambuco.com.br/vida-urbana/2026/10/11726574-ifpe-abre-mais-de-45-mil-vagas-para-2027-inscricoes-estao-abertas.html",
+        "https://criar.cin.ufpe.br/publications/Edital%20Curso%20Deep%20Learning%20na%20pr%C3%A1tica_%20do%20Treinamento%20%C3%A0%20Performance.pdf",
+        "https://www.pebsp.com/?p=52997",
+        "https://www.pebsp.com/?p=52906"
+      ]
+    },
     {
       "data": "2026-12-05",
       "resumo": "06h58 (portais N/NE; cerca de 15 itens de agregadores conferidos via busca, pois a leitura direta de páginas segue não autorizada): nenhuma oportunidade nova confirmada. Conferidos e fora do escopo ou já registrados: IFPE seleções EaD (editais 11, 16 e 22/2026 de anos/funções anteriores), IFCE ResTIC 61 Jogos (já registrado), IF Baiano técnicos EaD 2027 (já registrados), IFMA técnicos EaD (edição de maio), PEBSP USP/Esalq IA na Educação e IF Goiano especialização IA (já registrados), Ifes especialização IA 200 vagas (edição de 2025). UFRB Bacharelado em Sistemas de Informação EaD (Edital 041/2025, nov/2025) não registrado como referência: curso não confirmado em texto oficial legível (PDF bloqueado). Situação atualizada para encerrada: IF Baiano Santo Estêvão (2) e IFSULDEMINAS Poços 229/2026. Pendências C revisadas: IFS-Cepedi ResTIC 56, USP/FEA IA Generativa e IFNMG 243/2026 (2); mantidas em C (fontes oficiais sem leitura automática). Alertas de prazo enviados (1 e 3 dias). 12h58 (portais CO/SE; leitura direta só de páginas vindas de busca; cerca de 25 itens de agregadores conferidos, incluindo toda a página inicial do PEBSP): nenhuma oportunidade nova. Conferidos e fora do escopo: IFG Edital 22/2026 PROEX (FIC presencial Pronatec), IFG PROPPG 29/2026 (banco de especialistas), IFMG SJE 1201/2026 (especializações em educação/meio ambiente), IFES Cefor 102/2026 e UVA 65/2026 (especializações em educação), IFSC 23–26/DEING/2027 (gestão pública, educação), UEPA 168/2026, IFSULDEMINAS 229/2026 (gestão/educação), Avamec (5 formações sem TI). IFSULDEMINAS Edital 246/2026 (3 técnicos de TI EaD) reaberto como AGUARDANDO CONFIRMAÇÃO OFICIAL: três fontes secundárias citam inscrições até 20/01/2027 (antes registrado até 30/11). Pendências C revisadas: IFNMG 243/244/2026 (2) e USP/Esalq IA na Educação; mantidas (fontes oficiais sem leitura automática). 17h58 (portais Sul e programas nacionais; cerca de 20 itens de agregadores conferidos via busca, leitura direta da página inicial do PEBSP não autorizada): nenhuma oportunidade nova. Conferidos e fora do escopo ou já registrados: UFRGS Especialização em IA Avançada 2026 (paga, R$ 19.200), IFSC técnicos e graduações 2027.1 (presenciais; ordem de inscrição 07/12 a 12/01 sem curso EaD de TI confirmado), USP cursos para educação (presenciais em SP ou só professores da rede pública), USP/UFERSA IA na Educação Básica (encerrado, só professores), IFSULDEMINAS 229/2026 Informática na Educação (já registrado), CEDERJ 2027.1 e IF Goiano (já registrados). Pendências C revisadas: IFNMG 243/2026 e USP/Esalq IA na Educação; mantidas (fontes oficiais sem leitura automática).",
@@ -10859,5 +10874,5 @@
       "resumo": "16 oportunidades no acervo. Carga inicial: 6 (3 graduações UFMS, 2 técnicos IF Baiano, 1 curso livre EV.G). Madrugada: +8, entre elas Sistemas para Internet EaD do IFRN (até 25/10, B) e técnicos IF Baiano em Catu (até 20/11), Valença, Guanambi (D) e Itaberaba; +1 Técnico em Informática IF Baiano Santa Inês (até 16/10, C). 06h58: +1 Técnico em IA EaD do IFNMG (até 23/10), D por 20% de carga presencial em polos MG/GO. Pendentes de confirmação oficial: FIC IA IFSULDEMINAS e 'IA para Todos os Pernambucanos' (Secti-PE). 10h54 (sob demanda): +2. Técnico em Informática para Internet EaD do IFCE (até 23/10, C, possível 20% presencial no CE) e ADS EaD UAB do IF Goiano (até 27/10, seleção por ordem de inscrição), D por avaliações presenciais em polos de GO. 11h07 (sob demanda): nenhuma novidade. 12h58: +1 Tecnologia em Sistemas de Computação EaD (UFF/CEDERJ 2027/1, até 29/10), D por provas presenciais periódicas em polos do RJ. Conferidos também IF Sudeste MG 2027.1 (sem curso EaD de TI aberto) e Tecnologia em IA EaD do IFCE (inscrições encerradas em 08/10, encontros presenciais no CE). 16h32: nenhuma novidade (sem publicações novas no domingo; conferidos IF Baiano Alagoinhas/Guanambi/Santa Inês, IF Sudeste MG EaD 2027.1, IFNMG, UEG, IFSertãoPE e UFRPE). 17h: incluído como referência o ADS EaD/UAB do IFSertãoPE (Edital 94/2026, polos em PE), encerrado em 01/08/2026. Registros de referência (encerrados): IFCE Tecnologia em IA EaD (Edital 5/2026, até 08/10) e UEG Desenvolvimento de Sistemas para Internet EaD (vestibular 2025/2). 17h15: escopo ampliado para especializações em dados e IA. +2: Especialização em Análise de Dados e IA da UFMA (até 13/10, D por exigência de residência no MA) e, como referência, Especialização em IA do IFMG Formiga (encerrada em 30/09, 100% EaD, viabilidade A). 17h24 (sob demanda, foco em especializações e Hora Brasil): +4 registros de referência (encerrados): Especialização em Análise Estratégica de Dados do IFMG Formiga (100% EaD, até 23/02/2026, A), Especialização em Ciência de Dados EaD do IFSP Campinas/UAB (até 17/05/2026, C, polos em SP), Especialização em IA EaD do IFES São Mateus (até 19/12/2025, C, provável residência no ES) e extensão 'IA-1: Conceitos e Prompts' da UFPB (até 30/08/2026, C). Descartadas por serem presenciais: Especialização em IA Aplicada do IFG Anápolis (até 25/10), IA na Educação do IFRS Erechim e Ciência de Dados do IFRN Natal-Central. FIC Fundamentos de IA do IFSULDEMINAS Inconfidentes (turma 3, até 18/10) segue pendente: portal oficial inacessível. 17h58: nenhuma oportunidade nova aberta; +2 registros de referência (encerrados em 02/10/2026): técnicos subsequentes EaD em Informática/Redes do IF Baiano Xique-Xique (Edital 08/2026) e Governador Mangabeira (Edital 11/2026)."
     }
   ],
-  "ultimaExecucao": "2026-12-05T17:58:00-03:00"
+  "ultimaExecucao": "2026-12-06T06:58:00-03:00"
 }
