@@ -9358,19 +9358,20 @@
       "taxa": "Sem taxa (fonte secundária)",
       "certificado": "Certificado de curso FIC do IFTO (fonte secundária)",
       "polos": "100% on-line (Moodle)",
-      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO: aberto a todo o Brasil, mas restrito a profissionais da educação das redes pública e privada, com comprovante de atuação na área e ensino médio completo (fonte secundária)",
+      "pePodeParticipar": "Não, salvo para profissionais da educação: público restrito a trabalhadores da educação das redes pública e privada, com comprovante de atuação na área (PEBSP e Hora Brasil, 09/12/2026)",
       "atividadesPresenciais": "Nenhuma citada (100% a distância, fonte secundária)",
       "aulasSincronas": "Há encontros síncronos à noite; obrigatoriedade NÃO INFORMADA",
       "provasPresenciais": "NÃO INFORMADO",
       "processoSeletivo": "PENDENTE DE CONFIRMAÇÃO (inscrição por formulário on-line)",
-      "viabilidade": "C",
+      "viabilidade": "D",
       "linkEdital": "https://portal.ifto.edu.br/noticias/ifto-oferece-curso-gratuito-e-100-on-line-sobre-inteligencia-artificial-na-educacao",
       "linkInscricao": "https://docs.google.com/forms/d/e/1FAIpQLSfeQbzrkF3YOyDMQF5x0XCUmen1Czc-JPgR8YAXhmc0J13few/viewform",
       "dataVerificacao": "2026-12-09",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a notícia oficial do IFTO (linkEdital) não pôde ser lida automaticamente nesta execução. Matéria do PEBSP de 08/12/2026 informa curso 100% a distância, gratuito, para profissionais da educação de todo o Brasil, com inscrições até 14/12/2026 por formulário. Público restrito a profissionais da educação com comprovação de atuação: quem não atua na educação não é elegível (tenderia a D). Falta ler a notícia oficial e eventual edital.",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a notícia oficial do IFTO (linkEdital) não pôde ser lida automaticamente nesta execução. Matéria do PEBSP de 08/12/2026 informa curso 100% a distância, gratuito, para profissionais da educação de todo o Brasil, com inscrições até 14/12/2026 por formulário. Público restrito a profissionais da educação com comprovação de atuação: quem não atua na educação não é elegível (tenderia a D). Falta ler a notícia oficial e eventual edital. 09/12 (12h58): segunda fonte secundária (Hora Brasil, 09/12) confirma restrição explícita a profissionais da educação → reclassificado C→D; notícia oficial do IFTO ainda não lida.",
       "fontes": [
         "https://www.pebsp.com/instituto-federal-oferece-curso-de-inteligencia-artificial-para-professores-de-todo-o-brasil/",
-        "https://portal.ifto.edu.br/noticias/ifto-oferece-curso-gratuito-e-100-on-line-sobre-inteligencia-artificial-na-educacao"
+        "https://portal.ifto.edu.br/noticias/ifto-oferece-curso-gratuito-e-100-on-line-sobre-inteligencia-artificial-na-educacao",
+        "https://www.horabrasil.com.br/2026/12/09/instituto-federal-oferece-curso-gratuito-online-de-inteligencia-artificial-com-certificado-de-280-horas"
       ],
       "primeiraDeteccao": "2026-12-09",
       "marcos": []
@@ -9389,10 +9390,10 @@
       "cargaHoraria": "2.400 h (1.200 h a distância, 480 h síncronas mediadas, 720 h presenciais); 6 a 9 semestres (fonte secundária)",
       "vagas": "276 remanescentes, ampla concorrência (Rondonópolis 67, Tangará da Serra 39, Pontes e Lacerda 31, Lucas do Rio Verde 30, Chapada dos Guimarães 26, Pontal do Araguaia 20, Sorriso 20, Guarantã do Norte 19, Primavera do Leste 15, Água Boa 10) (fonte secundária)",
       "mensalidade": "Gratuito (universidade federal)",
-      "taxa": "PENDENTE DE CONFIRMAÇÃO (há pedido de isenção em 9 e 10/12/2026, fonte secundária)",
+      "taxa": "R$ 90,00 por boleto até 06/01/2027; isenção total para renda familiar per capita até 1,5 salário mínimo e ensino médio em escola pública (ou bolsista integral), pedido em 09 e 10/12/2026 (fonte secundária)",
       "certificado": "Diploma de Bacharel em Ciência e Tecnologia (UFMT)",
       "polos": "10 polos em Mato Grosso (ver vagas)",
-      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (fonte secundária não cita restrição de residência; todos os polos ficam em MT)",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (fonte secundária: pode concorrer qualquer pessoa com ensino médio, escolhendo o polo; sem restrição de residência citada; todos os polos ficam em MT)",
       "atividadesPresenciais": "720 h presenciais em encontros à noite e nos fins de semana no polo em MT, deslocamento por conta do estudante; frequência mínima de 75% nas atividades presenciais e síncronas (fonte secundária)",
       "aulasSincronas": "Sim, 480 h síncronas mediadas, com frequência mínima de 75% (fonte secundária)",
       "provasPresenciais": "Sem prova de seleção; avaliações do curso NÃO INFORMADAS",
@@ -9401,7 +9402,7 @@
       "linkEdital": "https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes",
       "linkInscricao": "https://www.ufmt.br/ingressoead",
       "dataVerificacao": "2026-12-09",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a página oficial da Central de Ingresso EaD da UFMT (linkEdital) não pôde ser lida automaticamente nesta execução. Dados do PEBSP de 07/12/2026. Tende a D: 720 h de encontros presenciais em polos de Mato Grosso com frequência mínima de 75%. Curso de entrada (1º ciclo) dos bacharelados de 2º ciclo da FCT/UFMT em IA, Ciência de Dados e Engenharia de Software (ver registros ufmt-023-2026).",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a página oficial da Central de Ingresso EaD da UFMT (linkEdital) não pôde ser lida automaticamente nesta execução. Dados do PEBSP de 07/12/2026. Tende a D: 720 h de encontros presenciais em polos de Mato Grosso com frequência mínima de 75%. Curso de entrada (1º ciclo) dos bacharelados de 2º ciclo da FCT/UFMT em IA, Ciência de Dados e Engenharia de Software (ver registros ufmt-023-2026). 09/12 (12h58): taxa de R$ 90 e regras de isenção anotadas (PEBSP); página oficial do edital (https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes) não pôde ser lida automaticamente; tende a D pelas 720 h presenciais em MT.",
       "fontes": [
         "https://www.pebsp.com/ufmt-abre-276-vagas-para-bacharelado-em-ciencia-e-tecnologia-ead/",
         "https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes"
@@ -9413,6 +9414,10 @@
           "data": "2026-12-10"
         },
         {
+          "evento": "Pagamento da taxa",
+          "data": "2027-01-06"
+        },
+        {
           "evento": "Lista preliminar",
           "data": "2027-01-07"
         },
@@ -9421,13 +9426,80 @@
           "data": "2027-01-22"
         }
       ]
+    },
+    {
+      "mensalidade": "Gratuito",
+      "dataVerificacao": "2026-12-09",
+      "primeiraDeteccao": "2026-12-09",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "viabilidade": "C",
+      "marcos": [],
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "linkEdital": "",
+      "id": "ifsc-saojose-2026-ia-generativa-educacao",
+      "curso": "Inteligência Artificial Generativa Aplicada à Educação (curso livre on-line)",
+      "instituicao": "IFSC · Campus São José",
+      "estado": "SC",
+      "tipo": "Livre",
+      "area": "Inteligência Artificial Generativa (aplicada à educação)",
+      "edital": "NÃO INFORMADO — fonte secundária (Hora Brasil, 06/12/2026)",
+      "cargaHoraria": "24 h; turma ofertada até 20/02/2027 (fonte secundária)",
+      "vagas": "NÃO INFORMADO",
+      "taxa": "Sem taxa (fonte secundária)",
+      "certificado": "Certificado gratuito para aprovados (fonte secundária)",
+      "polos": "100% on-line (Moodle)",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (fonte secundária: voltado a professores, estudantes e gestores, mas aberto a qualquer interessado)",
+      "atividadesPresenciais": "Nenhuma citada (totalmente on-line, fonte secundária)",
+      "aulasSincronas": "Há webconferências síncronas; obrigatoriedade NÃO INFORMADA",
+      "provasPresenciais": "NÃO INFORMADO",
+      "processoSeletivo": "PENDENTE DE CONFIRMAÇÃO (inscrição por formulário on-line)",
+      "linkInscricao": "https://docs.google.com/forms/d/1LngyYVEqY5FUvgsaPJZB8P3yFkSeBbXIRLp3PLmTohg/viewform",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: não foi localizada página oficial do IFSC (portal do campus São José) com a oferta; o link de inscrição é um formulário Google citado pela matéria. Temas: fundamentos e história da IA, engenharia de prompt, ética e integridade. Prazo final de inscrição NÃO INFORMADO.",
+      "fontes": [
+        "https://www.horabrasil.com.br/2026/12/06/ifsc-recebe-inscricoes-para-cursos-gratuito-totalmente-online-e-com-certificado"
+      ]
+    },
+    {
+      "mensalidade": "Gratuito",
+      "dataVerificacao": "2026-12-09",
+      "primeiraDeteccao": "2026-12-09",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "viabilidade": "C",
+      "marcos": [],
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "linkEdital": "",
+      "id": "ifes-mooc-2026-fundamentos-ia-data-science",
+      "curso": "Fundamentos de Inteligência Artificial para Data Science (MOOC on-line)",
+      "instituicao": "Ifes · Cefor (plataforma MOOC)",
+      "estado": "ES",
+      "tipo": "Livre",
+      "area": "Inteligência Artificial / Ciência de Dados",
+      "edital": "NÃO INFORMADO (curso livre em fluxo contínuo) — fonte secundária (Hora Brasil, 04/12/2026)",
+      "cargaHoraria": "60 h (fonte secundária)",
+      "vagas": "NÃO INFORMADO",
+      "taxa": "Sem taxa (fonte secundária)",
+      "certificado": "Certificado gratuito com nota mínima de 60% (fonte secundária)",
+      "polos": "100% on-line (MOOC Ifes)",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (MOOC aberto; restrição não citada pela fonte secundária)",
+      "atividadesPresenciais": "Nenhuma citada (MOOC on-line)",
+      "aulasSincronas": "NÃO INFORMADO",
+      "provasPresenciais": "NÃO INFORMADO",
+      "processoSeletivo": "Inscrição livre na plataforma, segundo fonte secundária",
+      "linkInscricao": "https://mooc.cefor.ifes.edu.br/v/",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a plataforma MOOC do Ifes (linkInscricao) não pôde ser lida automaticamente, e a lista oficial de cursos MOOC do Anexo III do Edital Cefor 64/2025 não cita este título (cita 'IA: Machine Learning' e 'IA: Primeiros Passos', em produção). Segundo a fonte, as atividades da turma atual devem ser concluídas até 31/12/2026. A mesma matéria cita o MOOC 'Gemini Notebook: Primeiros Passos' (25 h), não registrado por ser de ferramenta.",
+      "fontes": [
+        "https://www.horabrasil.com.br/2026/12/04/cursos-gratuitos-online-de-inteligencia-artificial-com-certificado-para-comecar-2027",
+        "https://cefor.ifes.edu.br/images/stories/ANEXO_III_CURSOS_DISPONÍVEIS_NA_PLATAFORMA_MOOC_EDITAL_64.2025.pdf"
+      ]
     }
   ],
   "verificacoes": [
     {
       "data": "2026-12-09",
-      "resumo": "06h58 (portais Norte/Nordeste: buscas restritas em IFPE, IFSertãoPE, UFPE, UFRPE, UPE, IFCE, IFRN, IFPB, IFMA, IFPI, IFAL, IFS, IFBA, IF Baiano, IFPA, IFAM, IFRO, IFAC, IFAP, IFRR, IFTO, mais buscas temáticas; 22 itens de agregadores PEBSP dos últimos 7 dias conferidos na página inicial; Hora Brasil sem leitura autorizada): 2 novas, ambas aguardando confirmação oficial (portais não lidos): IFTO Paraíso FIC 'IA na Sala de Aula' (on-line, só profissionais da educação, até 14/12) e UFMT Bacharelado em Ciência e Tecnologia semipresencial, Edital 31/2026 (720 h presenciais em MT, até 06/01/2027). Conferidos e fora do escopo ou já registrados: IFSULDEMINAS 246/2026 (já registrado), SEE-PE/Etepac EaD 2027.1 (já registrado), MEC/UFPR esp. Primeira Infância, IFRR/UFAM especializações (educação/direito), UERN Adm. Pública e Auditoria, UnB UAB 2027 (Turismo/Libras), Fiocruz especializações (saúde), UFAL esp. IA Políticas Públicas (já registrada), IFPA esp. EaD na EPT (2025). Status: IFNMG Teófilo Otoni 243/2026 e USP/FEA IA Generativa encerradas; Etepac EaD 2027.1 em PRAZO ENCERRANDO (até 11/12). Pendências C revisadas (IF Baiano Ruy Barbosa, USP/Esalq): mantidas, leitura dos portais oficiais não autorizada nesta execução.",
-      "novas": 2,
+      "resumo": "06h58 (portais Norte/Nordeste: buscas restritas em IFPE, IFSertãoPE, UFPE, UFRPE, UPE, IFCE, IFRN, IFPB, IFMA, IFPI, IFAL, IFS, IFBA, IF Baiano, IFPA, IFAM, IFRO, IFAC, IFAP, IFRR, IFTO, mais buscas temáticas; 22 itens de agregadores PEBSP dos últimos 7 dias conferidos na página inicial; Hora Brasil sem leitura autorizada): 2 novas, ambas aguardando confirmação oficial (portais não lidos): IFTO Paraíso FIC 'IA na Sala de Aula' (on-line, só profissionais da educação, até 14/12) e UFMT Bacharelado em Ciência e Tecnologia semipresencial, Edital 31/2026 (720 h presenciais em MT, até 06/01/2027). Conferidos e fora do escopo ou já registrados: IFSULDEMINAS 246/2026 (já registrado), SEE-PE/Etepac EaD 2027.1 (já registrado), MEC/UFPR esp. Primeira Infância, IFRR/UFAM especializações (educação/direito), UERN Adm. Pública e Auditoria, UnB UAB 2027 (Turismo/Libras), Fiocruz especializações (saúde), UFAL esp. IA Políticas Públicas (já registrada), IFPA esp. EaD na EPT (2025). Status: IFNMG Teófilo Otoni 243/2026 e USP/FEA IA Generativa encerradas; Etepac EaD 2027.1 em PRAZO ENCERRANDO (até 11/12). Pendências C revisadas (IF Baiano Ruy Barbosa, USP/Esalq): mantidas, leitura dos portais oficiais não autorizada nesta execução. 12h58 (portais CO/SE: buscas em IFMG, IFNMG, IFB, IFES/Cefor, IFG, IF Goiano, IFMT, IFSP, IFRJ, IFMS, UFMT, UFMG, UFU, UFJF e buscas temáticas; 24 itens PEBSP dos últimos 7 dias e 9 itens Hora Brasil conferidos): 2 novas aguardando confirmação oficial (IFSC São José curso livre IA Generativa na Educação; Ifes MOOC Fundamentos de IA para Data Science). Conferidos e fora do escopo ou já registrados: IFSP Pres. Prudente FIC (direitos humanos, presencial), IF Goiano 14 mestrados/doutorados (sem TI), Ifes Cefor Edital 102/2026 (especializações em educação), IFMT Alta Floresta esp. Agronegócio, UFU esp. Ciência de Dados Aplicada (paga, R$ 599/mês), UFMG extensão Aprendizado de Máquina (paga, 2026), IFNMG Técnico IA 1631 e 243/244 (já registrados), IFB técnicos 2027/1 (já registrado). Pendências: IFTO Paraíso FIC IA reclassificado C→D (restrição a profissionais da educação confirmada por 2ª fonte secundária); UFMT 31/2026 com taxa R$ 90 anotada, segue C (página oficial não lida).",
+      "novas": 4,
       "fontesConsultadas": [
         "https://www.pebsp.com/",
         "https://www.pebsp.com/instituto-federal-oferece-curso-de-inteligencia-artificial-para-professores-de-todo-o-brasil/",
@@ -9439,7 +9511,13 @@
         "https://www.pebsp.com/secretaria-da-educacao-oferece-quase-9-mil-vagas-em-cursos-tecnicos-ead/",
         "https://www.pebsp.com/?p=52466",
         "https://www.pebsp.com/?p=52944",
-        "Buscas site: em domínios de IFs e universidades do Norte/Nordeste"
+        "Buscas site: em domínios de IFs e universidades do Norte/Nordeste",
+        "https://www.horabrasil.com.br/2026/12/06/ifsc-recebe-inscricoes-para-cursos-gratuito-totalmente-online-e-com-certificado",
+        "https://www.horabrasil.com.br/2026/12/04/cursos-gratuitos-online-de-inteligencia-artificial-com-certificado-para-comecar-2027",
+        "https://cefor.ifes.edu.br/index.php/processo-seletivo/alunos/17727-edital-unificado-n-102-2026-cursos-de-especializacao-do-cefor",
+        "https://comunica.ufu.br/noticias/2026/11/ufu-abre-inscricoes-para-pos-graduacao-em-ciencia-de-dados-aplicada",
+        "https://www.ifb.edu.br/estude-no-ifb/noticias/48842-ifb-lanca-edital-com-mais-de-2-mil-vagas-de-cursos-tecnicos-para-o-primeiro-semestre-de-2027",
+        "Buscas site: em domínios de IFs e universidades do Centro-Oeste e Sudeste"
       ]
     },
     {
@@ -11063,5 +11141,5 @@
       "resumo": "16 oportunidades no acervo. Carga inicial: 6 (3 graduações UFMS, 2 técnicos IF Baiano, 1 curso livre EV.G). Madrugada: +8, entre elas Sistemas para Internet EaD do IFRN (até 25/10, B) e técnicos IF Baiano em Catu (até 20/11), Valença, Guanambi (D) e Itaberaba; +1 Técnico em Informática IF Baiano Santa Inês (até 16/10, C). 06h58: +1 Técnico em IA EaD do IFNMG (até 23/10), D por 20% de carga presencial em polos MG/GO. Pendentes de confirmação oficial: FIC IA IFSULDEMINAS e 'IA para Todos os Pernambucanos' (Secti-PE). 10h54 (sob demanda): +2. Técnico em Informática para Internet EaD do IFCE (até 23/10, C, possível 20% presencial no CE) e ADS EaD UAB do IF Goiano (até 27/10, seleção por ordem de inscrição), D por avaliações presenciais em polos de GO. 11h07 (sob demanda): nenhuma novidade. 12h58: +1 Tecnologia em Sistemas de Computação EaD (UFF/CEDERJ 2027/1, até 29/10), D por provas presenciais periódicas em polos do RJ. Conferidos também IF Sudeste MG 2027.1 (sem curso EaD de TI aberto) e Tecnologia em IA EaD do IFCE (inscrições encerradas em 08/10, encontros presenciais no CE). 16h32: nenhuma novidade (sem publicações novas no domingo; conferidos IF Baiano Alagoinhas/Guanambi/Santa Inês, IF Sudeste MG EaD 2027.1, IFNMG, UEG, IFSertãoPE e UFRPE). 17h: incluído como referência o ADS EaD/UAB do IFSertãoPE (Edital 94/2026, polos em PE), encerrado em 01/08/2026. Registros de referência (encerrados): IFCE Tecnologia em IA EaD (Edital 5/2026, até 08/10) e UEG Desenvolvimento de Sistemas para Internet EaD (vestibular 2025/2). 17h15: escopo ampliado para especializações em dados e IA. +2: Especialização em Análise de Dados e IA da UFMA (até 13/10, D por exigência de residência no MA) e, como referência, Especialização em IA do IFMG Formiga (encerrada em 30/09, 100% EaD, viabilidade A). 17h24 (sob demanda, foco em especializações e Hora Brasil): +4 registros de referência (encerrados): Especialização em Análise Estratégica de Dados do IFMG Formiga (100% EaD, até 23/02/2026, A), Especialização em Ciência de Dados EaD do IFSP Campinas/UAB (até 17/05/2026, C, polos em SP), Especialização em IA EaD do IFES São Mateus (até 19/12/2025, C, provável residência no ES) e extensão 'IA-1: Conceitos e Prompts' da UFPB (até 30/08/2026, C). Descartadas por serem presenciais: Especialização em IA Aplicada do IFG Anápolis (até 25/10), IA na Educação do IFRS Erechim e Ciência de Dados do IFRN Natal-Central. FIC Fundamentos de IA do IFSULDEMINAS Inconfidentes (turma 3, até 18/10) segue pendente: portal oficial inacessível. 17h58: nenhuma oportunidade nova aberta; +2 registros de referência (encerrados em 02/10/2026): técnicos subsequentes EaD em Informática/Redes do IF Baiano Xique-Xique (Edital 08/2026) e Governador Mangabeira (Edital 11/2026)."
     }
   ],
-  "ultimaExecucao": "2026-12-09T06:58:00-03:00"
+  "ultimaExecucao": "2026-12-09T12:58:00-03:00"
 }
