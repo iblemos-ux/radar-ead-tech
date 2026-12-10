@@ -9366,8 +9366,8 @@
       "viabilidade": "D",
       "linkEdital": "https://portal.ifto.edu.br/noticias/ifto-oferece-curso-gratuito-e-100-on-line-sobre-inteligencia-artificial-na-educacao",
       "linkInscricao": "https://docs.google.com/forms/d/e/1FAIpQLSfeQbzrkF3YOyDMQF5x0XCUmen1Czc-JPgR8YAXhmc0J13few/viewform",
-      "dataVerificacao": "2026-12-09",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a notícia oficial do IFTO (linkEdital) não pôde ser lida automaticamente nesta execução. Matéria do PEBSP de 08/12/2026 informa curso 100% a distância, gratuito, para profissionais da educação de todo o Brasil, com inscrições até 14/12/2026 por formulário. Público restrito a profissionais da educação com comprovação de atuação: quem não atua na educação não é elegível (tenderia a D). Falta ler a notícia oficial e eventual edital. 09/12 (12h58): segunda fonte secundária (Hora Brasil, 09/12) confirma restrição explícita a profissionais da educação → reclassificado C→D; notícia oficial do IFTO ainda não lida.",
+      "dataVerificacao": "2026-12-10",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a notícia oficial do IFTO (linkEdital) não pôde ser lida automaticamente nesta execução. Matéria do PEBSP de 08/12/2026 informa curso 100% a distância, gratuito, para profissionais da educação de todo o Brasil, com inscrições até 14/12/2026 por formulário. Público restrito a profissionais da educação com comprovação de atuação: quem não atua na educação não é elegível (tenderia a D). Falta ler a notícia oficial e eventual edital. 09/12 (12h58): segunda fonte secundária (Hora Brasil, 09/12) confirma restrição explícita a profissionais da educação → reclassificado C→D; notícia oficial do IFTO ainda não lida. 10/12 (12h58): nova busca sem localizar edital oficial; notícia do IFTO segue sem leitura automática; mantido D (público restrito a profissionais da educação).",
       "fontes": [
         "https://www.pebsp.com/instituto-federal-oferece-curso-de-inteligencia-artificial-para-professores-de-todo-o-brasil/",
         "https://portal.ifto.edu.br/noticias/ifto-oferece-curso-gratuito-e-100-on-line-sobre-inteligencia-artificial-na-educacao",
@@ -9401,8 +9401,8 @@
       "viabilidade": "C",
       "linkEdital": "https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes",
       "linkInscricao": "https://www.ufmt.br/ingressoead",
-      "dataVerificacao": "2026-12-09",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a página oficial da Central de Ingresso EaD da UFMT (linkEdital) não pôde ser lida automaticamente nesta execução. Dados do PEBSP de 07/12/2026. Tende a D: 720 h de encontros presenciais em polos de Mato Grosso com frequência mínima de 75%. Curso de entrada (1º ciclo) dos bacharelados de 2º ciclo da FCT/UFMT em IA, Ciência de Dados e Engenharia de Software (ver registros ufmt-023-2026). 09/12 (12h58): taxa de R$ 90 e regras de isenção anotadas (PEBSP); página oficial do edital (https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes) não pôde ser lida automaticamente; tende a D pelas 720 h presenciais em MT.",
+      "dataVerificacao": "2026-12-10",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a página oficial da Central de Ingresso EaD da UFMT (linkEdital) não pôde ser lida automaticamente nesta execução. Dados do PEBSP de 07/12/2026. Tende a D: 720 h de encontros presenciais em polos de Mato Grosso com frequência mínima de 75%. Curso de entrada (1º ciclo) dos bacharelados de 2º ciclo da FCT/UFMT em IA, Ciência de Dados e Engenharia de Software (ver registros ufmt-023-2026). 09/12 (12h58): taxa de R$ 90 e regras de isenção anotadas (PEBSP); página oficial do edital (https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes) não pôde ser lida automaticamente; tende a D pelas 720 h presenciais em MT. 10/12 (12h58): nova tentativa; a página oficial do edital continua sem leitura automática e não apareceu em busca. Falta ler a página https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes e o PDF do Edital 31/2026. Prazo de isenção termina hoje (10/12).",
       "fontes": [
         "https://www.pebsp.com/ufmt-abre-276-vagas-para-bacharelado-em-ciencia-e-tecnologia-ead/",
         "https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes"
@@ -9494,20 +9494,106 @@
         "https://www.horabrasil.com.br/2026/12/04/cursos-gratuitos-online-de-inteligencia-artificial-com-certificado-para-comecar-2027",
         "https://cefor.ifes.edu.br/images/stories/ANEXO_III_CURSOS_DISPONÍVEIS_NA_PLATAFORMA_MOOC_EDITAL_64.2025.pdf"
       ]
+    },
+    {
+      "tipo": "Técnico",
+      "estado": "CE",
+      "area": "Desenvolvimento Web / Programação",
+      "edital": "Edital nº 26/2026 IFCE (Processo Seletivo Complementar 2027.1, vagas remanescentes de cursos técnicos) — fonte secundária",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "inscricaoInicio": "2026-12-07",
+      "inscricaoFim": "2026-12-21",
+      "cargaHoraria": "1.020 h (20% presencial no campus, 80% a distância), 1,5 ano (página oficial do curso em Limoeiro do Norte)",
+      "mensalidade": "Não há (instituição federal)",
+      "taxa": "NÃO INFORMADO (o PS 2027.1 regular foi gratuito)",
+      "certificado": "Diploma de técnico de nível médio",
+      "pePodeParticipar": "Inscrição sem restrição de residência citada (fonte secundária), mas o curso exige aulas presenciais semanais no campus no Ceará",
+      "atividadesPresenciais": "Sim: 20% da carga horária presencial no campus; a página oficial do curso (Limoeiro do Norte) informa aulas presenciais semanais no turno noturno",
+      "aulasSincronas": "Sim, encontros online no turno do curso (página oficial do curso)",
+      "provasPresenciais": "PENDENTE DE CONFIRMAÇÃO",
+      "processoSeletivo": "PENDENTE DE CONFIRMAÇÃO (fonte secundária: inscrição somente pelo Q-Seleção; resultado final em 08/01/2027)",
+      "viabilidade": "D",
+      "linkEdital": "https://qselecao.ifce.edu.br/download.aspx?cod_arquivo_download=75814",
+      "linkInscricao": "https://qselecao.ifce.edu.br",
+      "dataVerificacao": "2026-12-10",
+      "primeiraDeteccao": "2026-12-10",
+      "fontes": [
+        "https://www.pebsp.com/ifce-abre-520-vagas-remanescentes-em-cursos-tecnicos-de-13-campi-dcs/",
+        "https://qselecao.ifce.edu.br/download.aspx?cod_arquivo_download=75814",
+        "https://portal.ifce.edu.br/cursos/limoeiro-do-norte-informatica-para-internet/"
+      ],
+      "marcos": [
+        {
+          "evento": "Resultado final",
+          "data": "2027-01-08"
+        }
+      ],
+      "id": "ifce-26-2026-informatica-internet-limoeiro",
+      "curso": "Técnico Subsequente em Informática para Internet (EaD semipresencial, aulas presenciais semanais em Limoeiro do Norte)",
+      "instituicao": "IFCE · Campus Limoeiro do Norte",
+      "vagas": "10 (vagas remanescentes, turno noite; fonte secundária)",
+      "polos": "Campus Limoeiro do Norte (CE)",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: o PDF do Edital 26/2026 no Q-Seleção (linkEdital) não pôde ser lido automaticamente nesta execução. PEBSP (edital publicado em 04/12/2026) informa inscrições de 07 a 21/12/2026 e resultado final em 08/01/2027. Viabilidade D com base na página oficial do curso (aulas presenciais semanais no campus no Ceará; mesmo curso do registro ifce-22-2026-informatica-internet, oferta anterior). Demais cursos de TI do edital são presenciais (Canindé, Guaramiranga, Iguatu, Jaguaruana, Tauá, Umirim, Paracuru Redes) e ficam fora do escopo."
+    },
+    {
+      "tipo": "Técnico",
+      "estado": "CE",
+      "area": "Desenvolvimento Web / Programação",
+      "edital": "Edital nº 26/2026 IFCE (Processo Seletivo Complementar 2027.1, vagas remanescentes de cursos técnicos) — fonte secundária",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "inscricaoInicio": "2026-12-07",
+      "inscricaoFim": "2026-12-21",
+      "cargaHoraria": "1.020 h (20% presencial no campus, 80% a distância), 1,5 ano (página oficial do curso em Limoeiro do Norte)",
+      "mensalidade": "Não há (instituição federal)",
+      "taxa": "NÃO INFORMADO (o PS 2027.1 regular foi gratuito)",
+      "certificado": "Diploma de técnico de nível médio",
+      "pePodeParticipar": "Inscrição sem restrição de residência citada (fonte secundária), mas o curso exige aulas presenciais semanais no campus no Ceará",
+      "atividadesPresenciais": "Sim: 20% da carga horária presencial no campus; a página oficial do curso (Limoeiro do Norte) informa aulas presenciais semanais no turno noturno",
+      "aulasSincronas": "Sim, encontros online no turno do curso (página oficial do curso)",
+      "provasPresenciais": "PENDENTE DE CONFIRMAÇÃO",
+      "processoSeletivo": "PENDENTE DE CONFIRMAÇÃO (fonte secundária: inscrição somente pelo Q-Seleção; resultado final em 08/01/2027)",
+      "viabilidade": "D",
+      "linkEdital": "https://qselecao.ifce.edu.br/download.aspx?cod_arquivo_download=75814",
+      "linkInscricao": "https://qselecao.ifce.edu.br",
+      "dataVerificacao": "2026-12-10",
+      "primeiraDeteccao": "2026-12-10",
+      "fontes": [
+        "https://www.pebsp.com/ifce-abre-520-vagas-remanescentes-em-cursos-tecnicos-de-13-campi-dcs/",
+        "https://qselecao.ifce.edu.br/download.aspx?cod_arquivo_download=75814",
+        "https://portal.ifce.edu.br/cursos/limoeiro-do-norte-informatica-para-internet/"
+      ],
+      "marcos": [
+        {
+          "evento": "Resultado final",
+          "data": "2027-01-08"
+        }
+      ],
+      "id": "ifce-26-2026-informatica-internet-paracuru",
+      "curso": "Técnico Subsequente em Informática para Internet (EaD semipresencial, encontros presenciais em Paracuru)",
+      "instituicao": "IFCE · Campus Paracuru",
+      "vagas": "Cadastro de reserva, sem número fixo de vagas (fonte secundária)",
+      "polos": "Campus Paracuru (CE)",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: o PDF do Edital 26/2026 no Q-Seleção (linkEdital) não pôde ser lido automaticamente nesta execução. PEBSP (edital publicado em 04/12/2026) informa inscrições de 07 a 21/12/2026 e resultado final em 08/01/2027. Viabilidade D com base na página oficial do curso (aulas presenciais semanais no campus no Ceará; mesmo curso do registro ifce-22-2026-informatica-internet, oferta anterior). Demais cursos de TI do edital são presenciais (Canindé, Guaramiranga, Iguatu, Jaguaruana, Tauá, Umirim, Paracuru Redes) e ficam fora do escopo. Em Paracuru a oferta é só cadastro de reserva."
     }
   ],
   "verificacoes": [
     {
       "data": "2026-12-10",
-      "resumo": "06h58 (portais Norte/Nordeste: buscas em IFPE, IFSertãoPE, UFPE, UFRPE, UPE, IFRN, IFPB, IFMA, IFPI, IFAL, IFS, IFPA, IFAM, IFRO, IFAC, IFAP, IFRR, IFTO, IF Baiano e buscas temáticas; 14 itens PEBSP conferidos via links de busca, pois a leitura direta das páginas iniciais do PEBSP e Hora Brasil não foi autorizada): nenhuma oportunidade nova. Conferidos e fora do escopo ou já registrados: Ifes/Cefor 102/2026 (educação), UnB FE extensões (educação inclusiva, só professores do DF), IFSULDEMINAS 246/2026 (já registrado), IFS 20 e 21/2026 (encerrados, sem TI EaD), IFRN 62/2026 (especializações em letras/matemática), UFRRJ IA na Educação (encerrado em set.), IFPB PSCT 2027 (presencial). Status: USP/Esalq IA na Educação encerrada (09/12). Pendências C revisadas (IF Baiano Ruy Barbosa e Itaberaba/Iaçu): mantidas, PDF oficial sem leitura autorizada. Alerta: Etepac EaD 2027.1 Desenvolvimento de Sistemas termina em 1 dia (11/12).",
-      "novas": 0,
+      "resumo": "06h58 (portais Norte/Nordeste: buscas em IFPE, IFSertãoPE, UFPE, UFRPE, UPE, IFRN, IFPB, IFMA, IFPI, IFAL, IFS, IFPA, IFAM, IFRO, IFAC, IFAP, IFRR, IFTO, IF Baiano e buscas temáticas; 14 itens PEBSP conferidos via links de busca, pois a leitura direta das páginas iniciais do PEBSP e Hora Brasil não foi autorizada): nenhuma oportunidade nova. Conferidos e fora do escopo ou já registrados: Ifes/Cefor 102/2026 (educação), UnB FE extensões (educação inclusiva, só professores do DF), IFSULDEMINAS 246/2026 (já registrado), IFS 20 e 21/2026 (encerrados, sem TI EaD), IFRN 62/2026 (especializações em letras/matemática), UFRRJ IA na Educação (encerrado em set.), IFPB PSCT 2027 (presencial). Status: USP/Esalq IA na Educação encerrada (09/12). Pendências C revisadas (IF Baiano Ruy Barbosa e Itaberaba/Iaçu): mantidas, PDF oficial sem leitura autorizada. Alerta: Etepac EaD 2027.1 Desenvolvimento de Sistemas termina em 1 dia (11/12). 12h58 (portais Centro-Oeste/Sudeste: buscas restritas em IFMG, IFG, IF Goiano, IFSP, Ifes, IFTM, IFNMG, IFSULDEMINAS, IFRJ, IFF, CEFET-RJ, CEFET-MG, IFB, IFMS, UFMT, UFG, UnB, UFMG, UFU, UFJF, UFF, UFSCar, mais buscas temáticas; 16 itens de agregadores (PEBSP, Quero Bolsa, Diário do Comércio, Click Petróleo) conferidos via busca, leitura direta das páginas iniciais do PEBSP e Hora Brasil não autorizada): +2 registros D, IFCE Edital 26/2026 (complementar 2027.1) Técnico em Informática para Internet EaD semipresencial em Limoeiro do Norte (10 vagas) e Paracuru (cadastro de reserva), inscrições 07 a 21/12, aguardando leitura do PDF oficial. Conferidos e fora do escopo ou já registrados: IF Goiano PS 2027 graduações (presenciais em GO), IF Goiano Urutaí 33/2026 (já registrado), IFMS 077/2026 e IFB 24/2026 (já registrados, encerrados), IF Sudeste MG 32/2026 (saúde), IFSULDEMINAS 229/2026 (já registrado), UFJF/UFRJ Edital 1168 (mestrado), UFMG cursos de verão DEDD (jan/2026, encerrado), Ifes Presidente Kennedy 04/2026 (não é TI), UFSCar extensão (não é TI). Pendências C/D revisadas sem avanço: UFMT 31/2026 e IFTO Paraíso (páginas oficiais sem leitura automática).",
+      "novas": 2,
       "fontesConsultadas": [
         "https://www.pebsp.com/",
         "https://www.google.com (buscas site: IFs/universidades N/NE)",
         "https://www.pebsp.com/instituto-federal-abre-240-vagas-para-especializacoes-ead/",
         "https://www.pebsp.com/unb-encerra-hoje-inscricoes-para-3-cursos-de-extensao-gratuitos-ead/",
         "https://www.pebsp.com/?p=52944",
-        "https://www.pebsp.com/?p=52795"
+        "https://www.pebsp.com/?p=52795",
+        "https://www.pebsp.com/ifce-abre-520-vagas-remanescentes-em-cursos-tecnicos-de-13-campi-dcs/",
+        "https://www.pebsp.com/if-goiano-oferece-287-vagas-em-12-cursos-de-tecnologia-no-processo-seletivo-2027-dcs/",
+        "https://www.pebsp.com/institutos-federais-tem-mais-de-2-500-vagas-em-cursos-tecnicos-ead-gratuitos/",
+        "https://querobolsa.com.br/revista/ifb-cursos-tecnicos-gratuitos-2027",
+        "https://www2.ufjf.br/estatistica/wp-content/uploads/sites/238/2026/10/SEI_7135382_Edital_1168.pdf",
+        "https://www.google.com (buscas site: IFs/universidades CO/SE)"
       ]
     },
     {
@@ -11153,5 +11239,5 @@
       "resumo": "06h58: nenhuma oportunidade nova aberta. +1 registro de referência: 13 cursos FIC EaD de TI do IFSULDEMINAS Machado (Edital 34/2026, encerrado em 07/06, A). Edital 12/2026 do IF Baiano Itapetinga (técnicos EaD no polo Potiraguá, até 16/10) não registrado: cursos ofertados não confirmados no texto do edital. IFPB PSCT 2027: sem curso EaD de TI. Seguem pendentes, por portais oficiais inacessíveis: FIC Fundamentos de IA do IFSULDEMINAS Inconfidentes (turma 3, até 18/10) e 'IA para Todos' da Secti-PE. 12h58: +1 oportunidade aberta: Técnico em Desenvolvimento de Sistemas on-line do Centro Paula Souza/Etec (Portaria 5320/2026, 720 vagas, inscrições até 03/11, taxa R$ 50, prova presencial em SP em 06/12, B). Cursos de extensão EaD do IFRS Bento Gonçalves (IA uso local e Python/visualização de dados, até 27/10) não registrados: página oficial inacessível, só fonte secundária. 17h58: nenhuma oportunidade nova aberta. +1 registro de referência: Técnico em Desenvolvimento de Sistemas EaD semipresencial da SEE-PE/Etepac (seleção de 03 a 10/07/2026, encontro presencial semanal, B); a SEE-PE tem feito seleções semestrais (dez/2025 e jul/2026). FIC Fundamentos de IA do IFSULDEMINAS Inconfidentes (turma 3, até 18/10) segue pendente: portal oficial inacessível."
     }
   ],
-  "ultimaExecucao": "2026-12-10T06:58:00-03:00"
+  "ultimaExecucao": "2026-12-10T12:58:00-03:00"
 }
