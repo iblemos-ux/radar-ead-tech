@@ -9579,7 +9579,7 @@
   "verificacoes": [
     {
       "data": "2026-12-11",
-      "resumo": "06h58 (portais Norte/Nordeste: buscas restritas em IFPE, IFSertãoPE, IFRN, IFPB, IFCE, IFMA, IFPI, IFAL, IFS, IFBA, IFPA, IFAM, IFRO, IFTO, IFAC, IFAP, IFRR, UFPE, UFRPE, UPE, UFRN, UFPB, UFC, UFBA, UFMA e buscas temáticas; 10 itens de agregadores (PEBSP, Portal N10, Click Petróleo, Folha PE, Guia dos Cursos) conferidos via busca, leitura direta da página inicial do PEBSP não autorizada): nenhuma oportunidade nova. Conferidos e fora do escopo ou já registrados: Ifes Cefor 102/2026 (especializações em educação), IFRN 50 vagas Sistemas para Internet 2027 (já registrado, encerrado em 25/10), IFRN 62/2026 (letras/matemática), IFNMG 243/244/2026 (já registrados, encerrados), UFAL IA em Políticas Públicas (edição 2025 já registrada), IFSULDEMINAS Muzambinho FIC IA Essencial (encerrado em 23/10), IFMS cursos livres (encerrados em 05/12), Recife GO Recife (sem prazo). Etepac EaD 2027.1 Desenvolvimento de Sistemas: último dia de inscrição hoje, sem prorrogação localizada. Pendências C revisadas (IF Baiano Ruy Barbosa, SECTI-PE IA para Todos, Recife AWS): mantidas, sem fonte oficial legível.",
+      "resumo": "06h58 (portais Norte/Nordeste: buscas restritas em IFPE, IFSertãoPE, IFRN, IFPB, IFCE, IFMA, IFPI, IFAL, IFS, IFBA, IFPA, IFAM, IFRO, IFTO, IFAC, IFAP, IFRR, UFPE, UFRPE, UPE, UFRN, UFPB, UFC, UFBA, UFMA e buscas temáticas; 10 itens de agregadores (PEBSP, Portal N10, Click Petróleo, Folha PE, Guia dos Cursos) conferidos via busca, leitura direta da página inicial do PEBSP não autorizada): nenhuma oportunidade nova. Conferidos e fora do escopo ou já registrados: Ifes Cefor 102/2026 (especializações em educação), IFRN 50 vagas Sistemas para Internet 2027 (já registrado, encerrado em 25/10), IFRN 62/2026 (letras/matemática), IFNMG 243/244/2026 (já registrados, encerrados), UFAL IA em Políticas Públicas (edição 2025 já registrada), IFSULDEMINAS Muzambinho FIC IA Essencial (encerrado em 23/10), IFMS cursos livres (encerrados em 05/12), Recife GO Recife (sem prazo). Etepac EaD 2027.1 Desenvolvimento de Sistemas: último dia de inscrição hoje, sem prorrogação localizada. Pendências C revisadas (IF Baiano Ruy Barbosa, SECTI-PE IA para Todos, Recife AWS): mantidas, sem fonte oficial legível. 12h58 (portais CO/SE: buscas restritas em IFMG, IFSP, IFES, IFG, IFB, IFMS, IFMT, IF Goiano, UFMT e buscas temáticas; 9 itens de agregadores (PEBSP, Hora Brasil, Qualificar ES) conferidos): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: USP Esalq IA na Educação (já registrado, encerrado em 09/12), IFSULDEMINAS 246/2026 (já registrado), IFB 24/2026 (já registrado, encerrado), IFMG São João Evangelista 1201/2026 (especializações em ensino e meio ambiente, fora de TI), IFB Estrutural 12/2026 (especialização em matemática), UFMS 344/2026 (já registrado), Ufes extensão IA 15/2026 e Qualificar ES (edições antigas, encerradas). Pendência C UFMT 31/2026 revisada: página oficial segue sem leitura automática autorizada; mantida.",
       "novas": 0,
       "fontesConsultadas": [
         "https://www.pebsp.com/",
@@ -9591,7 +9591,21 @@
         "site:ifrn.edu.br",
         "site:ifce.edu.br",
         "site:ufpe.br",
-        "site:ufma.br"
+        "site:ufma.br",
+        "https://www.pebsp.com/instituto-federal-abre-6-010-vagas-em-cursos-tecnicos-ead-para-o-1o-semestre-de-2027-dcs/",
+        "https://www.pebsp.com/ifb-abre-2-476-vagas-gratuitas-em-cursos-tecnicos-em-10-polos-para-2027-dcs/",
+        "https://www.pebsp.com/?p=52782",
+        "https://www.pebsp.com/?p=52827",
+        "https://www.pebsp.com/?p=52944",
+        "https://qualificar.es.gov.br/",
+        "site:ifmg.edu.br",
+        "site:ifsp.edu.br",
+        "site:ifes.edu.br",
+        "site:ifg.edu.br",
+        "site:ifb.edu.br",
+        "site:ifms.edu.br",
+        "site:ifmt.edu.br",
+        "site:ifgoiano.edu.br"
       ]
     },
     {
@@ -11253,5 +11267,5 @@
       "fontesConsultadas": "PEBSP (técnicos EaD, especializações 09/10, roundup outubro, USP), IF Sudeste MG (Edital 19/2026), IFB (Chamadas 4 e 11/2026), IFMT, IFSULDEMINAS Inconfidentes, Secti-PE, UnB EaD 2027 (VestibulandoWeb), UFMS, IFRN, IFPE, Hora Brasil, IF Baiano Alagoinhas (Edital 21/2026), PEBSP (IFRS Bento 11/10, IFSP São José do Rio Preto, IF Sudeste MG 2027.1, IFCE IA), VestibulandoWeb (UFMS, UnB UAB), UEG, UFRPE, Secti-PE; 17h58: PEBSP (especializações 09/10, IFRS Bento 11/10, IFG Anápolis, UEM/Unicentro, IF Baiano), VestibulandoWeb (UnB EaD 2027), buscas IFPE/UAB/IF EaD; 23h15: IFRS Bento (notícia oficial e site de cursos), PEBSP (especializações 09/10, IFNMG, IFRS), buscas IFPE/UFPI/FIC, IFMT (portal, CREAD/UAB, Edital 140/2026), Prefeitura de Lucas do Rio Verde"
     }
   ],
-  "ultimaExecucao": "2026-12-11T06:58:00-03:00"
+  "ultimaExecucao": "2026-12-11T12:58:00-03:00"
 }
