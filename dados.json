@@ -8366,7 +8366,7 @@
       ]
     },
     {
-      "dataVerificacao": "2026-11-19",
+      "dataVerificacao": "2026-12-11",
       "primeiraDeteccao": "2026-11-19",
       "id": "ifbaiano-remanso-001-2026-informatica",
       "curso": "Técnico em Informática (subsequente EaD)",
@@ -8392,11 +8392,12 @@
       "viabilidade": "C",
       "linkEdital": "",
       "linkInscricao": "https://ingresso.ifbaiano.edu.br/concursos/subsequente-ead-remanso-2027/",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: ingresso.ifbaiano.edu.br e ifbaiano.edu.br bloqueiam leitura automática (robots); títulos das páginas oficiais aparecem na busca. Edital 001 EaD do Campus Remanso (ano letivo 2027): turma só abre com 50% das vagas ocupadas (item 1.2); falta ler o edital oficial (página de inscrição) para confirmar presença e residência. Tende a D (encontros presenciais no polo na BA).",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: ingresso.ifbaiano.edu.br e ifbaiano.edu.br bloqueiam leitura automática (robots); títulos das páginas oficiais aparecem na busca. Edital 001 EaD do Campus Remanso (ano letivo 2027): turma só abre com 50% das vagas ocupadas (item 1.2); falta ler o edital oficial (página de inscrição) para confirmar presença e residência. Tende a D (encontros presenciais no polo na BA). 11/12/2026 (17h58): Bahia Notícias (19/11/2026) confirma oferta semipresencial (~80% EaD, 20% presencial) em Remanso e Casa Nova, inscrições até 08/01/2027, página https://ingresso.ifbaiano.edu.br/concursos/subsequente-ead-remanso-2027/ — página oficial ainda não pôde ser lida automaticamente; mantida C (tende a D).",
       "fontes": [
         "https://blog.pensarcursos.com.br/cursos-tecnicos-ead-terao-380-vagas-com-inscricoes-entre-17-de-novembro-e-8-de-janeiro-de-2027/",
         "https://bahiareconcavo.com.br/2026/11/18/if-baiano-abre-selecao-para-770-vagas-de-cursos-tecnicos-a-distancia/",
-        "https://ifbaiano.edu.br/portal/campus-remanso-estreia-oferta-de-cursos-tecnicos-com-380-vagas-a-distancia/"
+        "https://ifbaiano.edu.br/portal/campus-remanso-estreia-oferta-de-cursos-tecnicos-com-380-vagas-a-distancia/",
+        "https://www.bahianoticias.com.br/municipios/noticia/53452-if-baiano-abre-vagas-para-cursos-tecnicos-gratuitos-em-campus-pelo-interior-da-bahia"
       ],
       "marcos": [
         {
@@ -8410,7 +8411,7 @@
       ]
     },
     {
-      "dataVerificacao": "2026-11-19",
+      "dataVerificacao": "2026-12-11",
       "primeiraDeteccao": "2026-11-19",
       "id": "ifbaiano-remanso-001-2026-redes",
       "curso": "Técnico em Redes de Computadores (subsequente EaD)",
@@ -8436,11 +8437,12 @@
       "viabilidade": "C",
       "linkEdital": "",
       "linkInscricao": "https://ingresso.ifbaiano.edu.br/concursos/subsequente-ead-remanso-2027/",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: ingresso.ifbaiano.edu.br e ifbaiano.edu.br bloqueiam leitura automática (robots); títulos das páginas oficiais aparecem na busca. Edital 001 EaD do Campus Remanso (ano letivo 2027): turma só abre com 50% das vagas ocupadas (item 1.2); falta ler o edital oficial (página de inscrição) para confirmar presença e residência. Tende a D (encontros presenciais no polo na BA).",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: ingresso.ifbaiano.edu.br e ifbaiano.edu.br bloqueiam leitura automática (robots); títulos das páginas oficiais aparecem na busca. Edital 001 EaD do Campus Remanso (ano letivo 2027): turma só abre com 50% das vagas ocupadas (item 1.2); falta ler o edital oficial (página de inscrição) para confirmar presença e residência. Tende a D (encontros presenciais no polo na BA). 11/12/2026 (17h58): Bahia Notícias (19/11/2026) confirma oferta semipresencial (~80% EaD, 20% presencial) em Remanso e Casa Nova, inscrições até 08/01/2027, página https://ingresso.ifbaiano.edu.br/concursos/subsequente-ead-remanso-2027/ — página oficial ainda não pôde ser lida automaticamente; mantida C (tende a D).",
       "fontes": [
         "https://blog.pensarcursos.com.br/cursos-tecnicos-ead-terao-380-vagas-com-inscricoes-entre-17-de-novembro-e-8-de-janeiro-de-2027/",
         "https://bahiareconcavo.com.br/2026/11/18/if-baiano-abre-selecao-para-770-vagas-de-cursos-tecnicos-a-distancia/",
-        "https://ifbaiano.edu.br/portal/campus-remanso-estreia-oferta-de-cursos-tecnicos-com-380-vagas-a-distancia/"
+        "https://ifbaiano.edu.br/portal/campus-remanso-estreia-oferta-de-cursos-tecnicos-com-380-vagas-a-distancia/",
+        "https://www.bahianoticias.com.br/municipios/noticia/53452-if-baiano-abre-vagas-para-cursos-tecnicos-gratuitos-em-campus-pelo-interior-da-bahia"
       ],
       "marcos": [
         {
@@ -9429,7 +9431,7 @@
     },
     {
       "mensalidade": "Gratuito",
-      "dataVerificacao": "2026-12-09",
+      "dataVerificacao": "2026-12-11",
       "primeiraDeteccao": "2026-12-09",
       "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
       "viabilidade": "C",
@@ -9455,7 +9457,7 @@
       "provasPresenciais": "NÃO INFORMADO",
       "processoSeletivo": "PENDENTE DE CONFIRMAÇÃO (inscrição por formulário on-line)",
       "linkInscricao": "https://docs.google.com/forms/d/1LngyYVEqY5FUvgsaPJZB8P3yFkSeBbXIRLp3PLmTohg/viewform",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: não foi localizada página oficial do IFSC (portal do campus São José) com a oferta; o link de inscrição é um formulário Google citado pela matéria. Temas: fundamentos e história da IA, engenharia de prompt, ética e integridade. Prazo final de inscrição NÃO INFORMADO. 09/12 (17h58): 2ª fonte secundária (F5 Cariri) informa 6ª turma, 24 h, Moodle do IFSC (moodle.ifsc.edu.br/course/view.php?id=1158), aberta a pessoas de todo o Brasil, sem custo, com webconferências síncronas; certificados previstos a partir de 20/02/2027; prazo final de inscrição não informado. Página do Moodle não pôde ser lida automaticamente; segue C.",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: não foi localizada página oficial do IFSC (portal do campus São José) com a oferta; o link de inscrição é um formulário Google citado pela matéria. Temas: fundamentos e história da IA, engenharia de prompt, ética e integridade. Prazo final de inscrição NÃO INFORMADO. 09/12 (17h58): 2ª fonte secundária (F5 Cariri) informa 6ª turma, 24 h, Moodle do IFSC (moodle.ifsc.edu.br/course/view.php?id=1158), aberta a pessoas de todo o Brasil, sem custo, com webconferências síncronas; certificados previstos a partir de 20/02/2027; prazo final de inscrição não informado. Página do Moodle não pôde ser lida automaticamente; segue C. 11/12/2026 (17h58): nova busca em ifsc.edu.br não localizou página oficial da oferta; mantida C.",
       "fontes": [
         "https://www.horabrasil.com.br/2026/12/06/ifsc-recebe-inscricoes-para-cursos-gratuito-totalmente-online-e-com-certificado",
         "https://www.f5cariri.com.br/2026/12/instituto-federal-oferece-curso.html"
@@ -9463,7 +9465,7 @@
     },
     {
       "mensalidade": "Gratuito",
-      "dataVerificacao": "2026-12-09",
+      "dataVerificacao": "2026-12-11",
       "primeiraDeteccao": "2026-12-09",
       "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
       "viabilidade": "C",
@@ -9489,7 +9491,7 @@
       "provasPresenciais": "NÃO INFORMADO",
       "processoSeletivo": "Inscrição livre na plataforma, segundo fonte secundária",
       "linkInscricao": "https://mooc.cefor.ifes.edu.br/v/",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a plataforma MOOC do Ifes (linkInscricao) não pôde ser lida automaticamente, e a lista oficial de cursos MOOC do Anexo III do Edital Cefor 64/2025 não cita este título (cita 'IA: Machine Learning' e 'IA: Primeiros Passos', em produção). Segundo a fonte, as atividades da turma atual devem ser concluídas até 31/12/2026. A mesma matéria cita o MOOC 'Gemini Notebook: Primeiros Passos' (25 h), não registrado por ser de ferramenta.",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a plataforma MOOC do Ifes (linkInscricao) não pôde ser lida automaticamente, e a lista oficial de cursos MOOC do Anexo III do Edital Cefor 64/2025 não cita este título (cita 'IA: Machine Learning' e 'IA: Primeiros Passos', em produção). Segundo a fonte, as atividades da turma atual devem ser concluídas até 31/12/2026. A mesma matéria cita o MOOC 'Gemini Notebook: Primeiros Passos' (25 h), não registrado por ser de ferramenta. 11/12/2026 (17h58): Unova Cursos (17/09/2026) também lista o MOOC entre sete novos cursos do Ifes, sem carga horária; nenhuma página oficial legível localizada; mantida C.",
       "fontes": [
         "https://www.horabrasil.com.br/2026/12/04/cursos-gratuitos-online-de-inteligencia-artificial-com-certificado-para-comecar-2027",
         "https://cefor.ifes.edu.br/images/stories/ANEXO_III_CURSOS_DISPONÍVEIS_NA_PLATAFORMA_MOOC_EDITAL_64.2025.pdf"
@@ -9579,7 +9581,7 @@
   "verificacoes": [
     {
       "data": "2026-12-11",
-      "resumo": "06h58 (portais Norte/Nordeste: buscas restritas em IFPE, IFSertãoPE, IFRN, IFPB, IFCE, IFMA, IFPI, IFAL, IFS, IFBA, IFPA, IFAM, IFRO, IFTO, IFAC, IFAP, IFRR, UFPE, UFRPE, UPE, UFRN, UFPB, UFC, UFBA, UFMA e buscas temáticas; 10 itens de agregadores (PEBSP, Portal N10, Click Petróleo, Folha PE, Guia dos Cursos) conferidos via busca, leitura direta da página inicial do PEBSP não autorizada): nenhuma oportunidade nova. Conferidos e fora do escopo ou já registrados: Ifes Cefor 102/2026 (especializações em educação), IFRN 50 vagas Sistemas para Internet 2027 (já registrado, encerrado em 25/10), IFRN 62/2026 (letras/matemática), IFNMG 243/244/2026 (já registrados, encerrados), UFAL IA em Políticas Públicas (edição 2025 já registrada), IFSULDEMINAS Muzambinho FIC IA Essencial (encerrado em 23/10), IFMS cursos livres (encerrados em 05/12), Recife GO Recife (sem prazo). Etepac EaD 2027.1 Desenvolvimento de Sistemas: último dia de inscrição hoje, sem prorrogação localizada. Pendências C revisadas (IF Baiano Ruy Barbosa, SECTI-PE IA para Todos, Recife AWS): mantidas, sem fonte oficial legível. 12h58 (portais CO/SE: buscas restritas em IFMG, IFSP, IFES, IFG, IFB, IFMS, IFMT, IF Goiano, UFMT e buscas temáticas; 9 itens de agregadores (PEBSP, Hora Brasil, Qualificar ES) conferidos): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: USP Esalq IA na Educação (já registrado, encerrado em 09/12), IFSULDEMINAS 246/2026 (já registrado), IFB 24/2026 (já registrado, encerrado), IFMG São João Evangelista 1201/2026 (especializações em ensino e meio ambiente, fora de TI), IFB Estrutural 12/2026 (especialização em matemática), UFMS 344/2026 (já registrado), Ufes extensão IA 15/2026 e Qualificar ES (edições antigas, encerradas). Pendência C UFMT 31/2026 revisada: página oficial segue sem leitura automática autorizada; mantida.",
+      "resumo": "06h58 (portais Norte/Nordeste: buscas restritas em IFPE, IFSertãoPE, IFRN, IFPB, IFCE, IFMA, IFPI, IFAL, IFS, IFBA, IFPA, IFAM, IFRO, IFTO, IFAC, IFAP, IFRR, UFPE, UFRPE, UPE, UFRN, UFPB, UFC, UFBA, UFMA e buscas temáticas; 10 itens de agregadores (PEBSP, Portal N10, Click Petróleo, Folha PE, Guia dos Cursos) conferidos via busca, leitura direta da página inicial do PEBSP não autorizada): nenhuma oportunidade nova. Conferidos e fora do escopo ou já registrados: Ifes Cefor 102/2026 (especializações em educação), IFRN 50 vagas Sistemas para Internet 2027 (já registrado, encerrado em 25/10), IFRN 62/2026 (letras/matemática), IFNMG 243/244/2026 (já registrados, encerrados), UFAL IA em Políticas Públicas (edição 2025 já registrada), IFSULDEMINAS Muzambinho FIC IA Essencial (encerrado em 23/10), IFMS cursos livres (encerrados em 05/12), Recife GO Recife (sem prazo). Etepac EaD 2027.1 Desenvolvimento de Sistemas: último dia de inscrição hoje, sem prorrogação localizada. Pendências C revisadas (IF Baiano Ruy Barbosa, SECTI-PE IA para Todos, Recife AWS): mantidas, sem fonte oficial legível. 12h58 (portais CO/SE: buscas restritas em IFMG, IFSP, IFES, IFG, IFB, IFMS, IFMT, IF Goiano, UFMT e buscas temáticas; 9 itens de agregadores (PEBSP, Hora Brasil, Qualificar ES) conferidos): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: USP Esalq IA na Educação (já registrado, encerrado em 09/12), IFSULDEMINAS 246/2026 (já registrado), IFB 24/2026 (já registrado, encerrado), IFMG São João Evangelista 1201/2026 (especializações em ensino e meio ambiente, fora de TI), IFB Estrutural 12/2026 (especialização em matemática), UFMS 344/2026 (já registrado), Ufes extensão IA 15/2026 e Qualificar ES (edições antigas, encerradas). Pendência C UFMT 31/2026 revisada: página oficial segue sem leitura automática autorizada; mantida. 17h58 (portais Sul e programas nacionais: buscas restritas em IFSC, IFPR, IFRS, IFSul, IFFar, IFC, UFRGS, UFSC, UFPR, UTFPR, UAB/CAPES, CEDERJ, UNIVESP, EV.G, Centro Paula Souza, SEE-PE e buscas temáticas; 12 itens de agregadores (PEBSP, Hora Brasil via busca, Unova Cursos, Bahia Notícias) conferidos; leitura direta das páginas iniciais do PEBSP e Hora Brasil não autorizada): nenhuma oportunidade nova. Conferidos e fora do escopo ou já registrados: UFRGS Especialização em IA para Engenheiros (paga, R$ 450 + 14 x R$ 1.300), IFSP Miracatu FIC de programação (presencial em SP, encerrado em 07/08), CEDERJ 2027.1 e CPS Etec EaD (já registrados, encerrados), IF Baiano Santo Estêvão (já registrado). Pendências C revisadas (IF Baiano Remanso Informática/Redes, Ifes MOOC IA para Data Science, IFSC São José IA generativa): mantidas, sem página oficial legível.",
       "novas": 0,
       "fontesConsultadas": [
         "https://www.pebsp.com/",
@@ -9605,7 +9607,20 @@
         "site:ifb.edu.br",
         "site:ifms.edu.br",
         "site:ifmt.edu.br",
-        "site:ifgoiano.edu.br"
+        "site:ifgoiano.edu.br",
+        "site:ifsc.edu.br",
+        "site:ifpr.edu.br",
+        "site:ifrs.edu.br",
+        "site:ifsul.edu.br",
+        "site:iffarroupilha.edu.br",
+        "site:ifc.edu.br",
+        "site:ufrgs.br",
+        "site:ufsc.br",
+        "site:utfpr.edu.br",
+        "https://www.ufrgs.br/iaparaengenheiros/",
+        "https://www.pebsp.com/ifsp-miracatu-abre-60-vagas-em-3-cursos-de-tecnologia/",
+        "https://www.unovacursos.com.br/blog/ifes-lanca-sete-novos-cursos-gratuitos-online-com-certificacao-em-2026",
+        "https://www.bahianoticias.com.br/municipios/noticia/53452-if-baiano-abre-vagas-para-cursos-tecnicos-gratuitos-em-campus-pelo-interior-da-bahia"
       ]
     },
     {
@@ -11267,5 +11282,5 @@
       "fontesConsultadas": "PEBSP (técnicos EaD, especializações 09/10, roundup outubro, USP), IF Sudeste MG (Edital 19/2026), IFB (Chamadas 4 e 11/2026), IFMT, IFSULDEMINAS Inconfidentes, Secti-PE, UnB EaD 2027 (VestibulandoWeb), UFMS, IFRN, IFPE, Hora Brasil, IF Baiano Alagoinhas (Edital 21/2026), PEBSP (IFRS Bento 11/10, IFSP São José do Rio Preto, IF Sudeste MG 2027.1, IFCE IA), VestibulandoWeb (UFMS, UnB UAB), UEG, UFRPE, Secti-PE; 17h58: PEBSP (especializações 09/10, IFRS Bento 11/10, IFG Anápolis, UEM/Unicentro, IF Baiano), VestibulandoWeb (UnB EaD 2027), buscas IFPE/UAB/IF EaD; 23h15: IFRS Bento (notícia oficial e site de cursos), PEBSP (especializações 09/10, IFNMG, IFRS), buscas IFPE/UFPI/FIC, IFMT (portal, CREAD/UAB, Edital 140/2026), Prefeitura de Lucas do Rio Verde"
     }
   ],
-  "ultimaExecucao": "2026-12-11T12:58:00-03:00"
+  "ultimaExecucao": "2026-12-11T17:58:00-03:00"
 }
