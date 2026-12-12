@@ -9581,7 +9581,7 @@
   "verificacoes": [
     {
       "data": "2026-12-12",
-      "resumo": "06h58 (portais Norte/Nordeste: buscas restritas em IFPE, IFSertãoPE, IF Baiano, UFPE/CIn, UFRPE, UPE e buscas temáticas; 9 itens de agregadores (PEBSP, Click Petróleo, Hora Brasil via busca) conferidos; leitura direta da página inicial do PEBSP não autorizada): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IF Goiano 33/2026 Esp. IA (já registrado), Ifes Esp. IA 'até 19 de dezembro' (matéria de 2025, edital 157/2025 já registrado), IFCE Fortaleza 27/2026 extensão Introdução à Ciência de Dados (presencial em Fortaleza, encerrado em 04/08), IFSULDEMINAS Muzambinho FIC IA Essencial e IFB CP 11/2026 (já encerrados), UnB IA na Pesquisa e CIn-UFPE Deep Learning (já registrados). Etepac EaD 2027.1 Desenvolvimento de Sistemas passou a INSCRIÇÕES ENCERRADAS (fim em 11/12, sem prorrogação localizada). Pendências C revisadas (IF Baiano Itaberaba 46/2026, Remanso, Urucuca): mantidas, edital específico não localizado em fonte oficial legível. 12h58 (portais CO/SE: buscas em IFG, IF Goiano, IFMS, IFMT, Ifes, IFRJ, IFF, IFSP, IF Sudeste MG, IFMG, UnB, UFG, UFMG, UFJF, UFF, UFRJ, UFMS e buscas temáticas; 6 itens de agregadores (PEBSP via busca) conferidos; leitura direta das páginas iniciais do PEBSP e Hora Brasil não autorizada): nenhuma oportunidade nova. Conferidos e fora do escopo: Ifes/Cefor Edital 102/2026 (especializações EaD em Design Educacional, Tecnologias Digitais na Educação e Docência EaD, não TI), IFSP SPO 115/2026 (Esp. Proeja, encerrada), IF Goiano 09/2026 graduações de TI (presenciais em GO), USP FEA IA Generativa em Marketing (já registrada, encerrada). Pendências C revisadas (UFMT 31/2026 BCT, Secti-PE IA para Todos): mantidas, sem fonte oficial legível.",
+      "resumo": "06h58 (portais Norte/Nordeste: buscas restritas em IFPE, IFSertãoPE, IF Baiano, UFPE/CIn, UFRPE, UPE e buscas temáticas; 9 itens de agregadores (PEBSP, Click Petróleo, Hora Brasil via busca) conferidos; leitura direta da página inicial do PEBSP não autorizada): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IF Goiano 33/2026 Esp. IA (já registrado), Ifes Esp. IA 'até 19 de dezembro' (matéria de 2025, edital 157/2025 já registrado), IFCE Fortaleza 27/2026 extensão Introdução à Ciência de Dados (presencial em Fortaleza, encerrado em 04/08), IFSULDEMINAS Muzambinho FIC IA Essencial e IFB CP 11/2026 (já encerrados), UnB IA na Pesquisa e CIn-UFPE Deep Learning (já registrados). Etepac EaD 2027.1 Desenvolvimento de Sistemas passou a INSCRIÇÕES ENCERRADAS (fim em 11/12, sem prorrogação localizada). Pendências C revisadas (IF Baiano Itaberaba 46/2026, Remanso, Urucuca): mantidas, edital específico não localizado em fonte oficial legível. 12h58 (portais CO/SE: buscas em IFG, IF Goiano, IFMS, IFMT, Ifes, IFRJ, IFF, IFSP, IF Sudeste MG, IFMG, UnB, UFG, UFMG, UFJF, UFF, UFRJ, UFMS e buscas temáticas; 6 itens de agregadores (PEBSP via busca) conferidos; leitura direta das páginas iniciais do PEBSP e Hora Brasil não autorizada): nenhuma oportunidade nova. Conferidos e fora do escopo: Ifes/Cefor Edital 102/2026 (especializações EaD em Design Educacional, Tecnologias Digitais na Educação e Docência EaD, não TI), IFSP SPO 115/2026 (Esp. Proeja, encerrada), IF Goiano 09/2026 graduações de TI (presenciais em GO), USP FEA IA Generativa em Marketing (já registrada, encerrada). Pendências C revisadas (UFMT 31/2026 BCT, Secti-PE IA para Todos): mantidas, sem fonte oficial legível. 17h58 (portais Sul e programas nacionais: buscas restritas em IFSC, IFPR, IFRS, IFSul, IFFar, IFC, UTFPR, UFSC, UFRGS, UAB/CAPES, EV.G, Aprenda Mais, Secretaria de Educação de PE, UFRPE EaD e buscas temáticas; 5 itens de agregadores (PEBSP e A Tarde via busca) conferidos): nenhuma oportunidade nova. Conferidos e fora do escopo: IFSC Florianópolis-Continente Edital 24/DEING/2027/1 (Esp. Tecnologias para Educação Profissional e Tecnológica) e IFMG São João Evangelista Edital 1201/2026 (Esp. Ensino e Tecnologias Educacionais e Meio Ambiente), não TI. Pendências C revisadas (IF Baiano Remanso e Ruy Barbosa): mantidas; matéria de A Tarde (18/11) confirma datas, mas edital oficial segue não localizado.",
       "novas": 0,
       "fontesConsultadas": [
         "https://www.pebsp.com/",
@@ -9596,7 +9596,10 @@
         "https://www.pebsp.com/?p=53134",
         "https://www.pebsp.com/?p=53158",
         "https://www.pebsp.com/?p=53143",
-        "https://setec.ufmt.br/"
+        "https://setec.ufmt.br/",
+        "https://www.pebsp.com/?p=53290",
+        "https://atarde.com.br/educacao/if-baiano-abre-770-vagas-em-cursos-tecnicos-gratuitos-a-distancia-1409868",
+        "https://www.ifsc.edu.br/documents/d/ingresso/edital_24_tec_educacao_profissional_2027_1_fpolis_continente"
       ]
     },
     {
@@ -11296,5 +11299,5 @@
       ]
     }
   ],
-  "ultimaExecucao": "2026-12-12T12:58:00-03:00"
+  "ultimaExecucao": "2026-12-12T17:58:00-03:00"
 }
