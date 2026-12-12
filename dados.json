@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-11",
+  "atualizadoEm": "2026-12-12",
   "oportunidades": [
     {
       "id": "see-pe-etepac-ead-2027-1-desenvolvimento-sistemas",
@@ -9,7 +9,7 @@
       "tipo": "Técnico",
       "area": "Desenvolvimento de Sistemas",
       "edital": "Edital Certame EaD Pernambuco 2027.1 — Subsequente e Concomitante (SEE-PE/Etepac)",
-      "situacao": "PRAZO ENCERRANDO",
+      "situacao": "INSCRIÇÕES ENCERRADAS",
       "inscricaoInicio": "2026-11-30",
       "inscricaoFim": "2026-12-11",
       "cargaHoraria": "Duração de 1 ano e meio (carga horária NÃO INFORMADO)",
@@ -26,8 +26,8 @@
       "viabilidade": "B",
       "linkEdital": "https://portal.educacao.pe.gov.br/wp-content/uploads/2026/11/EDITAL_EAD_2027.1_Subsequente-e-Concomitante.pdf",
       "linkInscricao": "https://www.educacaoprofissional.org/selecao/",
-      "dataVerificacao": "2026-12-11",
-      "observacoes": "Confirmado na página oficial da SEE-PE (publicada em 26/11/2026, atualizada em 01/12/2026): 11 cursos técnicos EaD semipresenciais da Etepac, incluindo Desenvolvimento de Sistemas (também há Multimídia e Design Gráfico), 8.793 vagas, 106 polos em 71 municípios, encontros presenciais semanais e início das aulas em 04/02/2027. Classificado como B: gratuito e em Pernambuco, mas com encontro presencial semanal obrigatório no polo. O PDF do edital não pôde ser lido automaticamente nesta execução (acesso bloqueado): falta conferir no edital a taxa, os polos da RMR que ofertam Desenvolvimento de Sistemas, o turno dos encontros e as regras de frequência. A página oficial indica inscrição em educacaoprofissional.org/selecao (o texto cita educacao.pe.gov.br). Há edição anterior registrada (Etepac EaD 2026.2, inscrições de 3 a 10/07/2026). 09/12 (06h58): inscrições terminam em 11/12/2026 (23h59); PEBSP de 08/12 confirma provas objetivas remotas de 14 a 21/12/2026. 10/12 (06h58): inscrição termina amanhã (11/12/2026); sem retificação localizada. 11/12 (06h58): último dia de inscrição (até 23h59); nenhuma prorrogação ou retificação localizada; provas online agendadas entre 14 e 21/12/2026.",
+      "dataVerificacao": "2026-12-12",
+      "observacoes": "Confirmado na página oficial da SEE-PE (publicada em 26/11/2026, atualizada em 01/12/2026): 11 cursos técnicos EaD semipresenciais da Etepac, incluindo Desenvolvimento de Sistemas (também há Multimídia e Design Gráfico), 8.793 vagas, 106 polos em 71 municípios, encontros presenciais semanais e início das aulas em 04/02/2027. Classificado como B: gratuito e em Pernambuco, mas com encontro presencial semanal obrigatório no polo. O PDF do edital não pôde ser lido automaticamente nesta execução (acesso bloqueado): falta conferir no edital a taxa, os polos da RMR que ofertam Desenvolvimento de Sistemas, o turno dos encontros e as regras de frequência. A página oficial indica inscrição em educacaoprofissional.org/selecao (o texto cita educacao.pe.gov.br). Há edição anterior registrada (Etepac EaD 2026.2, inscrições de 3 a 10/07/2026). 09/12 (06h58): inscrições terminam em 11/12/2026 (23h59); PEBSP de 08/12 confirma provas objetivas remotas de 14 a 21/12/2026. 10/12 (06h58): inscrição termina amanhã (11/12/2026); sem retificação localizada. 11/12 (06h58): último dia de inscrição (até 23h59); nenhuma prorrogação ou retificação localizada; provas online agendadas entre 14 e 21/12/2026. | 2026-12-12: inscrições encerradas em 11/12/2026; nenhuma prorrogação localizada em busca.",
       "fontes": [
         "https://portal.educacao.pe.gov.br/see-abre-processo-seletivo-com-mais-de-8-mil-vagas-para-cursos-tecnicos-ead/",
         "https://portal.educacao.pe.gov.br/wp-content/uploads/2026/11/EDITAL_EAD_2027.1_Subsequente-e-Concomitante.pdf",
@@ -9580,6 +9580,20 @@
   ],
   "verificacoes": [
     {
+      "data": "2026-12-12",
+      "resumo": "06h58 (portais Norte/Nordeste: buscas restritas em IFPE, IFSertãoPE, IF Baiano, UFPE/CIn, UFRPE, UPE e buscas temáticas; 9 itens de agregadores (PEBSP, Click Petróleo, Hora Brasil via busca) conferidos; leitura direta da página inicial do PEBSP não autorizada): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IF Goiano 33/2026 Esp. IA (já registrado), Ifes Esp. IA 'até 19 de dezembro' (matéria de 2025, edital 157/2025 já registrado), IFCE Fortaleza 27/2026 extensão Introdução à Ciência de Dados (presencial em Fortaleza, encerrado em 04/08), IFSULDEMINAS Muzambinho FIC IA Essencial e IFB CP 11/2026 (já encerrados), UnB IA na Pesquisa e CIn-UFPE Deep Learning (já registrados). Etepac EaD 2027.1 Desenvolvimento de Sistemas passou a INSCRIÇÕES ENCERRADAS (fim em 11/12, sem prorrogação localizada). Pendências C revisadas (IF Baiano Itaberaba 46/2026, Remanso, Urucuca): mantidas, edital específico não localizado em fonte oficial legível.",
+      "novas": 0,
+      "fontesConsultadas": [
+        "https://www.pebsp.com/",
+        "https://ingresso.ifbaiano.edu.br/",
+        "https://portal.ifpe.edu.br/",
+        "https://ifsertaope.edu.br/",
+        "https://criar.cin.ufpe.br/",
+        "https://portal.ifce.edu.br/",
+        "https://clickpetroleoegas.com.br/"
+      ]
+    },
+    {
       "data": "2026-12-11",
       "resumo": "06h58 (portais Norte/Nordeste: buscas restritas em IFPE, IFSertãoPE, IFRN, IFPB, IFCE, IFMA, IFPI, IFAL, IFS, IFBA, IFPA, IFAM, IFRO, IFTO, IFAC, IFAP, IFRR, UFPE, UFRPE, UPE, UFRN, UFPB, UFC, UFBA, UFMA e buscas temáticas; 10 itens de agregadores (PEBSP, Portal N10, Click Petróleo, Folha PE, Guia dos Cursos) conferidos via busca, leitura direta da página inicial do PEBSP não autorizada): nenhuma oportunidade nova. Conferidos e fora do escopo ou já registrados: Ifes Cefor 102/2026 (especializações em educação), IFRN 50 vagas Sistemas para Internet 2027 (já registrado, encerrado em 25/10), IFRN 62/2026 (letras/matemática), IFNMG 243/244/2026 (já registrados, encerrados), UFAL IA em Políticas Públicas (edição 2025 já registrada), IFSULDEMINAS Muzambinho FIC IA Essencial (encerrado em 23/10), IFMS cursos livres (encerrados em 05/12), Recife GO Recife (sem prazo). Etepac EaD 2027.1 Desenvolvimento de Sistemas: último dia de inscrição hoje, sem prorrogação localizada. Pendências C revisadas (IF Baiano Ruy Barbosa, SECTI-PE IA para Todos, Recife AWS): mantidas, sem fonte oficial legível. 12h58 (portais CO/SE: buscas restritas em IFMG, IFSP, IFES, IFG, IFB, IFMS, IFMT, IF Goiano, UFMT e buscas temáticas; 9 itens de agregadores (PEBSP, Hora Brasil, Qualificar ES) conferidos): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: USP Esalq IA na Educação (já registrado, encerrado em 09/12), IFSULDEMINAS 246/2026 (já registrado), IFB 24/2026 (já registrado, encerrado), IFMG São João Evangelista 1201/2026 (especializações em ensino e meio ambiente, fora de TI), IFB Estrutural 12/2026 (especialização em matemática), UFMS 344/2026 (já registrado), Ufes extensão IA 15/2026 e Qualificar ES (edições antigas, encerradas). Pendência C UFMT 31/2026 revisada: página oficial segue sem leitura automática autorizada; mantida. 17h58 (portais Sul e programas nacionais: buscas restritas em IFSC, IFPR, IFRS, IFSul, IFFar, IFC, UFRGS, UFSC, UFPR, UTFPR, UAB/CAPES, CEDERJ, UNIVESP, EV.G, Centro Paula Souza, SEE-PE e buscas temáticas; 12 itens de agregadores (PEBSP, Hora Brasil via busca, Unova Cursos, Bahia Notícias) conferidos; leitura direta das páginas iniciais do PEBSP e Hora Brasil não autorizada): nenhuma oportunidade nova. Conferidos e fora do escopo ou já registrados: UFRGS Especialização em IA para Engenheiros (paga, R$ 450 + 14 x R$ 1.300), IFSP Miracatu FIC de programação (presencial em SP, encerrado em 07/08), CEDERJ 2027.1 e CPS Etec EaD (já registrados, encerrados), IF Baiano Santo Estêvão (já registrado). Pendências C revisadas (IF Baiano Remanso Informática/Redes, Ifes MOOC IA para Data Science, IFSC São José IA generativa): mantidas, sem página oficial legível.",
       "novas": 0,
@@ -11274,13 +11288,7 @@
         "portal.ifpe.edu.br (campi Paulista, Garanhuns, Palmares, Jaboatão, EaD)",
         "funcern.br (Edital 41/2026)"
       ]
-    },
-    {
-      "data": "2026-10-13",
-      "novas": 2,
-      "resumo": "06h58: nenhuma oportunidade nova aberta. +3 registros de referência: Técnicos EaD em Desenvolvimento de Sistemas e Informática para Internet/Informática do IF Sudeste MG (Edital 19/2026, encerrado em 15/05, C) e FIC Aplicações da IA na Educação Profissional do IFB (Chamada 11/2026, encerrada em 15/09, B). Alerta de 3 dias: técnicos EaD do IF Baiano (Valença, Santa Inês, Bom Jesus da Lapa, Itaberaba) encerram em 16/10. Não registrados (só fonte secundária/portal inacessível): IFMT Edital 140/2026 (Técnico em Redes EaD Cuiabá, encerrado em 14/09, com encontros presenciais), cursos on-line de IA da USP (IA generativa em marketing, até 08/12) e FIC Fundamentos de IA do IFSULDEMINAS Inconfidentes (turma 3 até 18/10). Sem mudanças em UFMS 344/2026 e IFRN 55/2026. 12h58: nenhuma novidade. Edital 21/2026 do IF Baiano Alagoinhas (técnicos EaD até 16/10) sem curso de TI. Não registrados (só fonte secundária): extensões EaD do IFRS Bento Gonçalves (IA uso local e Python/visualização de dados, até 27/10) e extensão 'Introdução ao Uso de Banco de Dados e SQL' do IFSP São José do Rio Preto (Edital 41/2026, encerrado em 12/08). FIC IA do IFSULDEMINAS Inconfidentes e 'IA para Todos' da Secti-PE seguem sem confirmação oficial. 17h58: nenhuma oportunidade nova. Especialização UFMA (Análise de Dados e IA) passou a INSCRIÇÕES ENCERRADAS (prazo 13/10, 17h). Descartados: especialização em IA Aplicada do IFG Anápolis (Edital 44/2026, presencial) e especialização em IA da UEM/Unicentro (só servidores do PR, encerrada). Extensões EaD do IFRS Bento Gonçalves seguem sem confirmação em fonte oficial (site do IFRS inacessível). 23h15 (execução extra): +2 oportunidades abertas confirmadas no site oficial do IFRS Bento Gonçalves: extensões EaD 'IA para uso local' e 'Python na prática: gráficos e visualização de dados' (20 h, gratuitas, inscrições de 13 a 27/10, A). Sem outras novidades de TI (roundup de especializações do PEBSP de 09/10 sem cursos de TI além da UFMA). 23h30 (verificação manual do IFMT): nenhum edital novo do IFMT publicado em 13/10. +3 registros de referência do IFMT: Tecnologia em Sistemas para Internet EaD/UAB (Editais 82 e 94/2026, até 20/09, D), Técnico em Redes EaD (Edital 140/2026, até 14/09, sorteio em 26/10, C) e Especialização em Engenharia DevOps EaD/UAB (Edital 051/2025, C; nova seleção de professores em 2026 indica turma futura).",
-      "fontesConsultadas": "PEBSP (técnicos EaD, especializações 09/10, roundup outubro, USP), IF Sudeste MG (Edital 19/2026), IFB (Chamadas 4 e 11/2026), IFMT, IFSULDEMINAS Inconfidentes, Secti-PE, UnB EaD 2027 (VestibulandoWeb), UFMS, IFRN, IFPE, Hora Brasil, IF Baiano Alagoinhas (Edital 21/2026), PEBSP (IFRS Bento 11/10, IFSP São José do Rio Preto, IF Sudeste MG 2027.1, IFCE IA), VestibulandoWeb (UFMS, UnB UAB), UEG, UFRPE, Secti-PE; 17h58: PEBSP (especializações 09/10, IFRS Bento 11/10, IFG Anápolis, UEM/Unicentro, IF Baiano), VestibulandoWeb (UnB EaD 2027), buscas IFPE/UAB/IF EaD; 23h15: IFRS Bento (notícia oficial e site de cursos), PEBSP (especializações 09/10, IFNMG, IFRS), buscas IFPE/UFPI/FIC, IFMT (portal, CREAD/UAB, Edital 140/2026), Prefeitura de Lucas do Rio Verde"
     }
   ],
-  "ultimaExecucao": "2026-12-11T17:58:00-03:00"
+  "ultimaExecucao": "2026-12-12T06:58:00-03:00"
 }
