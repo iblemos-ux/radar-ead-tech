@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-12",
+  "atualizadoEm": "2026-12-13",
   "oportunidades": [
     {
       "id": "see-pe-etepac-ead-2027-1-desenvolvimento-sistemas",
@@ -8140,8 +8140,8 @@
       "viabilidade": "C",
       "linkEdital": "https://ingresso.ifbaiano.edu.br/wp-content/uploads/2026/11/Edital-001_PROSEL-EaD-modalidade-Subsequente-Campus-Ruy-Barbosa-ano-letivo-2027.pdf",
       "linkInscricao": "https://ingresso.ifbaiano.edu.br/concursos/subsequente-ead-ruy-barbosa-2027/",
-      "dataVerificacao": "2026-12-11",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: ingresso.ifbaiano.edu.br sem leitura automática nesta execução (18/11, 06h58). Matéria do PEBSP de 18/11/2026 informa o Edital 001/2026 do Campus Ruy Barbosa com Técnico em Informática EaD (70 vagas), Secretaria Escolar, Multimeios Didáticos e Vendas (fora da área), inscrições de 19/11/2026 a 08/01/2027, sem taxa, por ordem de inscrição, resultado final previsto para 05/02/2027. Tende a D, como os demais subsequentes EaD do IF Baiano (20% de carga horária presencial no polo na Bahia). Falta ler o edital (linkEdital) para confirmar encontros presenciais e residência. 19/11 (17h58): ingresso.ifbaiano.edu.br e ifbaiano.edu.br seguem bloqueando leitura automática (robots); títulos das páginas oficiais aparecem na busca (\"Cursos Técnicos Subsequentes EaD em Ruy Barbosa para 2027\"; notícia \"230 vagas\"). PEBSP acrescenta: 50% das vagas para egressos de escola pública, desempate pela maior idade, homologação preliminar 14/01/2027, resultado preliminar 03/02/2027 e final 05/02/2027. 25/11 (06h59): nova tentativa de leitura do edital oficial sem sucesso (acesso automático não autorizado); pendência mantida. 09/12 (06h58): nova tentativa de ler o edital e a página de inscrição sem sucesso (acesso automático não autorizado). PEBSP (?p=52466) repete: polos Ruy Barbosa e Macajuba, inscrição gratuita sem prova, atendimento presencial opcional nos polos. Falta ler o PDF do Edital 001/2026 (linkEdital) para confirmar a presença exigida durante o curso. 10/12 (06h58): edital 2027 não apareceu em buscas e a leitura direta do PDF em ingresso.ifbaiano.edu.br não foi autorizada; pendência mantida (falta ler o PDF do edital indicado em linkEdital/linkInscricao). 11/12 (06h58): buscas não trouxeram fonte oficial legível com os dados pendentes; pendência mantida.",
+      "dataVerificacao": "2026-12-13",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: ingresso.ifbaiano.edu.br sem leitura automática nesta execução (18/11, 06h58). Matéria do PEBSP de 18/11/2026 informa o Edital 001/2026 do Campus Ruy Barbosa com Técnico em Informática EaD (70 vagas), Secretaria Escolar, Multimeios Didáticos e Vendas (fora da área), inscrições de 19/11/2026 a 08/01/2027, sem taxa, por ordem de inscrição, resultado final previsto para 05/02/2027. Tende a D, como os demais subsequentes EaD do IF Baiano (20% de carga horária presencial no polo na Bahia). Falta ler o edital (linkEdital) para confirmar encontros presenciais e residência. 19/11 (17h58): ingresso.ifbaiano.edu.br e ifbaiano.edu.br seguem bloqueando leitura automática (robots); títulos das páginas oficiais aparecem na busca (\"Cursos Técnicos Subsequentes EaD em Ruy Barbosa para 2027\"; notícia \"230 vagas\"). PEBSP acrescenta: 50% das vagas para egressos de escola pública, desempate pela maior idade, homologação preliminar 14/01/2027, resultado preliminar 03/02/2027 e final 05/02/2027. 25/11 (06h59): nova tentativa de leitura do edital oficial sem sucesso (acesso automático não autorizado); pendência mantida. 09/12 (06h58): nova tentativa de ler o edital e a página de inscrição sem sucesso (acesso automático não autorizado). PEBSP (?p=52466) repete: polos Ruy Barbosa e Macajuba, inscrição gratuita sem prova, atendimento presencial opcional nos polos. Falta ler o PDF do Edital 001/2026 (linkEdital) para confirmar a presença exigida durante o curso. 10/12 (06h58): edital 2027 não apareceu em buscas e a leitura direta do PDF em ingresso.ifbaiano.edu.br não foi autorizada; pendência mantida (falta ler o PDF do edital indicado em linkEdital/linkInscricao). 11/12 (06h58): buscas não trouxeram fonte oficial legível com os dados pendentes; pendência mantida. 13/12 (06h58): PEBSP (?p=52466) traz links oficiais do edital e da inscrição, mas a leitura do PDF em ingresso.ifbaiano.edu.br segue não autorizada; pendência mantida (falta ler o PDF indicado em linkEdital).",
       "fontes": [
         "https://www.pebsp.com/com-230-vagas-gratuitas-o-if-baiano-oferece-cursos-tecnicos-em-2027-dcs/",
         "https://ingresso.ifbaiano.edu.br/wp-content/uploads/2026/11/Edital-001_PROSEL-EaD-modalidade-Subsequente-Campus-Ruy-Barbosa-ano-letivo-2027.pdf",
@@ -8366,7 +8366,7 @@
       ]
     },
     {
-      "dataVerificacao": "2026-12-11",
+      "dataVerificacao": "2026-12-13",
       "primeiraDeteccao": "2026-11-19",
       "id": "ifbaiano-remanso-001-2026-informatica",
       "curso": "Técnico em Informática (subsequente EaD)",
@@ -8392,7 +8392,7 @@
       "viabilidade": "C",
       "linkEdital": "",
       "linkInscricao": "https://ingresso.ifbaiano.edu.br/concursos/subsequente-ead-remanso-2027/",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: ingresso.ifbaiano.edu.br e ifbaiano.edu.br bloqueiam leitura automática (robots); títulos das páginas oficiais aparecem na busca. Edital 001 EaD do Campus Remanso (ano letivo 2027): turma só abre com 50% das vagas ocupadas (item 1.2); falta ler o edital oficial (página de inscrição) para confirmar presença e residência. Tende a D (encontros presenciais no polo na BA). 11/12/2026 (17h58): Bahia Notícias (19/11/2026) confirma oferta semipresencial (~80% EaD, 20% presencial) em Remanso e Casa Nova, inscrições até 08/01/2027, página https://ingresso.ifbaiano.edu.br/concursos/subsequente-ead-remanso-2027/ — página oficial ainda não pôde ser lida automaticamente; mantida C (tende a D).",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: ingresso.ifbaiano.edu.br e ifbaiano.edu.br bloqueiam leitura automática (robots); títulos das páginas oficiais aparecem na busca. Edital 001 EaD do Campus Remanso (ano letivo 2027): turma só abre com 50% das vagas ocupadas (item 1.2); falta ler o edital oficial (página de inscrição) para confirmar presença e residência. Tende a D (encontros presenciais no polo na BA). 11/12/2026 (17h58): Bahia Notícias (19/11/2026) confirma oferta semipresencial (~80% EaD, 20% presencial) em Remanso e Casa Nova, inscrições até 08/01/2027, página https://ingresso.ifbaiano.edu.br/concursos/subsequente-ead-remanso-2027/ — página oficial ainda não pôde ser lida automaticamente; mantida C (tende a D). 13/12 (06h58): busca restrita ao IF Baiano não trouxe o edital do Campus Remanso em fonte oficial legível; pendência mantida.",
       "fontes": [
         "https://blog.pensarcursos.com.br/cursos-tecnicos-ead-terao-380-vagas-com-inscricoes-entre-17-de-novembro-e-8-de-janeiro-de-2027/",
         "https://bahiareconcavo.com.br/2026/11/18/if-baiano-abre-selecao-para-770-vagas-de-cursos-tecnicos-a-distancia/",
@@ -8456,7 +8456,7 @@
       ]
     },
     {
-      "dataVerificacao": "2026-12-07",
+      "dataVerificacao": "2026-12-13",
       "primeiraDeteccao": "2026-11-19",
       "id": "ifbaiano-urucuca-15-2026-informatica",
       "curso": "Técnico em Informática (subsequente EaD)",
@@ -8482,7 +8482,7 @@
       "viabilidade": "C",
       "linkEdital": "https://www.ifbaiano.edu.br/unidades/urucuca/files/2026/11/Edital.pdf",
       "linkInscricao": "https://ingresso.ifbaiano.edu.br/concursos/subsequentes-ead-polos-ibirataia-gandu-urucuca-2027/",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: ingresso.ifbaiano.edu.br e ifbaiano.edu.br bloqueiam leitura automática (robots); títulos das páginas oficiais aparecem na busca. Edital nº 15/2026 do Campus Uruçuca (diferente do 11/2026 já registrado), polos Ibirataia e Gandu; turno diverge na fonte (noturno/diurno) e matrícula citada como 15 a 19/01/2027, antes do resultado final — inconsistência a esclarecer. Falta ler https://www.ifbaiano.edu.br/unidades/urucuca/files/2026/11/Edital.pdf. Tende a D (encontros presenciais no polo na BA). 25/11 (06h59): nova tentativa de leitura do edital oficial sem sucesso (acesso automático não autorizado); pendência mantida. 06/12 (06h58): nova tentativa de leitura da fonte oficial sem sucesso (pedido de acesso automático não respondido); pendência mantida. 07/12 (06h58): leitura automática das fontes oficiais segue indisponível nesta execução (sem autorização de acesso); buscas não trouxeram fonte oficial alternativa. Pendência mantida.",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: ingresso.ifbaiano.edu.br e ifbaiano.edu.br bloqueiam leitura automática (robots); títulos das páginas oficiais aparecem na busca. Edital nº 15/2026 do Campus Uruçuca (diferente do 11/2026 já registrado), polos Ibirataia e Gandu; turno diverge na fonte (noturno/diurno) e matrícula citada como 15 a 19/01/2027, antes do resultado final — inconsistência a esclarecer. Falta ler https://www.ifbaiano.edu.br/unidades/urucuca/files/2026/11/Edital.pdf. Tende a D (encontros presenciais no polo na BA). 25/11 (06h59): nova tentativa de leitura do edital oficial sem sucesso (acesso automático não autorizado); pendência mantida. 06/12 (06h58): nova tentativa de leitura da fonte oficial sem sucesso (pedido de acesso automático não respondido); pendência mantida. 07/12 (06h58): leitura automática das fontes oficiais segue indisponível nesta execução (sem autorização de acesso); buscas não trouxeram fonte oficial alternativa. Pendência mantida. 13/12 (06h58): busca restrita ao IF Baiano trouxe só editais antigos de Urucuca (11/2026 e remanescentes 2025); edital 15/2026 segue sem fonte oficial legível; pendência mantida.",
       "fontes": [
         "https://www.f5cariri.com.br/2026/11/instituto-federal-abre-440-vagas.html",
         "https://www.ifbaiano.edu.br/unidades/urucuca/2026/11/16/if-baiano-abre-440-vagas-em-cursos-tecnicos-ead-nos-polos-de-ibirataia-e-gandu/"
@@ -9517,7 +9517,7 @@
       "viabilidade": "D",
       "linkEdital": "https://qselecao.ifce.edu.br/download.aspx?cod_arquivo_download=75814",
       "linkInscricao": "https://qselecao.ifce.edu.br",
-      "dataVerificacao": "2026-12-10",
+      "dataVerificacao": "2026-12-13",
       "primeiraDeteccao": "2026-12-10",
       "fontes": [
         "https://www.pebsp.com/ifce-abre-520-vagas-remanescentes-em-cursos-tecnicos-de-13-campi-dcs/",
@@ -9535,7 +9535,7 @@
       "instituicao": "IFCE · Campus Limoeiro do Norte",
       "vagas": "10 (vagas remanescentes, turno noite; fonte secundária)",
       "polos": "Campus Limoeiro do Norte (CE)",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: o PDF do Edital 26/2026 no Q-Seleção (linkEdital) não pôde ser lido automaticamente nesta execução. PEBSP (edital publicado em 04/12/2026) informa inscrições de 07 a 21/12/2026 e resultado final em 08/01/2027. Viabilidade D com base na página oficial do curso (aulas presenciais semanais no campus no Ceará; mesmo curso do registro ifce-22-2026-informatica-internet, oferta anterior). Demais cursos de TI do edital são presenciais (Canindé, Guaramiranga, Iguatu, Jaguaruana, Tauá, Umirim, Paracuru Redes) e ficam fora do escopo."
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: o PDF do Edital 26/2026 no Q-Seleção (linkEdital) não pôde ser lido automaticamente nesta execução. PEBSP (edital publicado em 04/12/2026) informa inscrições de 07 a 21/12/2026 e resultado final em 08/01/2027. Viabilidade D com base na página oficial do curso (aulas presenciais semanais no campus no Ceará; mesmo curso do registro ifce-22-2026-informatica-internet, oferta anterior). Demais cursos de TI do edital são presenciais (Canindé, Guaramiranga, Iguatu, Jaguaruana, Tauá, Umirim, Paracuru Redes) e ficam fora do escopo. 13/12 (06h58): PEBSP (06/12) repete dados e link oficial (qselecao.ifce.edu.br, cod_arquivo_download=75814), mas a leitura do PDF não foi autorizada; mantido."
     },
     {
       "tipo": "Técnico",
@@ -9579,6 +9579,21 @@
     }
   ],
   "verificacoes": [
+    {
+      "data": "2026-12-13",
+      "resumo": "06h58 (portais Norte/Nordeste: buscas em IFPE, IF Baiano, IFCE/IFRN/IFPB/IFMA/IFPI, IFPA/IFAM/IFRO/IFTO/IFAP, UFPE/UFRPE/UPE e buscas temáticas; 8 itens de agregadores (PEBSP via busca, Correio, Blog do Vestibular) conferidos; leitura direta da página inicial do PEBSP não autorizada): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IF Baiano Santo Estêvão (já registrado), Ruy Barbosa 001/2026 (já registrado), IFSULDEMINAS 246/2026 (já registrado), IFNMG Teófilo Otoni 243/244/2026 (já registrado), IFCE 26/2026 remanescentes (já registrado), IFCE Práticas Pedagógicas Inclusivas (não TI, só professores do CE), USP/Esalq IA na Educação (já registrado), UnB UAB 2027 (Turismo e Libras, não TI). Pendências C revisadas (IF Baiano Ruy Barbosa, Remanso, Urucuca; IFCE 26/2026): mantidas, PDFs oficiais sem leitura automática autorizada.",
+      "novas": 0,
+      "fontesConsultadas": [
+        "https://www.pebsp.com/?p=52466",
+        "https://www.pebsp.com/?p=52995",
+        "https://www.pebsp.com/?p=52861",
+        "https://www.pebsp.com/?p=52760",
+        "https://www.pebsp.com/ifce-abre-520-vagas-remanescentes-em-cursos-tecnicos-de-13-campi-dcs/",
+        "https://www.correio24horas.com.br/minha-bahia/if-baiano-abre-160-vagas-em-cursos-tecnicos-gratuitos-a-distancia-1126",
+        "https://www.blogdovestibular.com/vestibular/inscricao-unb-ead-2027.html",
+        "https://www.pebsp.com/?p=52902"
+      ]
+    },
     {
       "data": "2026-12-12",
       "resumo": "06h58 (portais Norte/Nordeste: buscas restritas em IFPE, IFSertãoPE, IF Baiano, UFPE/CIn, UFRPE, UPE e buscas temáticas; 9 itens de agregadores (PEBSP, Click Petróleo, Hora Brasil via busca) conferidos; leitura direta da página inicial do PEBSP não autorizada): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IF Goiano 33/2026 Esp. IA (já registrado), Ifes Esp. IA 'até 19 de dezembro' (matéria de 2025, edital 157/2025 já registrado), IFCE Fortaleza 27/2026 extensão Introdução à Ciência de Dados (presencial em Fortaleza, encerrado em 04/08), IFSULDEMINAS Muzambinho FIC IA Essencial e IFB CP 11/2026 (já encerrados), UnB IA na Pesquisa e CIn-UFPE Deep Learning (já registrados). Etepac EaD 2027.1 Desenvolvimento de Sistemas passou a INSCRIÇÕES ENCERRADAS (fim em 11/12, sem prorrogação localizada). Pendências C revisadas (IF Baiano Itaberaba 46/2026, Remanso, Urucuca): mantidas, edital específico não localizado em fonte oficial legível. 12h58 (portais CO/SE: buscas em IFG, IF Goiano, IFMS, IFMT, Ifes, IFRJ, IFF, IFSP, IF Sudeste MG, IFMG, UnB, UFG, UFMG, UFJF, UFF, UFRJ, UFMS e buscas temáticas; 6 itens de agregadores (PEBSP via busca) conferidos; leitura direta das páginas iniciais do PEBSP e Hora Brasil não autorizada): nenhuma oportunidade nova. Conferidos e fora do escopo: Ifes/Cefor Edital 102/2026 (especializações EaD em Design Educacional, Tecnologias Digitais na Educação e Docência EaD, não TI), IFSP SPO 115/2026 (Esp. Proeja, encerrada), IF Goiano 09/2026 graduações de TI (presenciais em GO), USP FEA IA Generativa em Marketing (já registrada, encerrada). Pendências C revisadas (UFMT 31/2026 BCT, Secti-PE IA para Todos): mantidas, sem fonte oficial legível. 17h58 (portais Sul e programas nacionais: buscas restritas em IFSC, IFPR, IFRS, IFSul, IFFar, IFC, UTFPR, UFSC, UFRGS, UAB/CAPES, EV.G, Aprenda Mais, Secretaria de Educação de PE, UFRPE EaD e buscas temáticas; 5 itens de agregadores (PEBSP e A Tarde via busca) conferidos): nenhuma oportunidade nova. Conferidos e fora do escopo: IFSC Florianópolis-Continente Edital 24/DEING/2027/1 (Esp. Tecnologias para Educação Profissional e Tecnológica) e IFMG São João Evangelista Edital 1201/2026 (Esp. Ensino e Tecnologias Educacionais e Meio Ambiente), não TI. Pendências C revisadas (IF Baiano Remanso e Ruy Barbosa): mantidas; matéria de A Tarde (18/11) confirma datas, mas edital oficial segue não localizado.",
@@ -11275,29 +11290,7 @@
         "https://www.pebsp.com/instituto-federal-libera-mais-de-4-mil-vagas-em-cursos-tecnicos-gratuitos-dcs/",
         "https://www.pebsp.com/instituto-federal-reabre-inscricoes-para-o-curso-tecnico-gratuito-em-informatica-para-internet-ead-dcs/"
       ]
-    },
-    {
-      "data": "2026-10-14",
-      "resumo": "06h58: nenhuma oportunidade nova de TI. IF Sudeste MG Edital 36/2026 (técnicos EaD 2027/1, inscrições até 19/10) sem curso de TI; IFSertãoPE Edital 115/2026 (subsequentes) sem TI; especializações EaD com prazo em outubro (UNILAB, IFRO, IFBA, IFFar) fora da área. Sem prorrogação localizada para os técnicos EaD do IF Baiano (encerram em 16/10). Sem alertas de 7/3/1 dia hoje. 12h58: +1 oportunidade aguardando confirmação oficial: FIC Fundamentos de IA do IFSULDEMINAS Inconfidentes (Edital 50/2026, Turma 3, inscrições até 18/10; portal oficial e SUAP inacessíveis à leitura automática, C). IFTO Araguatins Edital 33/2026 (vagas remanescentes de ADS EaD, encerrado em 28/09) não registrado por falta de acesso à página oficial. Sem prorrogação localizada para os técnicos EaD do IF Baiano. 17h58: nenhuma novidade de TI. IFSC (5 especializações 2027/1, até 20/10) sem curso EaD de TI; IF Baiano Itapetinga Edital 12/2026 (técnicos EaD, até 16/10) sem TI; FURG vagas remanescentes só presenciais; UnB/UAB 2027/1 sem computação. IFSULDEMINAS Inconfidentes FIC IA ainda sem confirmação oficial. 23h30 (manual, a pedido): +4 do Ingresso IFPE 2027.1 (Edital 41/2026, inscrições de 14/10 a 12/11): ADS PRESENCIAL em Paulista (B, Região Metropolitana do Recife), Garanhuns, Palmares e Belo Jardim (D, distantes). O único curso EaD do processo é um técnico subsequente no polo Recife (30 vagas, encontros quinzenais aos sábados, item 1.2), com nome ainda não divulgado nas fontes acessíveis.",
-      "novas": 5,
-      "fontesConsultadas": [
-        "pebsp.com",
-        "vestibulandoweb.com.br",
-        "ifsudestemg.edu.br",
-        "ifsertaope.edu.br",
-        "ingresso.ifbaiano.edu.br",
-        "estudante.ifpb.edu.br",
-        "f5cariri.com.br",
-        "horabrasil.com.br",
-        "pebsp.com/ifto-37-vagas-remanescentes-ads-ead",
-        "ifsc.edu.br",
-        "ingresso.ifbaiano.edu.br/concursos/subsequente-ead-2027-itapetinga",
-        "psvo.furg.br",
-        "ifg.edu.br",
-        "portal.ifpe.edu.br (campi Paulista, Garanhuns, Palmares, Jaboatão, EaD)",
-        "funcern.br (Edital 41/2026)"
-      ]
     }
   ],
-  "ultimaExecucao": "2026-12-12T17:58:00-03:00"
+  "ultimaExecucao": "2026-12-13T06:58:00-03:00"
 }
