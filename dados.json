@@ -9403,8 +9403,8 @@
       "viabilidade": "C",
       "linkEdital": "https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes",
       "linkInscricao": "https://www.ufmt.br/ingressoead",
-      "dataVerificacao": "2026-12-12",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a página oficial da Central de Ingresso EaD da UFMT (linkEdital) não pôde ser lida automaticamente nesta execução. Dados do PEBSP de 07/12/2026. Tende a D: 720 h de encontros presenciais em polos de Mato Grosso com frequência mínima de 75%. Curso de entrada (1º ciclo) dos bacharelados de 2º ciclo da FCT/UFMT em IA, Ciência de Dados e Engenharia de Software (ver registros ufmt-023-2026). 09/12 (12h58): taxa de R$ 90 e regras de isenção anotadas (PEBSP); página oficial do edital (https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes) não pôde ser lida automaticamente; tende a D pelas 720 h presenciais em MT. 10/12 (12h58): nova tentativa; a página oficial do edital continua sem leitura automática e não apareceu em busca. Falta ler a página https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes e o PDF do Edital 31/2026. Prazo de isenção termina hoje (10/12). 12/12 (12h58): buscas não trouxeram a página oficial do Edital 31/2026 em versão legível (só editais de tutoria/formadores no setec.ufmt.br); pendência mantida. Falta ler https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes.",
+      "dataVerificacao": "2026-12-13",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a página oficial da Central de Ingresso EaD da UFMT (linkEdital) não pôde ser lida automaticamente nesta execução. Dados do PEBSP de 07/12/2026. Tende a D: 720 h de encontros presenciais em polos de Mato Grosso com frequência mínima de 75%. Curso de entrada (1º ciclo) dos bacharelados de 2º ciclo da FCT/UFMT em IA, Ciência de Dados e Engenharia de Software (ver registros ufmt-023-2026). 09/12 (12h58): taxa de R$ 90 e regras de isenção anotadas (PEBSP); página oficial do edital (https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes) não pôde ser lida automaticamente; tende a D pelas 720 h presenciais em MT. 10/12 (12h58): nova tentativa; a página oficial do edital continua sem leitura automática e não apareceu em busca. Falta ler a página https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes e o PDF do Edital 31/2026. Prazo de isenção termina hoje (10/12). 12/12 (12h58): buscas não trouxeram a página oficial do Edital 31/2026 em versão legível (só editais de tutoria/formadores no setec.ufmt.br); pendência mantida. Falta ler https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes. 13/12 (12h58): nova tentativa; página oficial do edital segue sem leitura automática e a busca só traz editais de tutoria/formadores do setec.ufmt.br. Pendência mantida.",
       "fontes": [
         "https://www.pebsp.com/ufmt-abre-276-vagas-para-bacharelado-em-ciencia-e-tecnologia-ead/",
         "https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes"
@@ -9581,7 +9581,7 @@
   "verificacoes": [
     {
       "data": "2026-12-13",
-      "resumo": "06h58 (portais Norte/Nordeste: buscas em IFPE, IF Baiano, IFCE/IFRN/IFPB/IFMA/IFPI, IFPA/IFAM/IFRO/IFTO/IFAP, UFPE/UFRPE/UPE e buscas temáticas; 8 itens de agregadores (PEBSP via busca, Correio, Blog do Vestibular) conferidos; leitura direta da página inicial do PEBSP não autorizada): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IF Baiano Santo Estêvão (já registrado), Ruy Barbosa 001/2026 (já registrado), IFSULDEMINAS 246/2026 (já registrado), IFNMG Teófilo Otoni 243/244/2026 (já registrado), IFCE 26/2026 remanescentes (já registrado), IFCE Práticas Pedagógicas Inclusivas (não TI, só professores do CE), USP/Esalq IA na Educação (já registrado), UnB UAB 2027 (Turismo e Libras, não TI). Pendências C revisadas (IF Baiano Ruy Barbosa, Remanso, Urucuca; IFCE 26/2026): mantidas, PDFs oficiais sem leitura automática autorizada.",
+      "resumo": "06h58 (portais Norte/Nordeste: buscas em IFPE, IF Baiano, IFCE/IFRN/IFPB/IFMA/IFPI, IFPA/IFAM/IFRO/IFTO/IFAP, UFPE/UFRPE/UPE e buscas temáticas; 8 itens de agregadores (PEBSP via busca, Correio, Blog do Vestibular) conferidos; leitura direta da página inicial do PEBSP não autorizada): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IF Baiano Santo Estêvão (já registrado), Ruy Barbosa 001/2026 (já registrado), IFSULDEMINAS 246/2026 (já registrado), IFNMG Teófilo Otoni 243/244/2026 (já registrado), IFCE 26/2026 remanescentes (já registrado), IFCE Práticas Pedagógicas Inclusivas (não TI, só professores do CE), USP/Esalq IA na Educação (já registrado), UnB UAB 2027 (Turismo e Libras, não TI). Pendências C revisadas (IF Baiano Ruy Barbosa, Remanso, Urucuca; IFCE 26/2026): mantidas, PDFs oficiais sem leitura automática autorizada. 12h58 (portais CO/SE: buscas restritas em IFG, IFB, IFMS, IFMT, IFMG, IFSP, IFES, IFF, IFRJ, CEFET-RJ/MG, UFMG, UFU, UFJF, UFOP, UFF, UNIFESP, UFSCar e buscas temáticas; 10 itens de agregadores conferidos): nenhuma oportunidade nova. Fora do escopo: Ifes/Cefor Edital 102/2026 (especializações em Design Educacional, Tecnologias Digitais Aplicadas à Educação e Docência EaD, não TI), IFSC 24/DEING/2027/1 e IFMG São João Evangelista 1201/2026 (educação e meio ambiente). Já registrados: IFNMG Teófilo Otoni 243/244, IFSULDEMINAS 246/2026, IF Goiano 33/2026. FICs de IA do IFSULDEMINAS Muzambinho (Editais 110 e 113/2026, encerrados em 23/10/2026) vistos só no PEBSP; página oficial do campus sem leitura automática, não registrados. Pendência C da UFMT 31/2026 revisada: página oficial segue sem leitura automática.",
       "novas": 0,
       "fontesConsultadas": [
         "https://www.pebsp.com/?p=52466",
@@ -9591,7 +9591,14 @@
         "https://www.pebsp.com/ifce-abre-520-vagas-remanescentes-em-cursos-tecnicos-de-13-campi-dcs/",
         "https://www.correio24horas.com.br/minha-bahia/if-baiano-abre-160-vagas-em-cursos-tecnicos-gratuitos-a-distancia-1126",
         "https://www.blogdovestibular.com/vestibular/inscricao-unb-ead-2027.html",
-        "https://www.pebsp.com/?p=52902"
+        "https://www.pebsp.com/?p=52902",
+        "https://www.pebsp.com/?p=53158",
+        "https://www.pebsp.com/?p=53290",
+        "https://www.pebsp.com/instituto-federal-abre-240-vagas-para-especializacoes-ead/",
+        "https://www.pebsp.com/ifnmg-abre-90-vagas-no-curso-tecnico-em-informatica-para-internet-ead/",
+        "https://www.pebsp.com/instituto-federal-abre-100-vagas-gratuitas-para-aprender-inteligencia-artificial-do-zero/",
+        "https://www.pebsp.com/ifsuldeminas-abre-100-vagas-em-ia-para-pequenos-negocios/",
+        "https://www.pebsp.com/8-cursos-gratuitos-e-ead-do-ifsuldeminas-abrem-800-vagas/"
       ]
     },
     {
@@ -11292,5 +11299,5 @@
       ]
     }
   ],
-  "ultimaExecucao": "2026-12-13T06:58:00-03:00"
+  "ultimaExecucao": "2026-12-13T12:58:00-03:00"
 }
