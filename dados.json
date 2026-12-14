@@ -8140,8 +8140,8 @@
       "viabilidade": "C",
       "linkEdital": "https://ingresso.ifbaiano.edu.br/wp-content/uploads/2026/11/Edital-001_PROSEL-EaD-modalidade-Subsequente-Campus-Ruy-Barbosa-ano-letivo-2027.pdf",
       "linkInscricao": "https://ingresso.ifbaiano.edu.br/concursos/subsequente-ead-ruy-barbosa-2027/",
-      "dataVerificacao": "2026-12-13",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: ingresso.ifbaiano.edu.br sem leitura automática nesta execução (18/11, 06h58). Matéria do PEBSP de 18/11/2026 informa o Edital 001/2026 do Campus Ruy Barbosa com Técnico em Informática EaD (70 vagas), Secretaria Escolar, Multimeios Didáticos e Vendas (fora da área), inscrições de 19/11/2026 a 08/01/2027, sem taxa, por ordem de inscrição, resultado final previsto para 05/02/2027. Tende a D, como os demais subsequentes EaD do IF Baiano (20% de carga horária presencial no polo na Bahia). Falta ler o edital (linkEdital) para confirmar encontros presenciais e residência. 19/11 (17h58): ingresso.ifbaiano.edu.br e ifbaiano.edu.br seguem bloqueando leitura automática (robots); títulos das páginas oficiais aparecem na busca (\"Cursos Técnicos Subsequentes EaD em Ruy Barbosa para 2027\"; notícia \"230 vagas\"). PEBSP acrescenta: 50% das vagas para egressos de escola pública, desempate pela maior idade, homologação preliminar 14/01/2027, resultado preliminar 03/02/2027 e final 05/02/2027. 25/11 (06h59): nova tentativa de leitura do edital oficial sem sucesso (acesso automático não autorizado); pendência mantida. 09/12 (06h58): nova tentativa de ler o edital e a página de inscrição sem sucesso (acesso automático não autorizado). PEBSP (?p=52466) repete: polos Ruy Barbosa e Macajuba, inscrição gratuita sem prova, atendimento presencial opcional nos polos. Falta ler o PDF do Edital 001/2026 (linkEdital) para confirmar a presença exigida durante o curso. 10/12 (06h58): edital 2027 não apareceu em buscas e a leitura direta do PDF em ingresso.ifbaiano.edu.br não foi autorizada; pendência mantida (falta ler o PDF do edital indicado em linkEdital/linkInscricao). 11/12 (06h58): buscas não trouxeram fonte oficial legível com os dados pendentes; pendência mantida. 13/12 (06h58): PEBSP (?p=52466) traz links oficiais do edital e da inscrição, mas a leitura do PDF em ingresso.ifbaiano.edu.br segue não autorizada; pendência mantida (falta ler o PDF indicado em linkEdital).",
+      "dataVerificacao": "2026-12-14",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: ingresso.ifbaiano.edu.br sem leitura automática nesta execução (18/11, 06h58). Matéria do PEBSP de 18/11/2026 informa o Edital 001/2026 do Campus Ruy Barbosa com Técnico em Informática EaD (70 vagas), Secretaria Escolar, Multimeios Didáticos e Vendas (fora da área), inscrições de 19/11/2026 a 08/01/2027, sem taxa, por ordem de inscrição, resultado final previsto para 05/02/2027. Tende a D, como os demais subsequentes EaD do IF Baiano (20% de carga horária presencial no polo na Bahia). Falta ler o edital (linkEdital) para confirmar encontros presenciais e residência. 19/11 (17h58): ingresso.ifbaiano.edu.br e ifbaiano.edu.br seguem bloqueando leitura automática (robots); títulos das páginas oficiais aparecem na busca (\"Cursos Técnicos Subsequentes EaD em Ruy Barbosa para 2027\"; notícia \"230 vagas\"). PEBSP acrescenta: 50% das vagas para egressos de escola pública, desempate pela maior idade, homologação preliminar 14/01/2027, resultado preliminar 03/02/2027 e final 05/02/2027. 25/11 (06h59): nova tentativa de leitura do edital oficial sem sucesso (acesso automático não autorizado); pendência mantida. 09/12 (06h58): nova tentativa de ler o edital e a página de inscrição sem sucesso (acesso automático não autorizado). PEBSP (?p=52466) repete: polos Ruy Barbosa e Macajuba, inscrição gratuita sem prova, atendimento presencial opcional nos polos. Falta ler o PDF do Edital 001/2026 (linkEdital) para confirmar a presença exigida durante o curso. 10/12 (06h58): edital 2027 não apareceu em buscas e a leitura direta do PDF em ingresso.ifbaiano.edu.br não foi autorizada; pendência mantida (falta ler o PDF do edital indicado em linkEdital/linkInscricao). 11/12 (06h58): buscas não trouxeram fonte oficial legível com os dados pendentes; pendência mantida. 13/12 (06h58): PEBSP (?p=52466) traz links oficiais do edital e da inscrição, mas a leitura do PDF em ingresso.ifbaiano.edu.br segue não autorizada; pendência mantida (falta ler o PDF indicado em linkEdital). 14/12 (12h58): busca pelo número do edital não retornou o PDF oficial; pendência mantida (falta ler o PDF do edital no portal ingresso.ifbaiano.edu.br).",
       "fontes": [
         "https://www.pebsp.com/com-230-vagas-gratuitas-o-if-baiano-oferece-cursos-tecnicos-em-2027-dcs/",
         "https://ingresso.ifbaiano.edu.br/wp-content/uploads/2026/11/Edital-001_PROSEL-EaD-modalidade-Subsequente-Campus-Ruy-Barbosa-ano-letivo-2027.pdf",
@@ -9105,7 +9105,7 @@
     {
       "mensalidade": "Gratuito (instituição federal)",
       "aulasSincronas": "NÃO INFORMADO",
-      "dataVerificacao": "2026-12-10",
+      "dataVerificacao": "2026-12-14",
       "primeiraDeteccao": "2026-11-28",
       "id": "ifbaiano-itaberaba-46-2026-informatica-iacu",
       "curso": "Técnico em Informática (subsequente EaD, polo Iaçu)",
@@ -9129,7 +9129,7 @@
       "viabilidade": "C",
       "linkEdital": "",
       "linkInscricao": "https://ingresso.ifbaiano.edu.br/concursos/subsequente-ead-iacu-itaberaba-2027/",
-      "observacoes": "Página oficial do processo lida; falta ler o PDF do Edital 46/2026 e a 1ª retificação (links na página de inscrição) para confirmar polos, presença e residência. Tende a D (padrão de presença no polo na BA). 08/12 (06h58): leitura automática das fontes oficiais indisponível nesta execução (pedido de acesso não respondido); buscas não trouxeram fonte oficial alternativa. Pendência mantida. 10/12 (06h58): edital 2027 não apareceu em buscas e a leitura direta do PDF em ingresso.ifbaiano.edu.br não foi autorizada; pendência mantida (falta ler o PDF do edital indicado em linkEdital/linkInscricao).",
+      "observacoes": "Página oficial do processo lida; falta ler o PDF do Edital 46/2026 e a 1ª retificação (links na página de inscrição) para confirmar polos, presença e residência. Tende a D (padrão de presença no polo na BA). 08/12 (06h58): leitura automática das fontes oficiais indisponível nesta execução (pedido de acesso não respondido); buscas não trouxeram fonte oficial alternativa. Pendência mantida. 10/12 (06h58): edital 2027 não apareceu em buscas e a leitura direta do PDF em ingresso.ifbaiano.edu.br não foi autorizada; pendência mantida (falta ler o PDF do edital indicado em linkEdital/linkInscricao). 14/12 (12h58): busca pelo número do edital não retornou o PDF oficial; pendência mantida (falta ler o PDF do edital no portal ingresso.ifbaiano.edu.br).",
       "fontes": [
         "https://ingresso.ifbaiano.edu.br/concursos/subsequente-ead-iacu-itaberaba-2027/",
         "https://ingresso.ifbaiano.edu.br/concursos"
@@ -9403,8 +9403,8 @@
       "viabilidade": "C",
       "linkEdital": "https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes",
       "linkInscricao": "https://www.ufmt.br/ingressoead",
-      "dataVerificacao": "2026-12-13",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a página oficial da Central de Ingresso EaD da UFMT (linkEdital) não pôde ser lida automaticamente nesta execução. Dados do PEBSP de 07/12/2026. Tende a D: 720 h de encontros presenciais em polos de Mato Grosso com frequência mínima de 75%. Curso de entrada (1º ciclo) dos bacharelados de 2º ciclo da FCT/UFMT em IA, Ciência de Dados e Engenharia de Software (ver registros ufmt-023-2026). 09/12 (12h58): taxa de R$ 90 e regras de isenção anotadas (PEBSP); página oficial do edital (https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes) não pôde ser lida automaticamente; tende a D pelas 720 h presenciais em MT. 10/12 (12h58): nova tentativa; a página oficial do edital continua sem leitura automática e não apareceu em busca. Falta ler a página https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes e o PDF do Edital 31/2026. Prazo de isenção termina hoje (10/12). 12/12 (12h58): buscas não trouxeram a página oficial do Edital 31/2026 em versão legível (só editais de tutoria/formadores no setec.ufmt.br); pendência mantida. Falta ler https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes. 13/12 (12h58): nova tentativa; página oficial do edital segue sem leitura automática e a busca só traz editais de tutoria/formadores do setec.ufmt.br. Pendência mantida.",
+      "dataVerificacao": "2026-12-14",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a página oficial da Central de Ingresso EaD da UFMT (linkEdital) não pôde ser lida automaticamente nesta execução. Dados do PEBSP de 07/12/2026. Tende a D: 720 h de encontros presenciais em polos de Mato Grosso com frequência mínima de 75%. Curso de entrada (1º ciclo) dos bacharelados de 2º ciclo da FCT/UFMT em IA, Ciência de Dados e Engenharia de Software (ver registros ufmt-023-2026). 09/12 (12h58): taxa de R$ 90 e regras de isenção anotadas (PEBSP); página oficial do edital (https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes) não pôde ser lida automaticamente; tende a D pelas 720 h presenciais em MT. 10/12 (12h58): nova tentativa; a página oficial do edital continua sem leitura automática e não apareceu em busca. Falta ler a página https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes e o PDF do Edital 31/2026. Prazo de isenção termina hoje (10/12). 12/12 (12h58): buscas não trouxeram a página oficial do Edital 31/2026 em versão legível (só editais de tutoria/formadores no setec.ufmt.br); pendência mantida. Falta ler https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes. 13/12 (12h58): nova tentativa; página oficial do edital segue sem leitura automática e a busca só traz editais de tutoria/formadores do setec.ufmt.br. Pendência mantida. 14/12 (12h58): busca segue trazendo só editais de tutoria/formadores do setec.ufmt.br; página oficial do Edital 31/2026 não pôde ser lida automaticamente. Pendência mantida.",
       "fontes": [
         "https://www.pebsp.com/ufmt-abre-276-vagas-para-bacharelado-em-ciencia-e-tecnologia-ead/",
         "https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes"
@@ -9465,7 +9465,7 @@
     },
     {
       "mensalidade": "Gratuito",
-      "dataVerificacao": "2026-12-11",
+      "dataVerificacao": "2026-12-14",
       "primeiraDeteccao": "2026-12-09",
       "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
       "viabilidade": "C",
@@ -9491,10 +9491,11 @@
       "provasPresenciais": "NÃO INFORMADO",
       "processoSeletivo": "Inscrição livre na plataforma, segundo fonte secundária",
       "linkInscricao": "https://mooc.cefor.ifes.edu.br/v/",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a plataforma MOOC do Ifes (linkInscricao) não pôde ser lida automaticamente, e a lista oficial de cursos MOOC do Anexo III do Edital Cefor 64/2025 não cita este título (cita 'IA: Machine Learning' e 'IA: Primeiros Passos', em produção). Segundo a fonte, as atividades da turma atual devem ser concluídas até 31/12/2026. A mesma matéria cita o MOOC 'Gemini Notebook: Primeiros Passos' (25 h), não registrado por ser de ferramenta. 11/12/2026 (17h58): Unova Cursos (17/09/2026) também lista o MOOC entre sete novos cursos do Ifes, sem carga horária; nenhuma página oficial legível localizada; mantida C.",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a plataforma MOOC do Ifes (linkInscricao) não pôde ser lida automaticamente, e a lista oficial de cursos MOOC do Anexo III do Edital Cefor 64/2025 não cita este título (cita 'IA: Machine Learning' e 'IA: Primeiros Passos', em produção). Segundo a fonte, as atividades da turma atual devem ser concluídas até 31/12/2026. A mesma matéria cita o MOOC 'Gemini Notebook: Primeiros Passos' (25 h), não registrado por ser de ferramenta. 11/12/2026 (17h58): Unova Cursos (17/09/2026) também lista o MOOC entre sete novos cursos do Ifes, sem carga horária; nenhuma página oficial legível localizada; mantida C. 14/12/2026 (12h58): F5 Cariri (20/11/2026) informa 60 h, nível básico, certificado gratuito com aproveitamento mínimo de 60% e turma anual até 31/12/2026, com link direto da ficha do curso na plataforma MOOC do Ifes (https://mooc.cefor.ifes.edu.br/moodle/course/info.php?id=806), que não pôde ser lida automaticamente nesta execução; mantida C. Falta ler essa página.",
       "fontes": [
         "https://www.horabrasil.com.br/2026/12/04/cursos-gratuitos-online-de-inteligencia-artificial-com-certificado-para-comecar-2027",
-        "https://cefor.ifes.edu.br/images/stories/ANEXO_III_CURSOS_DISPONÍVEIS_NA_PLATAFORMA_MOOC_EDITAL_64.2025.pdf"
+        "https://cefor.ifes.edu.br/images/stories/ANEXO_III_CURSOS_DISPONÍVEIS_NA_PLATAFORMA_MOOC_EDITAL_64.2025.pdf",
+        "https://www.f5cariri.com.br/2026/11/instituto-federal-libera-8-cursos.html"
       ]
     },
     {
@@ -9581,14 +9582,19 @@
   "verificacoes": [
     {
       "data": "2026-12-14",
-      "resumo": "06h58 (portais Norte/Nordeste: buscas em IFPE/IFSertãoPE, IFRN/IFPB/IFCE/IFMA, IFPA/IFAM/IFRO/IFAC/IFAL/IFS, UFPE/UFRPE/UPE, UFRB/UFAL/UFS/UFPI/UFMA e buscas temáticas; 11 itens de agregadores (PEBSP, Diário do Pará, DOL, Correio, Portal N10) conferidos): nenhuma oportunidade nova. Conferidos e fora do escopo ou já registrados: IFTO Palmas Edital 78/2026 Profuncionário (Secretaria Escolar e Multimeios Didáticos, não é TI e público restrito a profissionais da educação básica), IFPA qualificação Pronatec (presencial, sem TI), IFPA EJA Agropecuária (presencial), IFPE EaD Edital 11/2026 (Esp. Ensino de Matemática, fora da área), UFRB Edital 041/2025 SI EaD (inscrições encerradas em 10/12/2025, mais de 12 meses), IFSULDEMINAS 246/2026, IF Goiano 33/2026 e IFNMG Teófilo Otoni (já registrados). Pendências C: Urucuca 15/2026 segue sem leitura do PDF oficial. Sem alertas de prazo (7/3/1 dia) para ofertas A/B/C.",
+      "resumo": "06h58 (portais Norte/Nordeste: buscas em IFPE/IFSertãoPE, IFRN/IFPB/IFCE/IFMA, IFPA/IFAM/IFRO/IFAC/IFAL/IFS, UFPE/UFRPE/UPE, UFRB/UFAL/UFS/UFPI/UFMA e buscas temáticas; 11 itens de agregadores (PEBSP, Diário do Pará, DOL, Correio, Portal N10) conferidos): nenhuma oportunidade nova. Conferidos e fora do escopo ou já registrados: IFTO Palmas Edital 78/2026 Profuncionário (Secretaria Escolar e Multimeios Didáticos, não é TI e público restrito a profissionais da educação básica), IFPA qualificação Pronatec (presencial, sem TI), IFPA EJA Agropecuária (presencial), IFPE EaD Edital 11/2026 (Esp. Ensino de Matemática, fora da área), UFRB Edital 041/2025 SI EaD (inscrições encerradas em 10/12/2025, mais de 12 meses), IFSULDEMINAS 246/2026, IF Goiano 33/2026 e IFNMG Teófilo Otoni (já registrados). Pendências C: Urucuca 15/2026 segue sem leitura do PDF oficial. Sem alertas de prazo (7/3/1 dia) para ofertas A/B/C. 12h58 (portais CO/SE: buscas restritas em IFMG, IFNMG, IFTM, IFG, IFB, IFMS, IFMT, Ifes, IFRJ, IFF, IFSP, IF Sudeste MG, IF Goiano, CEFET-MG/RJ, UFMG, UFOP, UFJF, UFU, UnB, UFG, UFMS, UFMT e buscas temáticas; 12 itens de agregadores (PEBSP, Hora Brasil, F5 Cariri via busca) conferidos; leitura direta das páginas iniciais do PEBSP e Hora Brasil não autorizada): nenhuma oportunidade nova. Já registrados ou fora do escopo: IFC 87/2026 (técnicos presenciais em SC), IF Baiano Senhor do Bonfim 27/2026 (já registrado, encerrado), IF Goiano 33/2026 e IFSULDEMINAS 246/2026 (já registrados), IFTO Paraíso FIC IA na Sala de Aula (já registrado, encerra hoje, público restrito), IFRJ CGEAD educação inclusiva e cursos AVAMEC de artes/ciências/educação física (fora de TI), pós EaD listadas pelo Hora Brasil em 03/12 (educação, contabilidade). Pendências C revisadas (UFMT 31/2026, Ifes MOOC IA para Data Science, IF Baiano Ruy Barbosa e Itaberaba/Iaçu): mantidas; Ifes MOOC ganhou carga horária (60 h) e link direto da ficha do curso por fonte secundária.",
       "novas": 0,
       "fontesConsultadas": [
         "https://www.pebsp.com/curso-tecnico-ead-do-ifto-abre-100-vagas-pelo-profuncionario/",
         "https://selecoes.ead.ifpe.edu.br/data/files/edital_112026.pdf",
         "https://www.ufrb.edu.br/portal/components/com_chronoforms5/chronoforms/uploads/documentoprosel/20251119151702_Edital_n_041_2025_-_EAD.pdf",
         "https://diariodopara.com.br/concursos-e-empregos/ifpa-tem-160-vagas-em-cursos-gratuitos-de-qualificacao-profissional-em-belem-e-interior/",
-        "https://dol.com.br/noticias/cursos--empregos/940990/ifpa-abre-vagas-para-curso-tecnico-no-para-inscricoes-gratuitas"
+        "https://dol.com.br/noticias/cursos--empregos/940990/ifpa-abre-vagas-para-curso-tecnico-no-para-inscricoes-gratuitas",
+        "https://www.pebsp.com/?p=52997",
+        "https://www.pebsp.com/2-institutos-federais-e-mec-tem-inscricoes-abertas-para-cursos-de-inteligencia-artificial-ead/",
+        "https://www.horabrasil.com.br/2026/12/03/pos-graduacao-gratuita-ead-veja-6-cursos-com-inscricoes-abertas-e-mais-de-mil-vagas/",
+        "https://www.pebsp.com/instituto-federal-oferece-200-vagas-para-tecnico-em-redes-de-computadores-ead/",
+        "https://www.f5cariri.com.br/2026/11/instituto-federal-libera-8-cursos.html"
       ]
     },
     {
@@ -11296,5 +11302,5 @@
       ]
     }
   ],
-  "ultimaExecucao": "2026-12-14T06:58:00-03:00"
+  "ultimaExecucao": "2026-12-14T12:58:00-03:00"
 }
