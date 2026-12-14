@@ -9577,13 +9577,102 @@
       "vagas": "Cadastro de reserva, sem número fixo de vagas (fonte secundária)",
       "polos": "Campus Paracuru (CE)",
       "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: o PDF do Edital 26/2026 no Q-Seleção (linkEdital) não pôde ser lido automaticamente nesta execução. PEBSP (edital publicado em 04/12/2026) informa inscrições de 07 a 21/12/2026 e resultado final em 08/01/2027. Viabilidade D com base na página oficial do curso (aulas presenciais semanais no campus no Ceará; mesmo curso do registro ifce-22-2026-informatica-internet, oferta anterior). Demais cursos de TI do edital são presenciais (Canindé, Guaramiranga, Iguatu, Jaguaruana, Tauá, Umirim, Paracuru Redes) e ficam fora do escopo. Em Paracuru a oferta é só cadastro de reserva."
+    },
+    {
+      "id": "ifsc-criciuma-27-2027-informatica-internet",
+      "curso": "Técnico Subsequente em Informática para Internet (EaD semipresencial, encontros presenciais em Criciúma)",
+      "instituicao": "IFSC · Campus Criciúma",
+      "estado": "SC",
+      "tipo": "Técnico",
+      "area": "Desenvolvimento Web / Programação",
+      "edital": "Edital nº 27/DEING/2027/1 (técnicos subsequentes por ordem de inscrição)",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "inscricaoInicio": "2026-12-07",
+      "inscricaoFim": "2027-01-12",
+      "cargaHoraria": "3 semestres (fonte secundária)",
+      "vagas": "80 (fonte secundária)",
+      "mensalidade": "Não há (instituição federal)",
+      "taxa": "Sem taxa (fonte secundária)",
+      "certificado": "Diploma de técnico de nível médio",
+      "polos": "Campus Criciúma (SC)",
+      "pePodeParticipar": "Inscrição pela internet sem restrição de residência citada (fonte secundária), mas o curso exige encontros presenciais frequentes no campus em SC",
+      "atividadesPresenciais": "Sim: encontros presenciais obrigatórios em três noites por semana no campus Criciúma (fonte secundária)",
+      "aulasSincronas": "PENDENTE DE CONFIRMAÇÃO",
+      "provasPresenciais": "PENDENTE DE CONFIRMAÇÃO",
+      "processoSeletivo": "Ordem de inscrição, inscrição só pela internet no Sistema de Ingresso do IFSC; resultado da 1ª chamada em 15/01/2027 e envio de documentos de matrícula de 18 a 22/01/2027 (calendário oficial de ingresso 2027)",
+      "viabilidade": "D",
+      "linkEdital": "https://www.ifsc.edu.br/documents/d/ingresso/edital-27_deing_2027_1-ordem-de-inscricao-tec-sub-",
+      "linkInscricao": "https://sistemadeingresso.ifsc.edu.br/inicio.php",
+      "dataVerificacao": "2026-12-14",
+      "primeiraDeteccao": "2026-12-14",
+      "fontes": [
+        "https://www.pebsp.com/ifsc-abre-741-vagas-gratuitas-em-cursos-tecnicos-com-selecao-por-ordem-de-inscricao-dcs/",
+        "https://ifsc.edu.br/documents/d/ingresso/calendario-de-ingresso-e-matricula-2027-versao-publi-externa"
+      ],
+      "marcos": [
+        {
+          "evento": "Resultado 1ª chamada",
+          "data": "2027-01-15"
+        },
+        {
+          "evento": "Matrícula",
+          "data": "2027-01-22"
+        },
+        {
+          "evento": "Início das aulas",
+          "data": "2027-02-15"
+        }
+      ],
+      "observacoes": "Dados do curso de fonte secundária; edital oficial não verificado. Motivo: o PDF do Edital 27/DEING/2027/1 (linkEdital) não pôde ser lido automaticamente em 14/12 (17h58). Datas confirmadas no Calendário de Ingresso e Matrícula 2027 do IFSC (oficial): inscrições de 07/12/2026 a 12/01/2027, homologação 13/01, 1ª chamada 15/01, documentos de matrícula 18 a 22/01, início das aulas 15/02/2027. Viabilidade D pelos encontros presenciais semanais em SC (PEBSP, 07/12/2026). Os demais cursos de TI dos Editais 27 e 28/DEING/2027/1 são presenciais fora da RMR (ex.: Desenvolvimento de Sistemas em São Lourenço do Oeste) e ficam fora do escopo."
+    },
+    {
+      "id": "usp-poli-26001-2026-governanca-ti-agentes-ia",
+      "curso": "Governança de TI na era dos agentes de IA (curso de difusão, a distância)",
+      "instituicao": "USP · Escola Politécnica (Poli-USP)",
+      "estado": "SP",
+      "tipo": "Extensão",
+      "area": "Inteligência Artificial / Governança de TI",
+      "edital": "Curso de difusão Poli-USP, código 30400200, edição 26001 (Apolo/USP) — fonte secundária",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "inscricaoInicio": "2026-12-07",
+      "inscricaoFim": "2027-02-24",
+      "cargaHoraria": "3 horas (fonte secundária)",
+      "vagas": "5.000 (fonte secundária)",
+      "mensalidade": "Gratuito (fonte secundária)",
+      "taxa": "Gratuito (fonte secundária)",
+      "certificado": "PENDENTE DE CONFIRMAÇÃO (aprovação exige frequência mínima de 75%, segundo fonte secundária)",
+      "polos": "100% on-line",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (fonte secundária: público-alvo profissionais de TI em cargos de liderança ou que pretendem ocupá-los e gestores; sem exigência de diploma)",
+      "atividadesPresenciais": "Nenhuma citada (curso 100% online, fonte secundária)",
+      "aulasSincronas": "PENDENTE DE CONFIRMAÇÃO",
+      "provasPresenciais": "PENDENTE DE CONFIRMAÇÃO",
+      "processoSeletivo": "PENDENTE DE CONFIRMAÇÃO (inscrição no sistema Apolo da USP)",
+      "viabilidade": "C",
+      "linkEdital": "",
+      "linkInscricao": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=30400200&cod_edicao=26001&numseqofeedi=1",
+      "dataVerificacao": "2026-12-14",
+      "primeiraDeteccao": "2026-12-14",
+      "fontes": [
+        "https://www.pebsp.com/usp-oferece-curso-a-distancia-em-tecnologia-e-ia-com-5-mil-vagas-gratuitas-dcs/"
+      ],
+      "marcos": [
+        {
+          "evento": "Início das aulas",
+          "data": "2027-02-24"
+        },
+        {
+          "evento": "Fim do curso",
+          "data": "2027-03-25"
+        }
+      ],
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a ficha do curso no Apolo (linkInscricao) não pôde ser lida automaticamente em 14/12 (17h58). PEBSP (12/12/2026): inscrições de 07/12/2026 a 24/02/2027, realização de 24/02 a 25/03/2027, 5.000 vagas, 100% online, frequência mínima de 75%. Falta confirmar na ficha do Apolo: certificado, público-alvo/restrições, forma de seleção e atividades síncronas."
     }
   ],
   "verificacoes": [
     {
       "data": "2026-12-14",
-      "resumo": "06h58 (portais Norte/Nordeste: buscas em IFPE/IFSertãoPE, IFRN/IFPB/IFCE/IFMA, IFPA/IFAM/IFRO/IFAC/IFAL/IFS, UFPE/UFRPE/UPE, UFRB/UFAL/UFS/UFPI/UFMA e buscas temáticas; 11 itens de agregadores (PEBSP, Diário do Pará, DOL, Correio, Portal N10) conferidos): nenhuma oportunidade nova. Conferidos e fora do escopo ou já registrados: IFTO Palmas Edital 78/2026 Profuncionário (Secretaria Escolar e Multimeios Didáticos, não é TI e público restrito a profissionais da educação básica), IFPA qualificação Pronatec (presencial, sem TI), IFPA EJA Agropecuária (presencial), IFPE EaD Edital 11/2026 (Esp. Ensino de Matemática, fora da área), UFRB Edital 041/2025 SI EaD (inscrições encerradas em 10/12/2025, mais de 12 meses), IFSULDEMINAS 246/2026, IF Goiano 33/2026 e IFNMG Teófilo Otoni (já registrados). Pendências C: Urucuca 15/2026 segue sem leitura do PDF oficial. Sem alertas de prazo (7/3/1 dia) para ofertas A/B/C. 12h58 (portais CO/SE: buscas restritas em IFMG, IFNMG, IFTM, IFG, IFB, IFMS, IFMT, Ifes, IFRJ, IFF, IFSP, IF Sudeste MG, IF Goiano, CEFET-MG/RJ, UFMG, UFOP, UFJF, UFU, UnB, UFG, UFMS, UFMT e buscas temáticas; 12 itens de agregadores (PEBSP, Hora Brasil, F5 Cariri via busca) conferidos; leitura direta das páginas iniciais do PEBSP e Hora Brasil não autorizada): nenhuma oportunidade nova. Já registrados ou fora do escopo: IFC 87/2026 (técnicos presenciais em SC), IF Baiano Senhor do Bonfim 27/2026 (já registrado, encerrado), IF Goiano 33/2026 e IFSULDEMINAS 246/2026 (já registrados), IFTO Paraíso FIC IA na Sala de Aula (já registrado, encerra hoje, público restrito), IFRJ CGEAD educação inclusiva e cursos AVAMEC de artes/ciências/educação física (fora de TI), pós EaD listadas pelo Hora Brasil em 03/12 (educação, contabilidade). Pendências C revisadas (UFMT 31/2026, Ifes MOOC IA para Data Science, IF Baiano Ruy Barbosa e Itaberaba/Iaçu): mantidas; Ifes MOOC ganhou carga horária (60 h) e link direto da ficha do curso por fonte secundária.",
-      "novas": 0,
+      "resumo": "06h58 (portais Norte/Nordeste: buscas em IFPE/IFSertãoPE, IFRN/IFPB/IFCE/IFMA, IFPA/IFAM/IFRO/IFAC/IFAL/IFS, UFPE/UFRPE/UPE, UFRB/UFAL/UFS/UFPI/UFMA e buscas temáticas; 11 itens de agregadores (PEBSP, Diário do Pará, DOL, Correio, Portal N10) conferidos): nenhuma oportunidade nova. Conferidos e fora do escopo ou já registrados: IFTO Palmas Edital 78/2026 Profuncionário (Secretaria Escolar e Multimeios Didáticos, não é TI e público restrito a profissionais da educação básica), IFPA qualificação Pronatec (presencial, sem TI), IFPA EJA Agropecuária (presencial), IFPE EaD Edital 11/2026 (Esp. Ensino de Matemática, fora da área), UFRB Edital 041/2025 SI EaD (inscrições encerradas em 10/12/2025, mais de 12 meses), IFSULDEMINAS 246/2026, IF Goiano 33/2026 e IFNMG Teófilo Otoni (já registrados). Pendências C: Urucuca 15/2026 segue sem leitura do PDF oficial. Sem alertas de prazo (7/3/1 dia) para ofertas A/B/C. 12h58 (portais CO/SE: buscas restritas em IFMG, IFNMG, IFTM, IFG, IFB, IFMS, IFMT, Ifes, IFRJ, IFF, IFSP, IF Sudeste MG, IF Goiano, CEFET-MG/RJ, UFMG, UFOP, UFJF, UFU, UnB, UFG, UFMS, UFMT e buscas temáticas; 12 itens de agregadores (PEBSP, Hora Brasil, F5 Cariri via busca) conferidos; leitura direta das páginas iniciais do PEBSP e Hora Brasil não autorizada): nenhuma oportunidade nova. Já registrados ou fora do escopo: IFC 87/2026 (técnicos presenciais em SC), IF Baiano Senhor do Bonfim 27/2026 (já registrado, encerrado), IF Goiano 33/2026 e IFSULDEMINAS 246/2026 (já registrados), IFTO Paraíso FIC IA na Sala de Aula (já registrado, encerra hoje, público restrito), IFRJ CGEAD educação inclusiva e cursos AVAMEC de artes/ciências/educação física (fora de TI), pós EaD listadas pelo Hora Brasil em 03/12 (educação, contabilidade). Pendências C revisadas (UFMT 31/2026, Ifes MOOC IA para Data Science, IF Baiano Ruy Barbosa e Itaberaba/Iaçu): mantidas; Ifes MOOC ganhou carga horária (60 h) e link direto da ficha do curso por fonte secundária. 17h58 (portais Sul e programas nacionais: buscas em IFSC, IFC, IFPR, IFRS, IFSul, IFFar, UTFPR, UFSC, UFPR, UFRGS, UFSM, UAB, CEDERJ, UNIVESP, EV.G, AVAMEC/MEC, SEE-PE e buscas temáticas; 8 itens de agregadores (PEBSP) conferidos): 2 novas aguardando confirmação oficial: IFSC Criciúma Técnico em Informática para Internet EaD semipresencial (Edital 27/DEING/2027/1, D, encontros presenciais semanais em SC) e Poli-USP Governança de TI na era dos agentes de IA (difusão online, C). Conferidos e fora do escopo ou já registrados: Ifes Edital 102/2026 (especializações em educação), IFMG curso de Excel, MEC/AVAMEC 7 cursos de Educação Digital (formação docente), IFSP técnicos (Telecom presencial), IFC 605 vagas (presenciais em SC), SEE-PE subsequentes 2027 (já registrados). Leitura de PDFs do IFSC, Apolo/USP e Hora Brasil não autorizada. Pendências C mantidas.",
+      "novas": 2,
       "fontesConsultadas": [
         "https://www.pebsp.com/curso-tecnico-ead-do-ifto-abre-100-vagas-pelo-profuncionario/",
         "https://selecoes.ead.ifpe.edu.br/data/files/edital_112026.pdf",
@@ -9594,7 +9683,13 @@
         "https://www.pebsp.com/2-institutos-federais-e-mec-tem-inscricoes-abertas-para-cursos-de-inteligencia-artificial-ead/",
         "https://www.horabrasil.com.br/2026/12/03/pos-graduacao-gratuita-ead-veja-6-cursos-com-inscricoes-abertas-e-mais-de-mil-vagas/",
         "https://www.pebsp.com/instituto-federal-oferece-200-vagas-para-tecnico-em-redes-de-computadores-ead/",
-        "https://www.f5cariri.com.br/2026/11/instituto-federal-libera-8-cursos.html"
+        "https://www.f5cariri.com.br/2026/11/instituto-federal-libera-8-cursos.html",
+        "https://www.pebsp.com/",
+        "https://www.pebsp.com/ifsc-abre-741-vagas-gratuitas-em-cursos-tecnicos-com-selecao-por-ordem-de-inscricao-dcs/",
+        "https://ifsc.edu.br/documents/d/ingresso/calendario-de-ingresso-e-matricula-2027-versao-publi-externa",
+        "https://www.pebsp.com/usp-oferece-curso-a-distancia-em-tecnologia-e-ia-com-5-mil-vagas-gratuitas-dcs/",
+        "https://www.pebsp.com/mec-oferta-35-mil-vagas-em-7-cursos-gratuitos-em-educacao-digital-dcs/",
+        "https://www.pebsp.com/instituto-federal-abre-240-vagas-para-especializacoes-ead/"
       ]
     },
     {
@@ -11302,5 +11397,5 @@
       ]
     }
   ],
-  "ultimaExecucao": "2026-12-14T12:58:00-03:00"
+  "ultimaExecucao": "2026-12-14T17:58:00-03:00"
 }
