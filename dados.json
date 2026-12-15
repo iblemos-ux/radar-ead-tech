@@ -9443,19 +9443,20 @@
       "certificado": "Diploma de Bacharel em Ciência e Tecnologia (UFMT)",
       "polos": "10 polos em Mato Grosso (ver vagas)",
       "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (fonte secundária: pode concorrer qualquer pessoa com ensino médio, escolhendo o polo; sem restrição de residência citada; todos os polos ficam em MT)",
-      "atividadesPresenciais": "720 h presenciais em encontros à noite e nos fins de semana no polo em MT, deslocamento por conta do estudante; frequência mínima de 75% nas atividades presenciais e síncronas (fonte secundária)",
+      "atividadesPresenciais": "30% da carga horária presencial e 20% síncrona mediada, com aulas e avaliações à noite e nos fins de semana no polo em MT (Prefeitura de Chapada dos Guimarães, sobre o Edital 22/2026 do mesmo curso); 720 h presenciais e frequência mínima de 75% (fonte secundária)",
       "aulasSincronas": "Sim, 480 h síncronas mediadas, com frequência mínima de 75% (fonte secundária)",
-      "provasPresenciais": "Sem prova de seleção; avaliações do curso NÃO INFORMADAS",
+      "provasPresenciais": "Sem prova de seleção; avaliações do curso em encontros presenciais no polo em MT (Prefeitura de Chapada dos Guimarães)",
       "processoSeletivo": "Média de Língua Portuguesa e Matemática do histórico do ensino médio, sem prova (fonte secundária)",
-      "viabilidade": "C",
+      "viabilidade": "D",
       "linkEdital": "https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes",
       "linkInscricao": "https://www.ufmt.br/ingressoead",
       "dataVerificacao": "2026-12-15",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a página oficial da Central de Ingresso EaD da UFMT (linkEdital) não pôde ser lida automaticamente nesta execução. Dados do PEBSP de 07/12/2026. Tende a D: 720 h de encontros presenciais em polos de Mato Grosso com frequência mínima de 75%. Curso de entrada (1º ciclo) dos bacharelados de 2º ciclo da FCT/UFMT em IA, Ciência de Dados e Engenharia de Software (ver registros ufmt-023-2026). 09/12 (12h58): taxa de R$ 90 e regras de isenção anotadas (PEBSP); página oficial do edital (https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes) não pôde ser lida automaticamente; tende a D pelas 720 h presenciais em MT. 10/12 (12h58): nova tentativa; a página oficial do edital continua sem leitura automática e não apareceu em busca. Falta ler a página https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes e o PDF do Edital 31/2026. Prazo de isenção termina hoje (10/12). 12/12 (12h58): buscas não trouxeram a página oficial do Edital 31/2026 em versão legível (só editais de tutoria/formadores no setec.ufmt.br); pendência mantida. Falta ler https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes. 13/12 (12h58): nova tentativa; página oficial do edital segue sem leitura automática e a busca só traz editais de tutoria/formadores do setec.ufmt.br. Pendência mantida. 14/12 (12h58): busca segue trazendo só editais de tutoria/formadores do setec.ufmt.br; página oficial do Edital 31/2026 não pôde ser lida automaticamente. Pendência mantida. 15/12 (06h58): a Central de Ingresso EaD da UFMT lista o Edital 031/2026 em \"Em Andamento\", o que confirma a oferta; a aba Editais está vazia, sem datas nem PDF. Falta ler o PDF do Edital 31/2026 para confirmar prazos, presença e residência.",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a página oficial da Central de Ingresso EaD da UFMT (linkEdital) não pôde ser lida automaticamente nesta execução. Dados do PEBSP de 07/12/2026. Tende a D: 720 h de encontros presenciais em polos de Mato Grosso com frequência mínima de 75%. Curso de entrada (1º ciclo) dos bacharelados de 2º ciclo da FCT/UFMT em IA, Ciência de Dados e Engenharia de Software (ver registros ufmt-023-2026). 09/12 (12h58): taxa de R$ 90 e regras de isenção anotadas (PEBSP); página oficial do edital (https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes) não pôde ser lida automaticamente; tende a D pelas 720 h presenciais em MT. 10/12 (12h58): nova tentativa; a página oficial do edital continua sem leitura automática e não apareceu em busca. Falta ler a página https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes e o PDF do Edital 31/2026. Prazo de isenção termina hoje (10/12). 12/12 (12h58): buscas não trouxeram a página oficial do Edital 31/2026 em versão legível (só editais de tutoria/formadores no setec.ufmt.br); pendência mantida. Falta ler https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes. 13/12 (12h58): nova tentativa; página oficial do edital segue sem leitura automática e a busca só traz editais de tutoria/formadores do setec.ufmt.br. Pendência mantida. 14/12 (12h58): busca segue trazendo só editais de tutoria/formadores do setec.ufmt.br; página oficial do Edital 31/2026 não pôde ser lida automaticamente. Pendência mantida. 15/12 (06h58): a Central de Ingresso EaD da UFMT lista o Edital 031/2026 em \"Em Andamento\", o que confirma a oferta; a aba Editais está vazia, sem datas nem PDF. Falta ler o PDF do Edital 31/2026 para confirmar prazos, presença e residência. 15/12 (12h58): viabilidade alterada de C para D. A Prefeitura de Chapada dos Guimarães (.gov.br) descreve, para o mesmo curso no Edital 22/2026, 30% de carga presencial com aulas e avaliações à noite e nos fins de semana no polo em MT. Prazos e vagas do Edital 31/2026 seguem com base em fonte secundária.",
       "fontes": [
         "https://www.ufmt.br/ingressoead/cursos",
         "https://www.pebsp.com/ufmt-abre-276-vagas-para-bacharelado-em-ciencia-e-tecnologia-ead/",
-        "https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes"
+        "https://www.ufmt.br/ingressoead/cursos/bacharelado-em-ciencia-e-tecnologia-edital-0312026-vagas-remanescentes",
+        "https://www.chapadadosguimaraes.mt.gov.br/Noticias/Ufmt-abre-pre-inscricoes-para-bacharelado-em-ciencia-e-tecnologia-no-polo-de-chapada-dos-guimaraes-3099/"
       ],
       "primeiraDeteccao": "2026-12-09",
       "marcos": [
@@ -9515,32 +9516,34 @@
       "mensalidade": "Gratuito",
       "dataVerificacao": "2026-12-15",
       "primeiraDeteccao": "2026-12-09",
-      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
-      "viabilidade": "C",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "viabilidade": "A",
       "marcos": [],
       "inscricaoInicio": "",
       "inscricaoFim": "",
-      "linkEdital": "",
+      "linkEdital": "https://mooc.cefor.ifes.edu.br/moodle/course/info.php?id=806",
       "id": "ifes-mooc-2026-fundamentos-ia-data-science",
       "curso": "Fundamentos de Inteligência Artificial para Data Science (MOOC on-line)",
       "instituicao": "Ifes · Cefor (plataforma MOOC)",
       "estado": "ES",
       "tipo": "Livre",
       "area": "Inteligência Artificial / Ciência de Dados",
-      "edital": "NÃO INFORMADO (curso livre em fluxo contínuo) — fonte secundária (Hora Brasil, 04/12/2026)",
-      "cargaHoraria": "60 h (fonte secundária)",
+      "edital": "Curso livre em turma anual, sem edital",
+      "cargaHoraria": "60 h",
       "vagas": "NÃO INFORMADO",
-      "taxa": "Sem taxa (fonte secundária)",
-      "certificado": "Certificado gratuito com nota mínima de 60% (fonte secundária)",
+      "taxa": "Gratuito",
+      "certificado": "Certificado gratuito emitido na plataforma, com aproveitamento mínimo de 60%",
       "polos": "100% on-line (MOOC Ifes)",
-      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (MOOC aberto; restrição não citada pela fonte secundária)",
-      "atividadesPresenciais": "Nenhuma citada (MOOC on-line)",
-      "aulasSincronas": "NÃO INFORMADO",
-      "provasPresenciais": "NÃO INFORMADO",
-      "processoSeletivo": "Inscrição livre na plataforma, segundo fonte secundária",
-      "linkInscricao": "https://mooc.cefor.ifes.edu.br/v/",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a plataforma MOOC do Ifes (linkInscricao) não pôde ser lida automaticamente, e a lista oficial de cursos MOOC do Anexo III do Edital Cefor 64/2025 não cita este título (cita 'IA: Machine Learning' e 'IA: Primeiros Passos', em produção). Segundo a fonte, as atividades da turma atual devem ser concluídas até 31/12/2026. A mesma matéria cita o MOOC 'Gemini Notebook: Primeiros Passos' (25 h), não registrado por ser de ferramenta. 11/12/2026 (17h58): Unova Cursos (17/09/2026) também lista o MOOC entre sete novos cursos do Ifes, sem carga horária; nenhuma página oficial legível localizada; mantida C. 14/12/2026 (12h58): F5 Cariri (20/11/2026) informa 60 h, nível básico, certificado gratuito com aproveitamento mínimo de 60% e turma anual até 31/12/2026, com link direto da ficha do curso na plataforma MOOC do Ifes (https://mooc.cefor.ifes.edu.br/moodle/course/info.php?id=806), que não pôde ser lida automaticamente nesta execução; mantida C. Falta ler essa página. 15/12 (06h58): Hora Brasil (04/12/2026) informa que as atividades das turmas atuais precisam ser concluídas até 31/12/2026 e que o certificado exige 60% de aproveitamento; página oficial não verificada.",
+      "pePodeParticipar": "Sim: aberto a iniciantes, estudantes e interessados, sem pré-requisito nem restrição de residência (ficha oficial)",
+      "atividadesPresenciais": "Nenhuma (MOOC on-line)",
+      "aulasSincronas": "Não (autoestudo, sem tutoria)",
+      "provasPresenciais": "Não; questionários na plataforma",
+      "processoSeletivo": "Inscrição livre, com conta gratuita na plataforma",
+      "linkInscricao": "https://mooc.cefor.ifes.edu.br/moodle/course/view.php?id=806",
+      "observacoes": "15/12 (12h58): confirmado na plataforma oficial de MOOCs do Ifes (ficha do curso e página de regras); viabilidade passou de C para A. A ficha indica 381 dias até o encerramento, o que leva a 31/12/2027, embora a regra geral da plataforma seja de turmas de 1º de janeiro a 31 de dezembro. Para não arriscar perder atividades na virada do ano, conferir o aviso de prazo na ficha ao se inscrever.",
       "fontes": [
+        "https://mooc.cefor.ifes.edu.br/moodle/course/info.php?id=806",
+        "https://mooc.cefor.ifes.edu.br/v/",
         "https://www.horabrasil.com.br/2026/12/04/cursos-gratuitos-online-de-inteligencia-artificial-com-certificado-para-comecar-2027",
         "https://cefor.ifes.edu.br/images/stories/ANEXO_III_CURSOS_DISPONÍVEIS_NA_PLATAFORMA_MOOC_EDITAL_64.2025.pdf",
         "https://www.f5cariri.com.br/2026/11/instituto-federal-libera-8-cursos.html"
@@ -9680,27 +9683,29 @@
       "estado": "SP",
       "tipo": "Extensão",
       "area": "Inteligência Artificial / Governança de TI",
-      "edital": "Curso de difusão Poli-USP, código 30400200, edição 26001 (Apolo/USP) — fonte secundária",
-      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "edital": "Curso de difusão Poli-USP, código 30400200, edição 26001 (Apolo/USP)",
+      "situacao": "INSCRIÇÕES ABERTAS",
       "inscricaoInicio": "2026-12-07",
       "inscricaoFim": "2027-02-24",
-      "cargaHoraria": "3 horas (fonte secundária)",
-      "vagas": "5.000 (fonte secundária)",
-      "mensalidade": "Gratuito (fonte secundária)",
-      "taxa": "Gratuito (fonte secundária)",
-      "certificado": "PENDENTE DE CONFIRMAÇÃO (aprovação exige frequência mínima de 75%, segundo fonte secundária)",
+      "cargaHoraria": "NÃO INFORMADO na ficha do Apolo (fontes secundárias divergem: 3 h e 5 h)",
+      "vagas": "5.000",
+      "mensalidade": "Gratuito",
+      "taxa": "Gratuito",
+      "certificado": "PENDENTE DE CONFIRMAÇÃO (aprovação exige frequência mínima de 75%, ficha do Apolo)",
       "polos": "100% on-line",
-      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (fonte secundária: público-alvo profissionais de TI em cargos de liderança ou que pretendem ocupá-los e gestores; sem exigência de diploma)",
-      "atividadesPresenciais": "Nenhuma citada (curso 100% online, fonte secundária)",
+      "pePodeParticipar": "Sem restrição de residência na ficha do Apolo (curso on-line; público: profissionais de TI ou envolvidos na escolha de sistemas; sem exigência de graduação)",
+      "atividadesPresenciais": "Nenhuma citada (curso on-line, ficha do Apolo)",
       "aulasSincronas": "PENDENTE DE CONFIRMAÇÃO",
       "provasPresenciais": "PENDENTE DE CONFIRMAÇÃO",
-      "processoSeletivo": "PENDENTE DE CONFIRMAÇÃO (inscrição no sistema Apolo da USP)",
+      "processoSeletivo": "Inscrição pela ficha em poliusppro.com; se faltarem vagas, prioridade por aderência da formação/atuação ao tema (ficha do Apolo)",
       "viabilidade": "C",
-      "linkEdital": "",
-      "linkInscricao": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=30400200&cod_edicao=26001&numseqofeedi=1",
-      "dataVerificacao": "2026-12-14",
+      "linkEdital": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=30400200&cod_edicao=26001&numseqofeedi=1",
+      "linkInscricao": "https://poliusppro.com/",
+      "dataVerificacao": "2026-12-15",
       "primeiraDeteccao": "2026-12-14",
       "fontes": [
+        "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=30400200&cod_edicao=26001&numseqofeedi=1",
+        "https://www.poli.usp.br/noticias/polinamidia/curso-gratuito-escola-politecnica-da-usp-abre-5-mil-vagas-em-curso-sobre-ti-e-ia-06-12-2026/",
         "https://www.pebsp.com/usp-oferece-curso-a-distancia-em-tecnologia-e-ia-com-5-mil-vagas-gratuitas-dcs/"
       ],
       "marcos": [
@@ -9713,7 +9718,7 @@
           "data": "2027-03-25"
         }
       ],
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a ficha do curso no Apolo (linkInscricao) não pôde ser lida automaticamente em 14/12 (17h58). PEBSP (12/12/2026): inscrições de 07/12/2026 a 24/02/2027, realização de 24/02 a 25/03/2027, 5.000 vagas, 100% online, frequência mínima de 75%. Falta confirmar na ficha do Apolo: certificado, público-alvo/restrições, forma de seleção e atividades síncronas."
+      "observacoes": "15/12 (12h58): oferta confirmada na ficha do Apolo/USP e no site da Poli-USP (inscrições de 07/12/2026 a 24/02/2027, gratuito, 5.000 vagas). Fica em C só porque as fontes oficiais não informam se há aulas ao vivo obrigatórias nem como sai o certificado. Registro detectado em 14/12 por fonte secundária (PEBSP)."
     },
     {
       "estado": "BA",
@@ -9912,13 +9917,566 @@
         "https://www.horabrasil.com.br/2026/02/23/unifap-especializacao-ia-gratuita/"
       ],
       "observacoes": "Registro de referência. D: modelo híbrido com encontros presenciais em Macapá. Datas da notícia oficial; fontes secundárias citam prorrogação até 02/03/2026. Primeira oferta de IA da UNIFAP; nova chamada com seis especializações, duas delas em IA e dados, foi lançada em dezembro de 2026."
+    },
+    {
+      "estado": "SP",
+      "tipo": "Extensão",
+      "edital": "Curso de difusão Poli-USP, código 30400201, edição 26001 (Apolo/USP)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "2026-12-07",
+      "inscricaoFim": "2027-03-10",
+      "cargaHoraria": "NÃO INFORMADO na ficha do Apolo (fonte secundária: 5 h)",
+      "vagas": "5.000",
+      "mensalidade": "Gratuito",
+      "taxa": "Gratuito",
+      "certificado": "PENDENTE DE CONFIRMAÇÃO (aprovação exige frequência mínima de 75%)",
+      "polos": "100% on-line",
+      "pePodeParticipar": "Sem restrição de residência na ficha do Apolo (curso on-line; público: profissionais, gestores, pesquisadores e estudantes; sem exigência de graduação)",
+      "atividadesPresenciais": "Nenhuma citada (curso a distância)",
+      "aulasSincronas": "PENDENTE DE CONFIRMAÇÃO",
+      "provasPresenciais": "PENDENTE DE CONFIRMAÇÃO",
+      "processoSeletivo": "Inscrição pela ficha em poliusppro.com; se faltarem vagas, prioridade por aderência da formação/atuação ao tema (ficha do Apolo)",
+      "viabilidade": "C",
+      "linkEdital": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=30400201&cod_edicao=26001&numseqofeedi=1",
+      "linkInscricao": "https://poliusppro.com/",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Dados confirmados na ficha oficial do Apolo/USP. Fica em C só porque a ficha não informa se há aulas ao vivo obrigatórias nem como sai o certificado. Realização de 10/03 a 10/04/2027.",
+      "fontes": [
+        "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=30400201&cod_edicao=26001&numseqofeedi=1",
+        "https://www.f5cariri.com.br/2026/12/usp-abre-15-mil-vagas-em-tres-cursos.html"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Início das aulas",
+          "data": "2027-03-10"
+        },
+        {
+          "evento": "Fim do curso",
+          "data": "2027-04-10"
+        }
+      ],
+      "id": "usp-poli-30400201-26001-2026-ia-generativa-negocio",
+      "curso": "IA Generativa para Decisões de Negócio: use a seu favor (curso de difusão, a distância)",
+      "instituicao": "USP · Escola Politécnica (Poli-USP)",
+      "area": "Inteligência Artificial Generativa / Machine Learning"
+    },
+    {
+      "estado": "SP",
+      "tipo": "Extensão",
+      "edital": "Curso de difusão Esalq/USP, código 110400202, edição 26001 (Apolo/USP)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "2026-11-23",
+      "inscricaoFim": "2027-03-17",
+      "cargaHoraria": "NÃO INFORMADO (uma aula ao vivo de 3 h, das 19h às 22h)",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito",
+      "taxa": "Gratuito",
+      "certificado": "Certificado gratuito da USP/Esalq, mediante participação e aproveitamento nas avaliações",
+      "polos": "100% on-line",
+      "pePodeParticipar": "Sim: curso on-line, sem restrição de residência; não exige graduação nem experiência em programação (página oficial)",
+      "atividadesPresenciais": "Nenhuma citada (curso a distância)",
+      "aulasSincronas": "Sim: uma aula ao vivo em 17/03/2027, das 19h às 22h; conteúdo disponível por 30 dias depois",
+      "provasPresenciais": "Não citadas; avaliações do curso on-line",
+      "processoSeletivo": "Inscrição direta no site do MBA USP/Esalq",
+      "viabilidade": "B",
+      "linkEdital": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=110400202&cod_edicao=26001&numseqofeedi=1",
+      "linkInscricao": "https://mbauspesalq.com/minicursos/python-para-analise-de-dados",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Conteúdo: Pandas, Matplotlib e Seaborn. A gravação fica disponível por 30 dias (página oficial). A ficha individual do Apolo (linkEdital) não foi lida nesta execução. Classificação B por causa da aula ao vivo, com participação exigida para o certificado.",
+      "fontes": [
+        "https://mbauspesalq.com/minicursos/python-para-analise-de-dados",
+        "https://uspdigital.usp.br/apolo/apoListarCursoModalidadeTipo?id_modalidade=4"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Início das aulas",
+          "data": "2027-03-17"
+        },
+        {
+          "evento": "Fim do curso",
+          "data": "2027-03-29"
+        }
+      ],
+      "id": "usp-esalq-110400202-26001-2026-python-analise-dados",
+      "curso": "Python para Análise de Dados (minicurso on-line, aula ao vivo)",
+      "instituicao": "USP · Esalq (MBA USP/Esalq)",
+      "area": "Python / Análise de Dados"
+    },
+    {
+      "estado": "SP",
+      "tipo": "Extensão",
+      "edital": "Curso de difusão Esalq/USP, código 110400210, edição 26001 (Apolo/USP)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "2026-11-23",
+      "inscricaoFim": "2027-02-17",
+      "cargaHoraria": "NÃO INFORMADO (uma aula ao vivo de 3 h, das 19h às 22h)",
+      "vagas": "8.000",
+      "mensalidade": "Gratuito",
+      "taxa": "Gratuito",
+      "certificado": "Certificado gratuito da USP/Esalq, mediante participação e aproveitamento nas avaliações",
+      "polos": "100% on-line",
+      "pePodeParticipar": "Sim: on-line, \"disponível em todo o território nacional e internacional\"; não exige graduação (ficha do Apolo)",
+      "atividadesPresenciais": "Nenhuma citada (curso a distância)",
+      "aulasSincronas": "Sim: uma aula ao vivo em 17/02/2027, das 19h às 22h; conteúdo disponível por 30 dias depois",
+      "provasPresenciais": "Não citadas; avaliações do curso on-line",
+      "processoSeletivo": "Inscrição direta no site do MBA USP/Esalq",
+      "viabilidade": "B",
+      "linkEdital": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=110400210&cod_edicao=26001&numseqofeedi=1",
+      "linkInscricao": "https://mbauspesalq.com/minicursos/aplicando-inteligencia-artificial-na-gestao-de-projetos",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Divergência de prazo entre fontes oficiais: o Apolo indica inscrições até 17/02/2027 e a página da Esalq até 26/02/2027; adotado o prazo mais curto. Aprovação: nota mínima 7,0 e frequência de 75% (Apolo). Classificação B por causa da aula ao vivo, com participação exigida para o certificado.",
+      "fontes": [
+        "https://mbauspesalq.com/minicursos/aplicando-inteligencia-artificial-na-gestao-de-projetos",
+        "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=110400210&cod_edicao=26001&numseqofeedi=1"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Início das aulas",
+          "data": "2027-02-17"
+        },
+        {
+          "evento": "Fim do curso",
+          "data": "2027-03-03"
+        }
+      ],
+      "id": "usp-esalq-110400210-26001-2026-ia-gestao-projetos",
+      "curso": "Aplicando Inteligência Artificial na Gestão de Projetos (minicurso on-line, aula ao vivo)",
+      "instituicao": "USP · Esalq (MBA USP/Esalq)",
+      "area": "Inteligência Artificial / Gestão de Projetos"
+    },
+    {
+      "estado": "SP",
+      "tipo": "Extensão",
+      "edital": "Curso de difusão Esalq/USP, código 110400189, edição 26001 (Apolo/USP)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "2026-11-23",
+      "inscricaoFim": "2027-02-16",
+      "cargaHoraria": "NÃO INFORMADO (uma aula ao vivo de 3 h, das 19h às 22h)",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito",
+      "taxa": "Gratuito",
+      "certificado": "Certificado gratuito da USP/Esalq, mediante participação e aproveitamento nas avaliações",
+      "polos": "100% on-line",
+      "pePodeParticipar": "Sim: curso on-line, sem pré-requisitos nem restrição de residência na página oficial",
+      "atividadesPresenciais": "Nenhuma citada (curso a distância)",
+      "aulasSincronas": "Sim: uma aula ao vivo em 16/02/2027, das 19h às 22h; conteúdo disponível por 30 dias depois",
+      "provasPresenciais": "Não citadas; avaliações do curso on-line",
+      "processoSeletivo": "Inscrição direta no site do MBA USP/Esalq",
+      "viabilidade": "B",
+      "linkEdital": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=110400189&cod_edicao=26001&numseqofeedi=1",
+      "linkInscricao": "https://mbauspesalq.com/minicursos/inteligencia-financeira-com-dados-transformando-indicadores-em-decisoes-de-resultado",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Foco em dashboards gerenciais e indicadores financeiros; não há programação. A ficha individual do Apolo (linkEdital) não foi lida nesta execução. Classificação B por causa da aula ao vivo, com participação exigida para o certificado.",
+      "fontes": [
+        "https://mbauspesalq.com/minicursos/inteligencia-financeira-com-dados-transformando-indicadores-em-decisoes-de-resultado",
+        "https://uspdigital.usp.br/apolo/apoListarCursoModalidadeTipo?id_modalidade=4"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Início das aulas",
+          "data": "2027-02-16"
+        },
+        {
+          "evento": "Fim do curso",
+          "data": "2027-03-01"
+        }
+      ],
+      "id": "usp-esalq-110400189-26001-2026-inteligencia-financeira-dados",
+      "curso": "Inteligência Financeira com Dados: Transformando Indicadores em Decisões de Resultado (minicurso on-line, aula ao vivo)",
+      "instituicao": "USP · Esalq (MBA USP/Esalq)",
+      "area": "Análise de Dados / BI aplicado a finanças"
+    },
+    {
+      "estado": "BA",
+      "tipo": "Extensão",
+      "edital": "Chamada Pública nº 01/2026 (Cursos de Verão 2027)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "2026-12-14",
+      "inscricaoFim": "2026-12-31",
+      "cargaHoraria": "40 h (dois módulos de 20 h)",
+      "vagas": "30 (fonte secundária); página oficial: vagas limitadas",
+      "mensalidade": "Gratuito",
+      "taxa": "Gratuito",
+      "certificado": "Certificado gratuito integral (40 h) ou parcial (20 h), conforme frequência e aproveitamento",
+      "polos": "100% on-line",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (atividades remotas; a página oficial não cita restrição de residência, mas a Chamada Pública não foi lida)",
+      "atividadesPresenciais": "Nenhuma citada (formato remoto, página oficial)",
+      "aulasSincronas": "Sim, há atividades síncronas e assíncronas (página oficial); 24 h ao vivo e frequência mínima de 75% (fonte secundária). Horários não informados",
+      "provasPresenciais": "NÃO INFORMADO",
+      "processoSeletivo": "Ordem cronológica de inscrição pelo formulário eletrônico; até dois cursos por candidato",
+      "viabilidade": "C",
+      "linkEdital": "https://portal.ifba.edu.br/seabra/editais/editais-2026/Chamada_Publica__Curso_Verao_2027__IFBA.SEA_assinado.pdf",
+      "linkInscricao": "https://forms.gle/MsYXuFhG9fB5iZ479",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Classificação por ordem de inscrição, com poucas vagas: quem se inscreve antes tem vantagem. Requisito citado por fonte secundária: ensino fundamental completo e informática básica. Falta ler a Chamada Pública 01/2026 (linkEdital) para confirmar horários ao vivo e participação de residentes de outros estados.",
+      "fontes": [
+        "https://portal.ifba.edu.br/seabra/ifba-seabra-oferece-cursos-de-verao-gratuitos-edicao-2027",
+        "https://www.horabrasil.com.br/2026/12/14/instituto-federal-abre-260-vagas-em-cursos-gratuitos-online-de-ingles-espanhol-e-outras-areas"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Resultado final",
+          "data": "2027-01-06"
+        },
+        {
+          "evento": "Início das aulas",
+          "data": "2027-01-11"
+        },
+        {
+          "evento": "Fim do curso",
+          "data": "2027-02-05"
+        }
+      ],
+      "id": "ifba-seabra-01-2026-html-css",
+      "curso": "Criação de Páginas Web na Prática: Introdução ao HTML e CSS (curso de verão, remoto)",
+      "instituicao": "IFBA · Campus Seabra",
+      "area": "Programação / Desenvolvimento Web"
+    },
+    {
+      "estado": "ES",
+      "tipo": "Livre",
+      "edital": "Curso livre em turma anual, sem edital",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "2026-12-31",
+      "cargaHoraria": "60 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito",
+      "taxa": "Gratuito",
+      "certificado": "Certificado gratuito emitido na plataforma, com aproveitamento mínimo de 60%",
+      "polos": "100% on-line",
+      "pePodeParticipar": "Sim: aberto à comunidade, sem restrição de residência (ficha oficial do curso)",
+      "atividadesPresenciais": "Nenhuma (MOOC on-line)",
+      "aulasSincronas": "Não (autoestudo, sem tutoria)",
+      "provasPresenciais": "Não; questionários e jogos na plataforma",
+      "processoSeletivo": "Inscrição livre, com conta gratuita na plataforma",
+      "viabilidade": "A",
+      "linkEdital": "https://mooc.cefor.ifes.edu.br/moodle/course/info.php?id=785",
+      "linkInscricao": "https://mooc.cefor.ifes.edu.br/moodle/course/view.php?id=785",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "A turma atual encerra em 31/12/2026 e não permite continuar no período seguinte; cursos não concluídos precisam ser refeitos na nova turma. Como são 60 h, pode valer mais a pena esperar a turma de 2027 (a plataforma trabalha com turmas anuais, de 1º de janeiro a 31 de dezembro). Nível avançado; exige instalar mongosh e MongoDB Compass (gratuitos).",
+      "fontes": [
+        "https://mooc.cefor.ifes.edu.br/moodle/course/info.php?id=785",
+        "https://mooc.cefor.ifes.edu.br/v/"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [],
+      "id": "ifes-mooc-2026-nosql-mongodb",
+      "curso": "Introdução a NoSQL com MongoDB (MOOC on-line)",
+      "instituicao": "Ifes · Cefor (plataforma MOOC)",
+      "area": "Banco de Dados / NoSQL"
+    },
+    {
+      "estado": "SP",
+      "tipo": "Extensão",
+      "edital": "Curso de extensão POLEN, edição 26.004 (Apolo/USP)",
+      "situacao": "INSCRIÇÕES FUTURAS CONFIRMADAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "30 horas",
+      "vagas": "100 por edição",
+      "mensalidade": "Gratuito",
+      "taxa": "Gratuito",
+      "certificado": "Certificado da Pró-Reitoria de Cultura e Extensão da USP: matrícula no Apolo, 75% de frequência e avaliação final on-line",
+      "polos": "100% on-line",
+      "pePodeParticipar": "Sim: a página oficial não traz restrição de público nem de residência",
+      "atividadesPresenciais": "Nenhuma (100% assíncrono)",
+      "aulasSincronas": "Não (100% assíncrono)",
+      "provasPresenciais": "Não; avaliação final enviada on-line",
+      "processoSeletivo": "Ordem de inscrição no Apolo, até 100 vagas por edição",
+      "viabilidade": "A",
+      "linkEdital": "https://sites.usp.br/pen/curso-polen/",
+      "linkInscricao": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=870400054&cod_edicao=26004&numseqofeedi=1",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Datas de inscrição ainda não lidas em fonte oficial; nas edições de 2026 a inscrição abria cerca de uma semana antes do início e durava 5 dias. O Apolo lista 14 edições em 2027 (26004 a 26017), de 22/02 a 06/12/2027; a seguinte (26005) vai de 15/03 a 29/03/2027. Há edições anteriores registradas (26002 e 26003).",
+      "fontes": [
+        "https://sites.usp.br/pen/curso-polen/",
+        "https://uspdigital.usp.br/apolo/apoListarUltimosCursosOferecidos?cod_unidade=87"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Início das aulas",
+          "data": "2027-02-22"
+        },
+        {
+          "evento": "Fim do curso",
+          "data": "2027-03-08"
+        }
+      ],
+      "id": "usp-iri-polen-26004-2027-analise-dados-r",
+      "curso": "Introdução à Análise de Dados no R (Curso POLEN)",
+      "instituicao": "USP · Instituto de Relações Internacionais (IRI)",
+      "area": "Análise de Dados / Programação em R"
+    },
+    {
+      "estado": "SP",
+      "tipo": "Extensão",
+      "edital": "Curso de difusão, código 860400375, edição 26004 (Apolo/USP)",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "NÃO INFORMADO",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito",
+      "taxa": "Gratuito",
+      "certificado": "PENDENTE DE CONFIRMAÇÃO",
+      "polos": "100% on-line",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO",
+      "atividadesPresenciais": "Nenhuma citada (curso a distância)",
+      "aulasSincronas": "PENDENTE DE CONFIRMAÇÃO",
+      "provasPresenciais": "PENDENTE DE CONFIRMAÇÃO",
+      "processoSeletivo": "PENDENTE DE CONFIRMAÇÃO",
+      "viabilidade": "C",
+      "linkEdital": "",
+      "linkInscricao": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=860400375&cod_edicao=26004&numseqofeedi=1",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Oferta, gratuidade, modalidade a distância e período do curso confirmados na listagem oficial do Apolo/USP. A ficha individual (linkInscricao) não foi lida nesta execução: faltam datas de inscrição, vagas, requisitos e formato das aulas. Na edição 25002 (julho/2025) houve sorteio de 700 vagas e aprovação com pelo menos 6 h de transmissão ao vivo.",
+      "fontes": [
+        "https://uspdigital.usp.br/apolo/apoListarCursoModalidadeTipo?id_modalidade=4",
+        "https://uspdigital.usp.br/apolo/apoListarCursoFormato?id_formato=dist"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Início das aulas",
+          "data": "2027-02-01"
+        },
+        {
+          "evento": "Fim do curso",
+          "data": "2027-02-04"
+        }
+      ],
+      "id": "usp-each-860400375-26004-2027-redes-complexas-python",
+      "curso": "Introdução às Redes Complexas, com aplicações, utilizando Python e IA/LLM (a distância)",
+      "instituicao": "USP · EACH",
+      "area": "Python / Ciência de Dados"
+    },
+    {
+      "estado": "SP",
+      "tipo": "Extensão",
+      "edital": "Curso de difusão, código 880400014, edição 26006 (Apolo/USP)",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "NÃO INFORMADO",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito",
+      "taxa": "Gratuito",
+      "certificado": "PENDENTE DE CONFIRMAÇÃO",
+      "polos": "100% on-line",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO",
+      "atividadesPresenciais": "Nenhuma citada (curso a distância)",
+      "aulasSincronas": "PENDENTE DE CONFIRMAÇÃO",
+      "provasPresenciais": "PENDENTE DE CONFIRMAÇÃO",
+      "processoSeletivo": "PENDENTE DE CONFIRMAÇÃO",
+      "viabilidade": "C",
+      "linkEdital": "",
+      "linkInscricao": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=880400014&cod_edicao=26006&numseqofeedi=1",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Oferta, gratuidade, modalidade a distância e período do curso confirmados na listagem oficial do Apolo/USP. A ficha individual (linkInscricao) não foi lida nesta execução: faltam datas de inscrição, vagas, requisitos e formato das aulas. Há edição anterior registrada (usp-eel-2026-ia-saude-seguranca-trabalho).",
+      "fontes": [
+        "https://uspdigital.usp.br/apolo/apoListarCursoModalidadeTipo?id_modalidade=4",
+        "https://uspdigital.usp.br/apolo/apoListarCursoFormato?id_formato=dist"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Início das aulas",
+          "data": "2027-01-10"
+        },
+        {
+          "evento": "Fim do curso",
+          "data": "2027-07-10"
+        }
+      ],
+      "id": "usp-eel-880400014-26006-2027-ia-saude-seguranca-trabalho",
+      "curso": "Inteligência Artificial Aplicada à Saúde e Segurança do Trabalho (a distância)",
+      "instituicao": "USP · Escola de Engenharia de Lorena (EEL)",
+      "area": "Inteligência Artificial aplicada"
+    },
+    {
+      "estado": "SP",
+      "tipo": "Extensão",
+      "edital": "Curso de difusão, código 880400015, edição 26002 (Apolo/USP)",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "NÃO INFORMADO",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito",
+      "taxa": "Gratuito",
+      "certificado": "PENDENTE DE CONFIRMAÇÃO",
+      "polos": "100% on-line",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO",
+      "atividadesPresenciais": "Nenhuma citada (curso a distância)",
+      "aulasSincronas": "PENDENTE DE CONFIRMAÇÃO",
+      "provasPresenciais": "PENDENTE DE CONFIRMAÇÃO",
+      "processoSeletivo": "PENDENTE DE CONFIRMAÇÃO",
+      "viabilidade": "C",
+      "linkEdital": "",
+      "linkInscricao": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=880400015&cod_edicao=26002&numseqofeedi=1",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Oferta, gratuidade, modalidade a distância e período do curso confirmados na listagem oficial do Apolo/USP. A ficha individual (linkInscricao) não foi lida nesta execução: faltam datas de inscrição, vagas, requisitos e formato das aulas. A edição 26001 (2026) teve 2 mil vagas e público de professores, estudantes e interessados em IA na educação, segundo fonte secundária.",
+      "fontes": [
+        "https://uspdigital.usp.br/apolo/apoListarCursoModalidadeTipo?id_modalidade=4",
+        "https://uspdigital.usp.br/apolo/apoListarCursoFormato?id_formato=dist"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Início das aulas",
+          "data": "2027-01-11"
+        },
+        {
+          "evento": "Fim do curso",
+          "data": "2027-07-11"
+        }
+      ],
+      "id": "usp-eel-880400015-26002-2027-ia-educacao",
+      "curso": "Inteligência Artificial Aplicada à Educação: Práticas e Ferramentas para Professores (a distância)",
+      "instituicao": "USP · Escola de Engenharia de Lorena (EEL)",
+      "area": "Inteligência Artificial aplicada à Educação"
+    },
+    {
+      "estado": "SP",
+      "tipo": "Extensão",
+      "edital": "Curso de difusão, código 110400211, edição 26001 (Apolo/USP)",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "NÃO INFORMADO",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito",
+      "taxa": "Gratuito",
+      "certificado": "PENDENTE DE CONFIRMAÇÃO",
+      "polos": "100% on-line",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO",
+      "atividadesPresenciais": "Nenhuma citada (curso a distância)",
+      "aulasSincronas": "PENDENTE DE CONFIRMAÇÃO",
+      "provasPresenciais": "PENDENTE DE CONFIRMAÇÃO",
+      "processoSeletivo": "PENDENTE DE CONFIRMAÇÃO",
+      "viabilidade": "C",
+      "linkEdital": "",
+      "linkInscricao": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=110400211&cod_edicao=26001&numseqofeedi=1",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Oferta, gratuidade, modalidade a distância e período do curso confirmados na listagem oficial do Apolo/USP. A ficha individual (linkInscricao) não foi lida nesta execução: faltam datas de inscrição, vagas, requisitos e formato das aulas. Aparece na listagem entre os cursos com inscrição a abrir em até 30 dias.",
+      "fontes": [
+        "https://uspdigital.usp.br/apolo/apoListarCursoModalidadeTipo?id_modalidade=4",
+        "https://uspdigital.usp.br/apolo/apoListarCursoFormato?id_formato=dist"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Início das aulas",
+          "data": "2027-04-06"
+        },
+        {
+          "evento": "Fim do curso",
+          "data": "2027-04-16"
+        }
+      ],
+      "id": "usp-esalq-110400211-26001-2027-ia-geral-singularidade",
+      "curso": "Inteligência Artificial Geral e Singularidade: Entre Previsões e Realidade (a distância)",
+      "instituicao": "USP · Esalq (MBA USP/Esalq)",
+      "area": "Inteligência Artificial"
+    },
+    {
+      "estado": "SP",
+      "tipo": "Extensão",
+      "edital": "Curso de difusão, código 110400205, edição 26001 (Apolo/USP)",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "NÃO INFORMADO",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito",
+      "taxa": "Gratuito",
+      "certificado": "PENDENTE DE CONFIRMAÇÃO",
+      "polos": "100% on-line",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO",
+      "atividadesPresenciais": "Nenhuma citada (curso a distância)",
+      "aulasSincronas": "PENDENTE DE CONFIRMAÇÃO",
+      "provasPresenciais": "PENDENTE DE CONFIRMAÇÃO",
+      "processoSeletivo": "PENDENTE DE CONFIRMAÇÃO",
+      "viabilidade": "C",
+      "linkEdital": "",
+      "linkInscricao": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=110400205&cod_edicao=26001&numseqofeedi=1",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Oferta, gratuidade, modalidade a distância e período do curso confirmados na listagem oficial do Apolo/USP. A ficha individual (linkInscricao) não foi lida nesta execução: faltam datas de inscrição, vagas, requisitos e formato das aulas. Aparece na listagem entre os cursos com inscrição a abrir em até 60 dias.",
+      "fontes": [
+        "https://uspdigital.usp.br/apolo/apoListarCursoModalidadeTipo?id_modalidade=4",
+        "https://uspdigital.usp.br/apolo/apoListarCursoFormato?id_formato=dist"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Início das aulas",
+          "data": "2027-06-23"
+        },
+        {
+          "evento": "Fim do curso",
+          "data": "2027-07-07"
+        }
+      ],
+      "id": "usp-esalq-110400205-26001-2027-produtos-digitais-ia",
+      "curso": "Produtos Digitais: Onde Investir em Inteligência Artificial para Gerar Valor (a distância)",
+      "instituicao": "USP · Esalq (MBA USP/Esalq)",
+      "area": "Inteligência Artificial / Produtos Digitais"
+    },
+    {
+      "estado": "SP",
+      "tipo": "Extensão",
+      "edital": "Curso de difusão, código 550400627, edição 26001 (Apolo/USP)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "2026-12-09",
+      "inscricaoFim": "2026-12-18",
+      "cargaHoraria": "NÃO INFORMADO",
+      "vagas": "120",
+      "mensalidade": "Gratuito",
+      "taxa": "Gratuito",
+      "certificado": "PENDENTE DE CONFIRMAÇÃO",
+      "polos": "100% on-line",
+      "pePodeParticipar": "Sem restrição de residência citada, mas com público restrito: pessoas do gênero feminino ou não binárias que cursam ou concluíram o ensino médio ou EJA",
+      "atividadesPresenciais": "Nenhuma (100% on-line)",
+      "aulasSincronas": "Sim: aulas semanais e monitoria ao vivo (2 h por semana), presença mínima de 75%",
+      "provasPresenciais": "Não; atividades avaliativas on-line",
+      "processoSeletivo": "Prioridade para alunas do 3º ano do ensino médio",
+      "viabilidade": "D",
+      "linkEdital": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=550400627&cod_edicao=26001&numseqofeedi=1",
+      "linkInscricao": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=550400627&cod_edicao=26001&numseqofeedi=1",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Classificação D por público restrito (gênero feminino ou não binário), conforme a ficha do Apolo.",
+      "fontes": [
+        "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=550400627&cod_edicao=26001&numseqofeedi=1"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Início das aulas",
+          "data": "2027-01-04"
+        },
+        {
+          "evento": "Fim do curso",
+          "data": "2027-02-08"
+        }
+      ],
+      "id": "usp-icmc-550400627-26001-2026-meninas-programadoras",
+      "curso": "Curso de Férias Meninas Programadoras Multidisciplinar: Introdução à Programação (on-line)",
+      "instituicao": "USP · ICMC (São Carlos)",
+      "area": "Programação"
     }
   ],
   "verificacoes": [
     {
       "data": "2026-12-15",
-      "resumo": "06h58 (portais Norte/Nordeste: buscas restritas e agrupadas por domínio, com foco em IFPE, IFSertãoPE, UFPE, UFRPE, UPE, IF Baiano, IFRN, IFPB, IFCE, IFTO, UFPA, UFMA e UNIFAP; cerca de 35 itens de agregadores (PEBSP, Hora Brasil, InfoEducação) conferidos): 5 registros novos, todos D: IF Baiano Teixeira de Freitas 47/2026 e Uruçuca 16/2026 (Técnico em Informática EaD), UNIFAP IA Aplicada e Ciências de Dados (especializações híbridas em Macapá, inscrições de 16/12 a 16/01 a confirmar no edital) e a especialização em IA da UNIFAP de fevereiro de 2026 (referência). IF Baiano Xique-Xique 08/2026 reabriu inscrições até 02/02/2027. O portal de ingresso do IF Baiano pôde ser lido: 6 pendências C resolvidas para D (Ruy Barbosa, Remanso e Uruçuca 15/2026, em Informática e, nos dois últimos, Redes; e Itaberaba), por causa dos encontros presenciais no polo na BA. IFTO Paraíso (IA na Sala de Aula) encerrado em 14/12. Conferidos e fora do escopo: Unifesspa PSR 2027 (graduações presenciais no PA), IFSul Montador de Andaimes, IFPB 134/2026 (técnicos de TI presenciais, encerrado), IFCE Fortaleza EaD (Eventos e Meio Ambiente), IFG Telecomunicações: Prédios Inteligentes (fora de IA/dados), curso Bradesco/DIO (oferta privada), Ifes, IFSC, IFMG e IFRR (especializações em educação e outras áreas). Sem leitura nesta execução: páginas iniciais do PEBSP, Hora Brasil e Guia da Pós, UPE Petrolina (formação em IA e IoT), IFRO e o edital da UNIFAP no Depsec. Pendências mantidas: UFMT 31/2026, Recife AWS e Ifes MOOC.",
-      "novas": 5,
+      "resumo": "06h58 (portais Norte/Nordeste: buscas restritas e agrupadas por domínio, com foco em IFPE, IFSertãoPE, UFPE, UFRPE, UPE, IF Baiano, IFRN, IFPB, IFCE, IFTO, UFPA, UFMA e UNIFAP; cerca de 35 itens de agregadores (PEBSP, Hora Brasil, InfoEducação) conferidos): 5 registros novos, todos D: IF Baiano Teixeira de Freitas 47/2026 e Uruçuca 16/2026 (Técnico em Informática EaD), UNIFAP IA Aplicada e Ciências de Dados (especializações híbridas em Macapá, inscrições de 16/12 a 16/01 a confirmar no edital) e a especialização em IA da UNIFAP de fevereiro de 2026 (referência). IF Baiano Xique-Xique 08/2026 reabriu inscrições até 02/02/2027. O portal de ingresso do IF Baiano pôde ser lido: 6 pendências C resolvidas para D (Ruy Barbosa, Remanso e Uruçuca 15/2026, em Informática e, nos dois últimos, Redes; e Itaberaba), por causa dos encontros presenciais no polo na BA. IFTO Paraíso (IA na Sala de Aula) encerrado em 14/12. Conferidos e fora do escopo: Unifesspa PSR 2027 (graduações presenciais no PA), IFSul Montador de Andaimes, IFPB 134/2026 (técnicos de TI presenciais, encerrado), IFCE Fortaleza EaD (Eventos e Meio Ambiente), IFG Telecomunicações: Prédios Inteligentes (fora de IA/dados), curso Bradesco/DIO (oferta privada), Ifes, IFSC, IFMG e IFRR (especializações em educação e outras áreas). Sem leitura nesta execução: páginas iniciais do PEBSP, Hora Brasil e Guia da Pós, UPE Petrolina (formação em IA e IoT), IFRO e o edital da UNIFAP no Depsec. Pendências mantidas: UFMT 31/2026, Recife AWS e Ifes MOOC. 12h58 (portais CO/SE: buscas agrupadas por domínio em IFMG, IFNMG, IFSULDEMINAS, IF Sudeste MG, IFTM, CEFET-MG/RJ, IFB, IFG, IF Goiano, IFMT, IFMS, Ifes, IFRJ, IFF, IFSP, UFMG, UFOP, UFJF, UFU, UnB, UFG, UFMT, UFMS, UFF, UFRJ, UFSCar e Unifesp, mais USP; cerca de 30 itens de agregadores conferidos): 13 registros novos. Com inscrições abertas: IA Generativa (Poli-USP, C), Python para Análise de Dados, IA na Gestão de Projetos e Inteligência Financeira com Dados (Esalq/USP, B), HTML e CSS (IFBA Seabra, C), NoSQL com MongoDB (MOOC Ifes, A) e Meninas Programadoras (ICMC/USP, D). Inscrição futura: Análise de Dados no R (IRI/USP, A). Aguardando confirmação: 5 cursos da USP (EACH, EEL e Esalq). Pendências C: MOOC Ifes de IA para Data Science passou para A; UFMT 31/2026 passou para D; Governança de TI da Poli-USP teve a oferta confirmada, mas segue em C. Conferidos e fora do escopo: UFU Ciência de Dados Aplicada (pago), UFG IA para Gestão Pública (prazo encerrado em maio, gratuidade não informada), Unipampa Economia Criativa, IFPE novos campi (técnicos integrados, sem TI), bootcamp AWS/DIO (privado). Não puderam ser lidos: páginas iniciais do PEBSP, Hora Brasil e Guia da Pós, parte das fichas do Apolo/USP, página do Edital 31/2026 da UFMT, Edital FIC 67/2026 do IFRJ e a Chamada Pública do IFBA Seabra.",
+      "novas": 18,
       "fontesConsultadas": [
         "https://ingresso.ifbaiano.edu.br/concursos/",
         "https://ingresso.ifbaiano.edu.br/",
@@ -9934,7 +10492,23 @@
         "https://portal.ifto.edu.br/noticias/ifto-oferece-curso-gratuito-e-100-on-line-sobre-inteligencia-artificial-na-educacao",
         "https://www.ufmt.br/ingressoead/cursos",
         "https://criar.cin.ufpe.br/cursos_extensao",
-        "https://portal.ifce.edu.br/campus/fortaleza/noticias/fortaleza-oferta-75-vagas-em-dois-cursos-tecnicos-na-modalidade-ead/"
+        "https://portal.ifce.edu.br/campus/fortaleza/noticias/fortaleza-oferta-75-vagas-em-dois-cursos-tecnicos-na-modalidade-ead/",
+        "https://uspdigital.usp.br/apolo/apoListarCursoModalidadeTipo?id_modalidade=4",
+        "https://uspdigital.usp.br/apolo/apoListarCursoFormato?id_formato=dist",
+        "https://uspdigital.usp.br/apolo/apoListarUltimosCursosOferecidos?cod_unidade=87",
+        "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=30400201&cod_edicao=26001&numseqofeedi=1",
+        "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=30400200&cod_edicao=26001&numseqofeedi=1",
+        "https://www.poli.usp.br/noticias/polinamidia/curso-gratuito-escola-politecnica-da-usp-abre-5-mil-vagas-em-curso-sobre-ti-e-ia-06-12-2026/",
+        "https://mbauspesalq.com/minicursos",
+        "https://sites.usp.br/pen/curso-polen/",
+        "https://portal.ifba.edu.br/seabra/ifba-seabra-oferece-cursos-de-verao-gratuitos-edicao-2027",
+        "https://www.horabrasil.com.br/2026/12/14/instituto-federal-abre-260-vagas-em-cursos-gratuitos-online-de-ingles-espanhol-e-outras-areas",
+        "https://mooc.cefor.ifes.edu.br/v/",
+        "https://mooc.cefor.ifes.edu.br/moodle/course/info.php?id=806",
+        "https://mooc.cefor.ifes.edu.br/moodle/course/info.php?id=785",
+        "https://www.chapadadosguimaraes.mt.gov.br/Noticias/Ufmt-abre-pre-inscricoes-para-bacharelado-em-ciencia-e-tecnologia-no-polo-de-chapada-dos-guimaraes-3099/",
+        "https://comunica.ufu.br/noticias/2026/11/ufu-abre-inscricoes-para-pos-graduacao-em-ciencia-de-dados-aplicada",
+        "https://infoeducacao.com.br/29-cursos-de-especializacao-gratuitos-online-ead-ou-presenciais-com-inscricoes-abertas-hoje-e-vagas-para-2027/"
       ]
     },
     {
@@ -11635,5 +12209,5 @@
       ]
     }
   ],
-  "ultimaExecucao": "2026-12-15T06:58:00-03:00"
+  "ultimaExecucao": "2026-12-15T12:58:00-03:00"
 }
