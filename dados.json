@@ -5717,16 +5717,21 @@
       "processoSeletivo": "Sem seleção informada; inscrição pela plataforma Aprenda Mais",
       "viabilidade": "A",
       "linkEdital": "https://estude.ifrs.edu.br/cursos/estrutura-de-dados/",
-      "linkInscricao": "https://aprendamais.mec.gov.br/",
-      "dataVerificacao": "2026-11-02",
-      "observacoes": "Curso do catálogo 'Cursos EaD 2026 – Plataforma Aprenda Mais' do IFRS (inscrições de 01/01 a 31/12/2026, gratuitas, unidade Campus Virtual). FAQ oficial: cursos EaD abertos a qualquer interessado, totalmente online, sem aulas ao vivo, gratuitos inclusive o certificado. Pré-requisitos NÃO INFORMADOS.",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3287",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Curso do catálogo 'Cursos EaD 2026 – Plataforma Aprenda Mais' do IFRS (inscrições de 01/01 a 31/12/2026, gratuitas, unidade Campus Virtual). FAQ oficial: cursos EaD abertos a qualquer interessado, totalmente online, sem aulas ao vivo, gratuitos inclusive o certificado. Pré-requisitos NÃO INFORMADOS. 15/12 (17h58): o catálogo do Aprenda Mais indica a Turma 2026B, com conclusão até 31/01/2027 (20 h).",
       "fontes": [
         "https://estude.ifrs.edu.br/inscricoes-abertas/cursos-ead-2025-plataforma-aprenda/",
         "https://estude.ifrs.edu.br/perguntas/",
         "https://estude.ifrs.edu.br/cursos/estrutura-de-dados/"
       ],
       "primeiraDeteccao": "2026-11-02",
-      "marcos": []
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
     },
     {
       "id": "ifrs-moodle-ead-2026-automacao-sistemas",
@@ -6862,8 +6867,8 @@
       "viabilidade": "C",
       "linkEdital": "https://agenciagov.ebc.com.br/noticias/202608/mec-oferece-nove-cursos-gratuitos-de-inteligencia-artificial-para-professores",
       "linkInscricao": "https://avamec.mec.gov.br/v2/#/instituicao/seb/curso/16073/informacoes",
-      "dataVerificacao": "2026-11-08",
-      "observacoes": "Curso confirmado na Agência Gov (18/08/2026), uma das nove formações de IA do MEC no AVAMEC. As fontes divergem: a data de 31/12/2026 e as 5.000 vagas vêm do PEBSP de 05/11/2026; o PEBSP de 18/08 disse que não havia data-limite e a Agência Gov, que não há limite de vagas. A página do AVAMEC e a notícia em gov.br/mec não puderam ser lidas. Falta confirmar na página do curso se quem não é professor pode participar; se for exclusivo para docentes, passa a D. 05/11 (17h58): página do AVAMEC segue sem leitura. PEBSP de 05/11 diz que o curso é destinado prioritariamente a professores e gestores; Agência Gov cita só professores da educação básica. Vedação a outros públicos não confirmada. 08/11 (17h58): página do curso no AVAMEC segue sem leitura automática; pendência mantida.",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Curso confirmado na Agência Gov (18/08/2026), uma das nove formações de IA do MEC no AVAMEC. As fontes divergem: a data de 31/12/2026 e as 5.000 vagas vêm do PEBSP de 05/11/2026; o PEBSP de 18/08 disse que não havia data-limite e a Agência Gov, que não há limite de vagas. A página do AVAMEC e a notícia em gov.br/mec não puderam ser lidas. Falta confirmar na página do curso se quem não é professor pode participar; se for exclusivo para docentes, passa a D. 05/11 (17h58): página do AVAMEC segue sem leitura. PEBSP de 05/11 diz que o curso é destinado prioritariamente a professores e gestores; Agência Gov cita só professores da educação básica. Vedação a outros públicos não confirmada. 08/11 (17h58): página do curso no AVAMEC segue sem leitura automática; pendência mantida. 15/12 (17h58): busca não trouxe página oficial que esclareça se quem não é professor pode participar; pendência mantida.",
       "fontes": [
         "https://agenciagov.ebc.com.br/noticias/202608/mec-oferece-nove-cursos-gratuitos-de-inteligencia-artificial-para-professores",
         "https://www.pebsp.com/mec-abre-5-000-vagas-em-curso-de-extensao-gratuito-de-inteligencia-artificial-para-professores-dcs/",
@@ -9654,7 +9659,7 @@
       "viabilidade": "D",
       "linkEdital": "https://www.ifsc.edu.br/documents/d/ingresso/edital-27_deing_2027_1-ordem-de-inscricao-tec-sub-",
       "linkInscricao": "https://sistemadeingresso.ifsc.edu.br/inicio.php",
-      "dataVerificacao": "2026-12-14",
+      "dataVerificacao": "2026-12-15",
       "primeiraDeteccao": "2026-12-14",
       "fontes": [
         "https://www.pebsp.com/ifsc-abre-741-vagas-gratuitas-em-cursos-tecnicos-com-selecao-por-ordem-de-inscricao-dcs/",
@@ -9674,7 +9679,7 @@
           "data": "2027-02-15"
         }
       ],
-      "observacoes": "Dados do curso de fonte secundária; edital oficial não verificado. Motivo: o PDF do Edital 27/DEING/2027/1 (linkEdital) não pôde ser lido automaticamente em 14/12 (17h58). Datas confirmadas no Calendário de Ingresso e Matrícula 2027 do IFSC (oficial): inscrições de 07/12/2026 a 12/01/2027, homologação 13/01, 1ª chamada 15/01, documentos de matrícula 18 a 22/01, início das aulas 15/02/2027. Viabilidade D pelos encontros presenciais semanais em SC (PEBSP, 07/12/2026). Os demais cursos de TI dos Editais 27 e 28/DEING/2027/1 são presenciais fora da RMR (ex.: Desenvolvimento de Sistemas em São Lourenço do Oeste) e ficam fora do escopo."
+      "observacoes": "Dados do curso de fonte secundária; edital oficial não verificado. Motivo: o PDF do Edital 27/DEING/2027/1 (linkEdital) não pôde ser lido automaticamente em 14/12 (17h58). Datas confirmadas no Calendário de Ingresso e Matrícula 2027 do IFSC (oficial): inscrições de 07/12/2026 a 12/01/2027, homologação 13/01, 1ª chamada 15/01, documentos de matrícula 18 a 22/01, início das aulas 15/02/2027. Viabilidade D pelos encontros presenciais semanais em SC (PEBSP, 07/12/2026). Os demais cursos de TI dos Editais 27 e 28/DEING/2027/1 são presenciais fora da RMR (ex.: Desenvolvimento de Sistemas em São Lourenço do Oeste) e ficam fora do escopo. 15/12 (17h58): a página oficial de técnicos subsequentes do IFSC confirma o curso em EaD no Câmpus Criciúma, mas a cópia lida não mostra inscrições abertas; edital ainda sem leitura."
     },
     {
       "id": "usp-poli-26001-2026-governanca-ti-agentes-ia",
@@ -9718,7 +9723,7 @@
           "data": "2027-03-25"
         }
       ],
-      "observacoes": "15/12 (12h58): oferta confirmada na ficha do Apolo/USP e no site da Poli-USP (inscrições de 07/12/2026 a 24/02/2027, gratuito, 5.000 vagas). Fica em C só porque as fontes oficiais não informam se há aulas ao vivo obrigatórias nem como sai o certificado. Registro detectado em 14/12 por fonte secundária (PEBSP)."
+      "observacoes": "15/12 (12h58): oferta confirmada na ficha do Apolo/USP e no site da Poli-USP (inscrições de 07/12/2026 a 24/02/2027, gratuito, 5.000 vagas). Fica em C só porque as fontes oficiais não informam se há aulas ao vivo obrigatórias nem como sai o certificado. Registro detectado em 14/12 por fonte secundária (PEBSP). 15/12 (17h58): busca não trouxe página oficial que informe se as aulas são gravadas ou ao vivo; pendência mantida."
     },
     {
       "estado": "BA",
@@ -9845,7 +9850,7 @@
         "https://infoeducacao.com.br/unifap-abre-336-vagas-em-cursos-de-especializacao-gratuitos/",
         "https://www.diariodoamapa.com.br/cadernos/cidades/unifap-lanca-edital-para-seis-novos-cursos-gratuitos/"
       ],
-      "observacoes": "Oferta, vagas e encontros presenciais mensais confirmados na notícia oficial da UNIFAP (10/12/2026). Período de inscrição, carga horária, requisitos e local vêm de fonte secundária (InfoEducação e Diário do Amapá): a página do Depsec (linkEdital) não pôde ser lida nesta execução. D: encontros mensais obrigatórios em Macapá. Início das aulas previsto para março de 2027, sem dia definido. Há oferta anterior registrada: Especialização em Projetos em IA (fevereiro de 2026)."
+      "observacoes": "Oferta, vagas e encontros presenciais mensais confirmados na notícia oficial da UNIFAP (10/12/2026). Período de inscrição, carga horária, requisitos e local vêm de fonte secundária (InfoEducação e Diário do Amapá): a página do Depsec (linkEdital) não pôde ser lida nesta execução. D: encontros mensais obrigatórios em Macapá. Início das aulas previsto para março de 2027, sem dia definido. Há oferta anterior registrada: Especialização em Projetos em IA (fevereiro de 2026). 15/12 (17h58): nova busca não localizou o edital legível; segue aguardando confirmação do período de inscrição."
     },
     {
       "estado": "AP",
@@ -9881,7 +9886,7 @@
         "https://infoeducacao.com.br/unifap-abre-336-vagas-em-cursos-de-especializacao-gratuitos/",
         "https://www.diariodoamapa.com.br/cadernos/cidades/unifap-lanca-edital-para-seis-novos-cursos-gratuitos/"
       ],
-      "observacoes": "Oferta, vagas e encontros presenciais mensais confirmados na notícia oficial da UNIFAP (10/12/2026). Período de inscrição, carga horária, requisitos e local vêm de fonte secundária (InfoEducação e Diário do Amapá): a página do Depsec (linkEdital) não pôde ser lida nesta execução. D: encontros mensais obrigatórios em Macapá. Início das aulas previsto para março de 2027, sem dia definido. Há oferta anterior registrada: Especialização em Projetos em IA (fevereiro de 2026)."
+      "observacoes": "Oferta, vagas e encontros presenciais mensais confirmados na notícia oficial da UNIFAP (10/12/2026). Período de inscrição, carga horária, requisitos e local vêm de fonte secundária (InfoEducação e Diário do Amapá): a página do Depsec (linkEdital) não pôde ser lida nesta execução. D: encontros mensais obrigatórios em Macapá. Início das aulas previsto para março de 2027, sem dia definido. Há oferta anterior registrada: Especialização em Projetos em IA (fevereiro de 2026). 15/12 (17h58): nova busca não localizou o edital legível; segue aguardando confirmação do período de inscrição."
     },
     {
       "estado": "AP",
@@ -9940,7 +9945,7 @@
       "linkEdital": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=30400201&cod_edicao=26001&numseqofeedi=1",
       "linkInscricao": "https://poliusppro.com/",
       "dataVerificacao": "2026-12-15",
-      "observacoes": "Dados confirmados na ficha oficial do Apolo/USP. Fica em C só porque a ficha não informa se há aulas ao vivo obrigatórias nem como sai o certificado. Realização de 10/03 a 10/04/2027.",
+      "observacoes": "Dados confirmados na ficha oficial do Apolo/USP. Fica em C só porque a ficha não informa se há aulas ao vivo obrigatórias nem como sai o certificado. Realização de 10/03 a 10/04/2027. 15/12 (17h58): busca não trouxe página oficial que informe se as aulas são gravadas ou ao vivo; pendência mantida.",
       "fontes": [
         "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=30400201&cod_edicao=26001&numseqofeedi=1",
         "https://www.f5cariri.com.br/2026/12/usp-abre-15-mil-vagas-em-tres-cursos.html"
@@ -10112,7 +10117,7 @@
       "linkEdital": "https://portal.ifba.edu.br/seabra/editais/editais-2026/Chamada_Publica__Curso_Verao_2027__IFBA.SEA_assinado.pdf",
       "linkInscricao": "https://forms.gle/MsYXuFhG9fB5iZ479",
       "dataVerificacao": "2026-12-15",
-      "observacoes": "Classificação por ordem de inscrição, com poucas vagas: quem se inscreve antes tem vantagem. Requisito citado por fonte secundária: ensino fundamental completo e informática básica. Falta ler a Chamada Pública 01/2026 (linkEdital) para confirmar horários ao vivo e participação de residentes de outros estados.",
+      "observacoes": "Classificação por ordem de inscrição, com poucas vagas: quem se inscreve antes tem vantagem. Requisito citado por fonte secundária: ensino fundamental completo e informática básica. Falta ler a Chamada Pública 01/2026 (linkEdital) para confirmar horários ao vivo e participação de residentes de outros estados. 15/12 (17h58): nova tentativa; a página do campus e a Chamada Pública 01/2026 não puderam ser lidas e a busca não trouxe cópia. Pendência mantida.",
       "fontes": [
         "https://portal.ifba.edu.br/seabra/ifba-seabra-oferece-cursos-de-verao-gratuitos-edicao-2027",
         "https://www.horabrasil.com.br/2026/12/14/instituto-federal-abre-260-vagas-em-cursos-gratuitos-online-de-ingles-espanhol-e-outras-areas"
@@ -10470,13 +10475,1139 @@
       "curso": "Curso de Férias Meninas Programadoras Multidisciplinar: Introdução à Programação (on-line)",
       "instituicao": "USP · ICMC (São Carlos)",
       "area": "Programação"
+    },
+    {
+      "id": "iftm-aprendamais-2026b-ia-redes-neurais-1",
+      "curso": "Inteligência Artificial I: conhecendo as redes neurais artificiais (on-line, autoinstrucional)",
+      "instituicao": "IFTM · Aprenda Mais (MEC)",
+      "estado": "MG",
+      "tipo": "Livre",
+      "area": "Inteligência Artificial / Machine Learning",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "40 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; mínimo de 6 dias após a inscrição",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Compreensão de leitura em português e equipamento com áudio e vídeo",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3366",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida. Conteúdo: redes neurais, Perceptron, Adaline e Perceptron multicamadas.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3366"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "iftm-aprendamais-2026b-ia-redes-neurais-2",
+      "curso": "Inteligência Artificial II: aprofundando o estudo das redes neurais artificiais (on-line, autoinstrucional)",
+      "instituicao": "IFTM · Aprenda Mais (MEC)",
+      "estado": "MG",
+      "tipo": "Livre",
+      "area": "Inteligência Artificial / Deep Learning",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "40 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; mínimo de 6 dias após a inscrição",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Compreensão de leitura em português e equipamento com áudio e vídeo",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3367",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida. Conteúdo: redes convolucionais, mapas de Kohonen, LSTM, dados desbalanceados e redução de dimensionalidade.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3367"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifsc-aprendamais-2026b-python-fundamental-1",
+      "curso": "Python Fundamental 1 (on-line, autoinstrucional)",
+      "instituicao": "IFSC · Aprenda Mais (MEC)",
+      "estado": "SC",
+      "tipo": "Livre",
+      "area": "Programação / Python",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "20 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; mínimo de 4 dias após a inscrição",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Compreensão de leitura em português e equipamento com áudio e vídeo",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3469",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3469"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifsc-aprendamais-2026b-python-fundamental-2",
+      "curso": "Python Fundamental 2 (on-line, autoinstrucional)",
+      "instituicao": "IFSC · Aprenda Mais (MEC)",
+      "estado": "SC",
+      "tipo": "Livre",
+      "area": "Programação / Python",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "20 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; mínimo de 4 dias após a inscrição",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Compreensão de leitura em português e equipamento com áudio e vídeo; ser profissional ou estudante de computação",
+      "viabilidade": "B",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3470",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida. Viabilidade B: a ficha pede que a pessoa seja profissional ou estudante de computação.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3470"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifsp-aprendamais-2026b-python-objeto-banco-dados",
+      "curso": "Programação com Python: do Objeto ao Banco de Dados (on-line, autoinstrucional)",
+      "instituicao": "IFSP · Aprenda Mais (MEC)",
+      "estado": "SP",
+      "tipo": "Livre",
+      "area": "Programação / Python / Banco de Dados",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "20 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; mínimo de 4 dias após a inscrição",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Compreensão de leitura em português e equipamento com áudio e vídeo",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3460",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida. A ficha indica público-alvo específico; conferir na página do curso ao se inscrever.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3460"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifrs-aprendamais-2026b-nodejs-apis",
+      "curso": "Node.js: Introdução ao Desenvolvimento de APIs Modernas (on-line, autoinstrucional)",
+      "instituicao": "IFRS · Aprenda Mais (MEC)",
+      "estado": "RS",
+      "tipo": "Livre",
+      "area": "Programação / Desenvolvimento Web",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "40 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; mínimo de 6 dias após a inscrição",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Leitura em português e conhecimentos de informática e internet; noções de JavaScript",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3545",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3545"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifrs-aprendamais-2026b-react-spa",
+      "curso": "React: Construindo Single Page Applications Dinâmicas (on-line, autoinstrucional)",
+      "instituicao": "IFRS · Aprenda Mais (MEC)",
+      "estado": "RS",
+      "tipo": "Livre",
+      "area": "Programação / Desenvolvimento Web",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "40 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; mínimo de 6 dias após a inscrição",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Leitura em português e conhecimentos de informática e internet",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3571",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3571"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifrs-aprendamais-2026b-react-native",
+      "curso": "React Native: Criação de Aplicativos Móveis Modernos (on-line, autoinstrucional)",
+      "instituicao": "IFRS · Aprenda Mais (MEC)",
+      "estado": "RS",
+      "tipo": "Livre",
+      "area": "Programação / Desenvolvimento Mobile",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "40 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; mínimo de 6 dias após a inscrição",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Leitura em português e conhecimentos de informática e internet",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3533",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3533"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifrs-aprendamais-2026b-php-iniciantes",
+      "curso": "PHP para Iniciantes: Fundamentos Práticos para o Desenvolvimento Web (on-line, autoinstrucional)",
+      "instituicao": "IFRS · Aprenda Mais (MEC)",
+      "estado": "RS",
+      "tipo": "Livre",
+      "area": "Programação / Desenvolvimento Web",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "30 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; mínimo de 5 dias após a inscrição",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Conhecimentos básicos de HTML e leitura em português",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3102",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3102"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifrs-aprendamais-2026b-php-backend-poo",
+      "curso": "Desenvolvimento Backend com PHP: POO e Integração com Banco de Dados (on-line, autoinstrucional)",
+      "instituicao": "IFRS · Aprenda Mais (MEC)",
+      "estado": "RS",
+      "tipo": "Livre",
+      "area": "Programação / Desenvolvimento Web / Banco de Dados",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "30 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; a plataforma exige de 4 a 6 dias após a inscrição, conforme o curso",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Conhecimento de HTML e leitura em português",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3109",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida. Há uma segunda versão na plataforma, com integração com MySQL (30 h): https://aprendamais.mec.gov.br/course/view.php?id=3751",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3109"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifrs-aprendamais-2026b-redes-computadores-1",
+      "curso": "Redes de Computadores (on-line, autoinstrucional)",
+      "instituicao": "IFRS · Aprenda Mais (MEC)",
+      "estado": "RS",
+      "tipo": "Livre",
+      "area": "Redes",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "30 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; mínimo de 5 dias após a inscrição",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Compreensão de leitura em português e equipamento com áudio e vídeo",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3478",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3478"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifrs-aprendamais-2026b-redes-computadores-2",
+      "curso": "Redes de Computadores II (on-line, autoinstrucional)",
+      "instituicao": "IFRS · Aprenda Mais (MEC)",
+      "estado": "RS",
+      "tipo": "Livre",
+      "area": "Redes",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "30 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; mínimo de 5 dias após a inscrição",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Compreensão de leitura em português e equipamento com áudio e vídeo",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3479",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3479"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifrs-aprendamais-2026b-linux-fundamental-1",
+      "curso": "Linux Fundamental 1 (on-line, autoinstrucional)",
+      "instituicao": "IFRS · Aprenda Mais (MEC)",
+      "estado": "RS",
+      "tipo": "Livre",
+      "area": "Sistemas Operacionais / Infraestrutura de TI",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "20 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; a plataforma exige de 4 a 6 dias após a inscrição, conforme o curso",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Leitura em português e conhecimentos básicos de informática",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3154",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3154"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifrs-aprendamais-2026b-sistemas-operacionais",
+      "curso": "Sistemas Operacionais (on-line, autoinstrucional)",
+      "instituicao": "IFRS · Aprenda Mais (MEC)",
+      "estado": "RS",
+      "tipo": "Livre",
+      "area": "Sistemas Operacionais / Infraestrutura de TI",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "20 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; mínimo de 4 dias após a inscrição",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Compreensão de leitura em português e equipamento com áudio e vídeo",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3502",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3502"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifrs-aprendamais-2026b-softwares-seguranca-informacao",
+      "curso": "Softwares de Segurança da Informação (on-line, autoinstrucional)",
+      "instituicao": "IFRS · Aprenda Mais (MEC)",
+      "estado": "RS",
+      "tipo": "Livre",
+      "area": "Segurança da Informação",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "20 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; mínimo de 4 dias após a inscrição",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Compreensão de leitura em português e equipamento com áudio e vídeo",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3503",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3503"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifrs-aprendamais-2026b-web-design",
+      "curso": "Web Design (on-line, autoinstrucional)",
+      "instituicao": "IFRS · Aprenda Mais (MEC)",
+      "estado": "RS",
+      "tipo": "Livre",
+      "area": "Desenvolvimento Web",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "20 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; mínimo de 4 dias após a inscrição",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Compreensão de leitura em português e equipamento com áudio e vídeo",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3522",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3522"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifrs-aprendamais-2026b-analise-sistemas",
+      "curso": "Análise de Sistemas (on-line, autoinstrucional)",
+      "instituicao": "IFRS · Aprenda Mais (MEC)",
+      "estado": "RS",
+      "tipo": "Livre",
+      "area": "Desenvolvimento de Sistemas",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "20 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; a plataforma exige de 4 a 6 dias após a inscrição, conforme o curso",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Compreensão de leitura em português e equipamento com áudio e vídeo",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=1636",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=1636"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifrs-aprendamais-2026b-analise-projeto-software",
+      "curso": "Análise e Projeto de Software (on-line, autoinstrucional)",
+      "instituicao": "IFRS · Aprenda Mais (MEC)",
+      "estado": "RS",
+      "tipo": "Livre",
+      "area": "Desenvolvimento de Software",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "20 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; a plataforma exige de 4 a 6 dias após a inscrição, conforme o curso",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Compreensão de leitura em português e equipamento com áudio e vídeo",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=1655",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=1655"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifrs-aprendamais-2026b-itil-governanca-servicos",
+      "curso": "Fundamentos de Governança e Gestão de Serviços (ITIL) (on-line, autoinstrucional)",
+      "instituicao": "IFRS · Aprenda Mais (MEC)",
+      "estado": "RS",
+      "tipo": "Livre",
+      "area": "Gestão de TI",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "20 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; a plataforma exige de 4 a 6 dias após a inscrição, conforme o curso",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Compreensão de leitura em português e equipamento com áudio e vídeo",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3107",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3107"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifrs-aprendamais-2026b-scrum-projetos-software",
+      "curso": "SCRUM: Gerenciando Projetos de Software com Agilidade (on-line, autoinstrucional)",
+      "instituicao": "IFRS · Aprenda Mais (MEC)",
+      "estado": "RS",
+      "tipo": "Livre",
+      "area": "Desenvolvimento de Software / Gestão de TI",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "40 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; mínimo de 6 dias após a inscrição",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Leitura em português e conhecimentos de informática e internet",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3014",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3014"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifrs-aprendamais-2026b-pmbok-projetos-software",
+      "curso": "Gestão de Projetos de Software com PMBOK: Guia Essencial para Iniciantes (on-line, autoinstrucional)",
+      "instituicao": "IFRS · Aprenda Mais (MEC)",
+      "estado": "RS",
+      "tipo": "Livre",
+      "area": "Desenvolvimento de Software / Gestão de TI",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "40 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; a plataforma exige de 4 a 6 dias após a inscrição, conforme o curso",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Leitura em português e conhecimentos de informática e internet",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3325",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3325"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifrs-aprendamais-2026b-manutencao-computadores-hardware",
+      "curso": "Manutenção de Computadores: hardware, software e evolução (on-line, autoinstrucional)",
+      "instituicao": "IFRS · Aprenda Mais (MEC)",
+      "estado": "RS",
+      "tipo": "Livre",
+      "area": "Manutenção e Suporte em Informática",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "20 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; a plataforma exige de 4 a 6 dias após a inscrição, conforme o curso",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Compreensão de leitura em português e equipamento com áudio e vídeo; atuação ou interesse em TI",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3390",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3390"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifrs-aprendamais-2026b-manutencao-computadores-montagem",
+      "curso": "Manutenção de Computadores: simuladores, sistemas operacionais e montagem (on-line, autoinstrucional)",
+      "instituicao": "IFRS · Aprenda Mais (MEC)",
+      "estado": "RS",
+      "tipo": "Livre",
+      "area": "Manutenção e Suporte em Informática",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "20 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; a plataforma exige de 4 a 6 dias após a inscrição, conforme o curso",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Compreensão de leitura em português e equipamento com áudio e vídeo",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3391",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3391"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ifpe-aprendamais-2026b-localizacao-dispositivos-wifi",
+      "curso": "Localização de Dispositivos Móveis em Redes Sem Fio (on-line, autoinstrucional)",
+      "instituicao": "IFPE · Aprenda Mais (MEC)",
+      "estado": "PE",
+      "tipo": "Livre",
+      "area": "Redes",
+      "edital": "Curso livre, Turma 2026B (sem edital)",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "20 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (Perguntas Frequentes do Aprenda Mais)",
+      "taxa": "Sem taxa",
+      "certificado": "Certificado gratuito, gerado pelo próprio aluno ao concluir com aproveitamento; a plataforma exige de 4 a 6 dias após a inscrição, conforme o curso",
+      "polos": "100% on-line (plataforma Aprenda Mais)",
+      "pePodeParticipar": "Sim: cursos on-line abertos a toda a comunidade, sem exigência de vínculo estudantil nem restrição de residência (Perguntas Frequentes)",
+      "atividadesPresenciais": "Nenhuma (curso on-line autoinstrucional)",
+      "aulasSincronas": "Não: sem aulas ao vivo e sem tutoria (Perguntas Frequentes)",
+      "provasPresenciais": "Nenhuma citada; atividades na própria plataforma",
+      "processoSeletivo": "Sem seleção: cadastro gratuito e inscrição na página do curso. Requisitos da ficha: Compreensão de leitura em português e equipamento com áudio e vídeo",
+      "viabilidade": "A",
+      "linkEdital": "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+      "linkInscricao": "https://aprendamais.mec.gov.br/course/view.php?id=3153",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Concluir até 31/01/2027: é o limite da Turma 2026B, e o certificado só pode ser emitido enquanto o curso está ativo. O catálogo oficial não informa data final de inscrição nem indica inscrições encerradas; a página individual do curso exige login e não foi lida.",
+      "fontes": [
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://aprendamais.mec.gov.br/course/view.php?id=3153"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": [
+        {
+          "evento": "Prazo final para concluir (Turma 2026B)",
+          "data": "2027-01-31"
+        }
+      ]
+    },
+    {
+      "id": "ufsc-ca-lapis-2026-educaia-professores",
+      "curso": "EducaIA: formação docente para o uso de IA (on-line)",
+      "instituicao": "UFSC · Colégio de Aplicação (Lapis)",
+      "estado": "SC",
+      "tipo": "Extensão",
+      "area": "Inteligência Artificial aplicada à educação",
+      "edital": "Sem edital",
+      "situacao": "INSCRIÇÕES ABERTAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "30 h",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito",
+      "taxa": "Sem taxa citada",
+      "certificado": "Certificado da UFSC",
+      "polos": "100% on-line",
+      "pePodeParticipar": "Sem restrição de residência citada, mas o público é restrito a professores de todos os níveis e estudantes de licenciatura",
+      "atividadesPresenciais": "Nenhuma citada (curso on-line)",
+      "aulasSincronas": "PENDENTE DE CONFIRMAÇÃO",
+      "provasPresenciais": "NÃO INFORMADO",
+      "processoSeletivo": "Inscrição pelo sistema de inscrições da UFSC",
+      "viabilidade": "D",
+      "linkEdital": "https://noticias.ufsc.br/2026/12/colegio_de_aplicacao_promove_curso_de_ia_para_professores/",
+      "linkInscricao": "https://inscricoes.ufsc.br/activities/13688",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Notícia oficial da UFSC de 03/12/2026, com inscrições abertas. D: público restrito a docentes e licenciandos. Prazo de inscrição, vagas e existência de aulas ao vivo não constam na notícia; a página de inscrição e a do projeto (https://laboratoriolapis.paginas.ufsc.br/educaia/) não puderam ser lidas.",
+      "fontes": [
+        "https://noticias.ufsc.br/2026/12/colegio_de_aplicacao_promove_curso_de_ia_para_professores/"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": []
+    },
+    {
+      "id": "cps-mooc-2025-inteligencia-artificial",
+      "curso": "Inteligência Artificial (MOOC, curso livre on-line)",
+      "instituicao": "Centro Paula Souza · MOOC CPS",
+      "estado": "SP",
+      "tipo": "Livre",
+      "area": "Inteligência Artificial",
+      "edital": "Sem edital",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "24 h, em oito aulas",
+      "vagas": "Sem limite de vagas",
+      "mensalidade": "Gratuito",
+      "taxa": "Sem taxa citada",
+      "certificado": "Certificado de conclusão para aprovados",
+      "polos": "100% on-line",
+      "pePodeParticipar": "Sim: \"Qualquer pessoa pode fazer a inscrição\", sem exigência de residência (Agência SP, 01/07/2025)",
+      "atividadesPresenciais": "Nenhuma citada (curso on-line)",
+      "aulasSincronas": "Não há indicação; o aluno começa quando quiser (Agência SP)",
+      "provasPresenciais": "NÃO INFORMADO",
+      "processoSeletivo": "Sem seleção: cadastro na plataforma MOOC do CPS",
+      "viabilidade": "C",
+      "linkEdital": "https://www.agenciasp.sp.gov.br/centro-paula-souza-lanca-curso-livre-online-gratuito-sobre-inteligencia-artificial/",
+      "linkInscricao": "https://mooc.cps.sp.gov.br/mooc21/course/view.php?id=32",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Oferta contínua, com regras confirmadas em notícia oficial do governo de SP de 01/07/2025. Aguarda confirmação só porque a notícia é de 2025 e a plataforma do CPS não pôde ser lida hoje: falta verificar se a inscrição segue aberta.",
+      "fontes": [
+        "https://www.agenciasp.sp.gov.br/centro-paula-souza-lanca-curso-livre-online-gratuito-sobre-inteligencia-artificial/"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": []
+    },
+    {
+      "id": "evg-1090-etica-ia",
+      "curso": "Ética em IA (curso livre on-line)",
+      "instituicao": "Escola Virtual de Governo (ENAP) · conteúdo da Microsoft",
+      "estado": "Nacional (online)",
+      "tipo": "Livre",
+      "area": "Inteligência Artificial",
+      "edital": "Sem edital",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "2 h (fonte secundária)",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (fonte secundária)",
+      "taxa": "Sem taxa citada",
+      "certificado": "PENDENTE DE CONFIRMAÇÃO",
+      "polos": "100% on-line",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO",
+      "atividadesPresenciais": "Nenhuma citada (curso on-line)",
+      "aulasSincronas": "PENDENTE DE CONFIRMAÇÃO",
+      "provasPresenciais": "NÃO INFORMADO",
+      "processoSeletivo": "Inscrição a qualquer momento, com 30 dias para concluir (fonte secundária)",
+      "viabilidade": "C",
+      "linkEdital": "https://www.escolavirtual.gov.br/curso/1090",
+      "linkInscricao": "https://www.escolavirtual.gov.br/curso/1090",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a página oficial do curso (linkEdital) não pôde ser lida nesta execução.",
+      "fontes": [
+        "https://www.horabrasil.com.br/2026/12/04/cursos-gratuitos-online-de-inteligencia-artificial-com-certificado-para-comecar-2027"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": []
+    },
+    {
+      "id": "ifes-mooc-2026-gemini-notebook",
+      "curso": "Gemini Notebook: Primeiros Passos (MOOC on-line)",
+      "instituicao": "Ifes · Cefor (plataforma MOOC)",
+      "estado": "ES",
+      "tipo": "Livre",
+      "area": "Inteligência Artificial Generativa",
+      "edital": "Sem edital",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "25 h (fonte secundária)",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (fonte secundária)",
+      "taxa": "Sem taxa citada",
+      "certificado": "Certificado gratuito com aproveitamento mínimo de 60% (fonte secundária)",
+      "polos": "100% on-line",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO",
+      "atividadesPresenciais": "Nenhuma citada (curso on-line)",
+      "aulasSincronas": "PENDENTE DE CONFIRMAÇÃO",
+      "provasPresenciais": "NÃO INFORMADO",
+      "processoSeletivo": "Inscrição livre na plataforma (fonte secundária)",
+      "viabilidade": "C",
+      "linkEdital": "https://mooc.cefor.ifes.edu.br/v/",
+      "linkInscricao": "https://mooc.cefor.ifes.edu.br/v/",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a ficha do curso na plataforma do Ifes ainda não foi lida. As atividades da turma atual vão até 31/12/2026, segundo a fonte.",
+      "fontes": [
+        "https://www.horabrasil.com.br/2026/12/04/cursos-gratuitos-online-de-inteligencia-artificial-com-certificado-para-comecar-2027",
+        "https://mooc.cefor.ifes.edu.br/v/"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": []
+    },
+    {
+      "id": "ufc-virtual-conectando-2027-ia-conteudo-real",
+      "curso": "IA e Conteúdo Real: Estratégias de Produção e Engajamento, oferta 2027 (EaD, autoinstrucional)",
+      "instituicao": "UFC · UFC Virtual (Conectando Extensão)",
+      "estado": "CE",
+      "tipo": "Extensão",
+      "area": "Inteligência Artificial Generativa",
+      "edital": "Sem edital",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "48 h, em dois módulos: 32 h e 16 h (fonte secundária)",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (fonte secundária)",
+      "taxa": "Sem taxa citada",
+      "certificado": "Certificado de extensão da UFC, por módulo (fonte secundária)",
+      "polos": "100% on-line",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (fonte secundária: público em geral)",
+      "atividadesPresenciais": "Nenhuma citada (curso on-line)",
+      "aulasSincronas": "Não, segundo a fonte secundária (autoinstrucional)",
+      "provasPresenciais": "NÃO INFORMADO",
+      "processoSeletivo": "Inscrições ainda não abertas; previsão de início de fevereiro de 2027, em fluxo contínuo (fonte secundária)",
+      "viabilidade": "C",
+      "linkEdital": "https://conectandoextensao.virtual.ufc.br/formacao1/",
+      "linkInscricao": "https://conectandoextensao.virtual.ufc.br/",
+      "dataVerificacao": "2026-12-15",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a página oficial do projeto (linkEdital) não pôde ser lida. Inscrições previstas para o início de fevereiro de 2027, sem dia definido. Há oferta anterior registrada (setembro de 2026), que encerrou antes do prazo por procura.",
+      "fontes": [
+        "https://www.f5cariri.com.br/2026/11/ufc-prepara-curso-gratuito-de.html"
+      ],
+      "primeiraDeteccao": "2026-12-15",
+      "marcos": []
     }
   ],
   "verificacoes": [
     {
       "data": "2026-12-15",
-      "resumo": "06h58 (portais Norte/Nordeste: buscas restritas e agrupadas por domínio, com foco em IFPE, IFSertãoPE, UFPE, UFRPE, UPE, IF Baiano, IFRN, IFPB, IFCE, IFTO, UFPA, UFMA e UNIFAP; cerca de 35 itens de agregadores (PEBSP, Hora Brasil, InfoEducação) conferidos): 5 registros novos, todos D: IF Baiano Teixeira de Freitas 47/2026 e Uruçuca 16/2026 (Técnico em Informática EaD), UNIFAP IA Aplicada e Ciências de Dados (especializações híbridas em Macapá, inscrições de 16/12 a 16/01 a confirmar no edital) e a especialização em IA da UNIFAP de fevereiro de 2026 (referência). IF Baiano Xique-Xique 08/2026 reabriu inscrições até 02/02/2027. O portal de ingresso do IF Baiano pôde ser lido: 6 pendências C resolvidas para D (Ruy Barbosa, Remanso e Uruçuca 15/2026, em Informática e, nos dois últimos, Redes; e Itaberaba), por causa dos encontros presenciais no polo na BA. IFTO Paraíso (IA na Sala de Aula) encerrado em 14/12. Conferidos e fora do escopo: Unifesspa PSR 2027 (graduações presenciais no PA), IFSul Montador de Andaimes, IFPB 134/2026 (técnicos de TI presenciais, encerrado), IFCE Fortaleza EaD (Eventos e Meio Ambiente), IFG Telecomunicações: Prédios Inteligentes (fora de IA/dados), curso Bradesco/DIO (oferta privada), Ifes, IFSC, IFMG e IFRR (especializações em educação e outras áreas). Sem leitura nesta execução: páginas iniciais do PEBSP, Hora Brasil e Guia da Pós, UPE Petrolina (formação em IA e IoT), IFRO e o edital da UNIFAP no Depsec. Pendências mantidas: UFMT 31/2026, Recife AWS e Ifes MOOC. 12h58 (portais CO/SE: buscas agrupadas por domínio em IFMG, IFNMG, IFSULDEMINAS, IF Sudeste MG, IFTM, CEFET-MG/RJ, IFB, IFG, IF Goiano, IFMT, IFMS, Ifes, IFRJ, IFF, IFSP, UFMG, UFOP, UFJF, UFU, UnB, UFG, UFMT, UFMS, UFF, UFRJ, UFSCar e Unifesp, mais USP; cerca de 30 itens de agregadores conferidos): 13 registros novos. Com inscrições abertas: IA Generativa (Poli-USP, C), Python para Análise de Dados, IA na Gestão de Projetos e Inteligência Financeira com Dados (Esalq/USP, B), HTML e CSS (IFBA Seabra, C), NoSQL com MongoDB (MOOC Ifes, A) e Meninas Programadoras (ICMC/USP, D). Inscrição futura: Análise de Dados no R (IRI/USP, A). Aguardando confirmação: 5 cursos da USP (EACH, EEL e Esalq). Pendências C: MOOC Ifes de IA para Data Science passou para A; UFMT 31/2026 passou para D; Governança de TI da Poli-USP teve a oferta confirmada, mas segue em C. Conferidos e fora do escopo: UFU Ciência de Dados Aplicada (pago), UFG IA para Gestão Pública (prazo encerrado em maio, gratuidade não informada), Unipampa Economia Criativa, IFPE novos campi (técnicos integrados, sem TI), bootcamp AWS/DIO (privado). Não puderam ser lidos: páginas iniciais do PEBSP, Hora Brasil e Guia da Pós, parte das fichas do Apolo/USP, página do Edital 31/2026 da UFMT, Edital FIC 67/2026 do IFRJ e a Chamada Pública do IFBA Seabra.",
-      "novas": 18,
+      "resumo": "06h58 (portais Norte/Nordeste: buscas restritas e agrupadas por domínio, com foco em IFPE, IFSertãoPE, UFPE, UFRPE, UPE, IF Baiano, IFRN, IFPB, IFCE, IFTO, UFPA, UFMA e UNIFAP; cerca de 35 itens de agregadores (PEBSP, Hora Brasil, InfoEducação) conferidos): 5 registros novos, todos D: IF Baiano Teixeira de Freitas 47/2026 e Uruçuca 16/2026 (Técnico em Informática EaD), UNIFAP IA Aplicada e Ciências de Dados (especializações híbridas em Macapá, inscrições de 16/12 a 16/01 a confirmar no edital) e a especialização em IA da UNIFAP de fevereiro de 2026 (referência). IF Baiano Xique-Xique 08/2026 reabriu inscrições até 02/02/2027. O portal de ingresso do IF Baiano pôde ser lido: 6 pendências C resolvidas para D (Ruy Barbosa, Remanso e Uruçuca 15/2026, em Informática e, nos dois últimos, Redes; e Itaberaba), por causa dos encontros presenciais no polo na BA. IFTO Paraíso (IA na Sala de Aula) encerrado em 14/12. Conferidos e fora do escopo: Unifesspa PSR 2027 (graduações presenciais no PA), IFSul Montador de Andaimes, IFPB 134/2026 (técnicos de TI presenciais, encerrado), IFCE Fortaleza EaD (Eventos e Meio Ambiente), IFG Telecomunicações: Prédios Inteligentes (fora de IA/dados), curso Bradesco/DIO (oferta privada), Ifes, IFSC, IFMG e IFRR (especializações em educação e outras áreas). Sem leitura nesta execução: páginas iniciais do PEBSP, Hora Brasil e Guia da Pós, UPE Petrolina (formação em IA e IoT), IFRO e o edital da UNIFAP no Depsec. Pendências mantidas: UFMT 31/2026, Recife AWS e Ifes MOOC. 12h58 (portais CO/SE: buscas agrupadas por domínio em IFMG, IFNMG, IFSULDEMINAS, IF Sudeste MG, IFTM, CEFET-MG/RJ, IFB, IFG, IF Goiano, IFMT, IFMS, Ifes, IFRJ, IFF, IFSP, UFMG, UFOP, UFJF, UFU, UnB, UFG, UFMT, UFMS, UFF, UFRJ, UFSCar e Unifesp, mais USP; cerca de 30 itens de agregadores conferidos): 13 registros novos. Com inscrições abertas: IA Generativa (Poli-USP, C), Python para Análise de Dados, IA na Gestão de Projetos e Inteligência Financeira com Dados (Esalq/USP, B), HTML e CSS (IFBA Seabra, C), NoSQL com MongoDB (MOOC Ifes, A) e Meninas Programadoras (ICMC/USP, D). Inscrição futura: Análise de Dados no R (IRI/USP, A). Aguardando confirmação: 5 cursos da USP (EACH, EEL e Esalq). Pendências C: MOOC Ifes de IA para Data Science passou para A; UFMT 31/2026 passou para D; Governança de TI da Poli-USP teve a oferta confirmada, mas segue em C. Conferidos e fora do escopo: UFU Ciência de Dados Aplicada (pago), UFG IA para Gestão Pública (prazo encerrado em maio, gratuidade não informada), Unipampa Economia Criativa, IFPE novos campi (técnicos integrados, sem TI), bootcamp AWS/DIO (privado). Não puderam ser lidos: páginas iniciais do PEBSP, Hora Brasil e Guia da Pós, parte das fichas do Apolo/USP, página do Edital 31/2026 da UFMT, Edital FIC 67/2026 do IFRJ e a Chamada Pública do IFBA Seabra. 17h58 (portais Sul e programas nacionais: buscas por domínio em IFPR, IFSC, IFC, IFRS, IFSul, IFFar, UTFPR, UFPR, UFSC, UFRGS, UFSM, UFPel, FURG, UAB/CAPES, CEDERJ, UNIVESP, EV.G, Aprenda Mais, Centro Paula Souza e SEE-PE; cerca de 30 itens de agregadores conferidos por busca): 29 registros novos. Com inscrições abertas: 24 cursos livres de TI do Aprenda Mais/MEC, Turma 2026B (23 A e 1 B; IFTM, IFSC, IFSP, IFRS e IFPE), com conclusão até 31/01/2027, e EducaIA da UFSC (D, só docentes e licenciandos). Aguardando confirmação: IA do Centro Paula Souza, Ética em IA (EV.G), Gemini Notebook (Ifes) e IA e Conteúdo Real 2027 (UFC). Pendências C tentadas sem solução: IFBA Seabra, dois cursos da Poli-USP e AVAMEC; UNIFAP e IFSC Criciúma seguem em D, sem leitura do edital. Conferidos e fora do escopo: UFPR IA para Professores (paga), UFMG Ciência de Dados (paga), FURG Robótica e IA (sem edital aberto), IFAM 139/2026 (presencial em Manaus), IFSul Pelotas (presencial, encerrado), Unipampa Economia Criativa, UNIFAP graduações presenciais, UEMS Ciências de Dados e IA (prazo encerrado em maio; página oficial não lida), AWS cibersegurança (oferta privada). CEDERJ 2027.1 em fase de resultados. Não puderam ser lidos: páginas iniciais do PEBSP e Hora Brasil, portais do IFPR e da UFRPE (CODAI) e notícia do IFSC.",
+      "novas": 47,
       "fontesConsultadas": [
         "https://ingresso.ifbaiano.edu.br/concursos/",
         "https://ingresso.ifbaiano.edu.br/",
@@ -10508,7 +11639,19 @@
         "https://mooc.cefor.ifes.edu.br/moodle/course/info.php?id=785",
         "https://www.chapadadosguimaraes.mt.gov.br/Noticias/Ufmt-abre-pre-inscricoes-para-bacharelado-em-ciencia-e-tecnologia-no-polo-de-chapada-dos-guimaraes-3099/",
         "https://comunica.ufu.br/noticias/2026/11/ufu-abre-inscricoes-para-pos-graduacao-em-ciencia-de-dados-aplicada",
-        "https://infoeducacao.com.br/29-cursos-de-especializacao-gratuitos-online-ead-ou-presenciais-com-inscricoes-abertas-hoje-e-vagas-para-2027/"
+        "https://infoeducacao.com.br/29-cursos-de-especializacao-gratuitos-online-ead-ou-presenciais-com-inscricoes-abertas-hoje-e-vagas-para-2027/",
+        "https://aprendamais.mec.gov.br/course/index.php?categoryid=8",
+        "https://aprendamais.mec.gov.br/mod/page/view.php?id=100&lang=pt_br",
+        "https://www.agenciasp.sp.gov.br/centro-paula-souza-lanca-curso-livre-online-gratuito-sobre-inteligencia-artificial/",
+        "https://www.horabrasil.com.br/2026/12/04/cursos-gratuitos-online-de-inteligencia-artificial-com-certificado-para-comecar-2027",
+        "https://www.f5cariri.com.br/2026/11/ufc-prepara-curso-gratuito-de.html",
+        "https://noticias.ufsc.br/2026/12/colegio_de_aplicacao_promove_curso_de_ia_para_professores/",
+        "https://iapp.ufpr.br/",
+        "https://siposg.furg.br/curso/1068",
+        "https://cecierj.edu.br/consorcio-cederj/vestibular/2027-1/",
+        "https://www.ifsc.edu.br/en/tecnicos-subsequentes",
+        "https://blog.pensarcursos.com.br/instituto-federal-oferece-curso-gratuito-de-inteligencia-artificial-com-bolsas-de-ate-r-1-500/",
+        "https://www.pebsp.com/?p=53135"
       ]
     },
     {
@@ -12209,5 +13352,5 @@
       ]
     }
   ],
-  "ultimaExecucao": "2026-12-15T12:58:00-03:00"
+  "ultimaExecucao": "2026-12-15T17:58:00-03:00"
 }
