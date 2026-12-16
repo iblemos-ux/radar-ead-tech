@@ -6867,8 +6867,8 @@
       "viabilidade": "C",
       "linkEdital": "https://agenciagov.ebc.com.br/noticias/202608/mec-oferece-nove-cursos-gratuitos-de-inteligencia-artificial-para-professores",
       "linkInscricao": "https://avamec.mec.gov.br/v2/#/instituicao/seb/curso/16073/informacoes",
-      "dataVerificacao": "2026-12-15",
-      "observacoes": "Curso confirmado na Agência Gov (18/08/2026), uma das nove formações de IA do MEC no AVAMEC. As fontes divergem: a data de 31/12/2026 e as 5.000 vagas vêm do PEBSP de 05/11/2026; o PEBSP de 18/08 disse que não havia data-limite e a Agência Gov, que não há limite de vagas. A página do AVAMEC e a notícia em gov.br/mec não puderam ser lidas. Falta confirmar na página do curso se quem não é professor pode participar; se for exclusivo para docentes, passa a D. 05/11 (17h58): página do AVAMEC segue sem leitura. PEBSP de 05/11 diz que o curso é destinado prioritariamente a professores e gestores; Agência Gov cita só professores da educação básica. Vedação a outros públicos não confirmada. 08/11 (17h58): página do curso no AVAMEC segue sem leitura automática; pendência mantida. 15/12 (17h58): busca não trouxe página oficial que esclareça se quem não é professor pode participar; pendência mantida.",
+      "dataVerificacao": "2026-12-16",
+      "observacoes": "Curso confirmado na Agência Gov (18/08/2026), uma das nove formações de IA do MEC no AVAMEC. As fontes divergem: a data de 31/12/2026 e as 5.000 vagas vêm do PEBSP de 05/11/2026; o PEBSP de 18/08 disse que não havia data-limite e a Agência Gov, que não há limite de vagas. A página do AVAMEC e a notícia em gov.br/mec não puderam ser lidas. Falta confirmar na página do curso se quem não é professor pode participar; se for exclusivo para docentes, passa a D. 05/11 (17h58): página do AVAMEC segue sem leitura. PEBSP de 05/11 diz que o curso é destinado prioritariamente a professores e gestores; Agência Gov cita só professores da educação básica. Vedação a outros públicos não confirmada. 08/11 (17h58): página do curso no AVAMEC segue sem leitura automática; pendência mantida. 15/12 (17h58): busca não trouxe página oficial que esclareça se quem não é professor pode participar; pendência mantida. 16/12 (12h58): PEBSP relido: curso \"prioritariamente\" para professores e gestores, sem citar vedação a outros públicos. A página do AVAMEC não foi localizada por busca. Pendência mantida.",
       "fontes": [
         "https://agenciagov.ebc.com.br/noticias/202608/mec-oferece-nove-cursos-gratuitos-de-inteligencia-artificial-para-professores",
         "https://www.pebsp.com/mec-abre-5-000-vagas-em-curso-de-extensao-gratuito-de-inteligencia-artificial-para-professores-dcs/",
@@ -9715,7 +9715,7 @@
       "viabilidade": "C",
       "linkEdital": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=30400200&cod_edicao=26001&numseqofeedi=1",
       "linkInscricao": "https://poliusppro.com/",
-      "dataVerificacao": "2026-12-15",
+      "dataVerificacao": "2026-12-16",
       "primeiraDeteccao": "2026-12-14",
       "fontes": [
         "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=30400200&cod_edicao=26001&numseqofeedi=1",
@@ -9732,7 +9732,7 @@
           "data": "2027-03-25"
         }
       ],
-      "observacoes": "15/12 (12h58): oferta confirmada na ficha do Apolo/USP e no site da Poli-USP (inscrições de 07/12/2026 a 24/02/2027, gratuito, 5.000 vagas). Fica em C só porque as fontes oficiais não informam se há aulas ao vivo obrigatórias nem como sai o certificado. Registro detectado em 14/12 por fonte secundária (PEBSP). 15/12 (17h58): busca não trouxe página oficial que informe se as aulas são gravadas ou ao vivo; pendência mantida."
+      "observacoes": "15/12 (12h58): oferta confirmada na ficha do Apolo/USP e no site da Poli-USP (inscrições de 07/12/2026 a 24/02/2027, gratuito, 5.000 vagas). Fica em C só porque as fontes oficiais não informam se há aulas ao vivo obrigatórias nem como sai o certificado. Registro detectado em 14/12 por fonte secundária (PEBSP). 15/12 (17h58): busca não trouxe página oficial que informe se as aulas são gravadas ou ao vivo; pendência mantida. 16/12 (12h58): ficha oficial relida: mantém 75% de frequência mínima e não diz se as aulas são ao vivo nem cita certificado. Pendência mantida."
     },
     {
       "estado": "BA",
@@ -10128,7 +10128,7 @@
       "linkEdital": "https://portal.ifba.edu.br/seabra/editais/editais-2026/Chamada_Publica__Curso_Verao_2027__IFBA.SEA_assinado.pdf",
       "linkInscricao": "https://forms.gle/MsYXuFhG9fB5iZ479",
       "dataVerificacao": "2026-12-16",
-      "observacoes": "Classificação por ordem de inscrição, com poucas vagas: quem se inscreve antes tem vantagem. Requisito citado por fonte secundária: ensino fundamental completo e informática básica. Falta ler a Chamada Pública 01/2026 (linkEdital) para confirmar horários ao vivo e participação de residentes de outros estados. 15/12 (17h58): nova tentativa; a página do campus e a Chamada Pública 01/2026 não puderam ser lidas e a busca não trouxe cópia. Pendência mantida. 16/12 (06h58): página oficial do campus lida; confirma formato remoto, atividades síncronas e assíncronas, abertura à comunidade e seleção por ordem de inscrição, e remete à Chamada Pública 01/2026 (linkEdital) para público, requisitos e horários. Esse PDF ainda não pôde ser lido. Pendência mantida.",
+      "observacoes": "Classificação por ordem de inscrição, com poucas vagas: quem se inscreve antes tem vantagem. Requisito citado por fonte secundária: ensino fundamental completo e informática básica. Falta ler a Chamada Pública 01/2026 (linkEdital) para confirmar horários ao vivo e participação de residentes de outros estados. 15/12 (17h58): nova tentativa; a página do campus e a Chamada Pública 01/2026 não puderam ser lidas e a busca não trouxe cópia. Pendência mantida. 16/12 (06h58): página oficial do campus lida; confirma formato remoto, atividades síncronas e assíncronas, abertura à comunidade e seleção por ordem de inscrição, e remete à Chamada Pública 01/2026 (linkEdital) para público, requisitos e horários. Esse PDF ainda não pôde ser lido. Pendência mantida. 16/12 (12h58): nova tentativa de ler a Chamada Pública 01/2026 (linkEdital) sem sucesso, e a busca não trouxe cópia. Pendência mantida.",
       "fontes": [
         "https://portal.ifba.edu.br/seabra/ifba-seabra-oferece-cursos-de-verao-gratuitos-edicao-2027",
         "https://www.horabrasil.com.br/2026/12/14/instituto-federal-abre-260-vagas-em-cursos-gratuitos-online-de-ingles-espanhol-e-outras-areas"
@@ -10251,11 +10251,12 @@
       "viabilidade": "C",
       "linkEdital": "",
       "linkInscricao": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=860400375&cod_edicao=26004&numseqofeedi=1",
-      "dataVerificacao": "2026-12-15",
-      "observacoes": "Oferta, gratuidade, modalidade a distância e período do curso confirmados na listagem oficial do Apolo/USP. A ficha individual (linkInscricao) não foi lida nesta execução: faltam datas de inscrição, vagas, requisitos e formato das aulas. Na edição 25002 (julho/2025) houve sorteio de 700 vagas e aprovação com pelo menos 6 h de transmissão ao vivo.",
+      "dataVerificacao": "2026-12-16",
+      "observacoes": "Oferta, gratuidade, modalidade a distância e período do curso confirmados na listagem oficial do Apolo/USP. A ficha individual (linkInscricao) não foi lida nesta execução: faltam datas de inscrição, vagas, requisitos e formato das aulas. Na edição 25002 (julho/2025) houve sorteio de 700 vagas e aprovação com pelo menos 6 h de transmissão ao vivo. 16/12 (12h58): listagens oficiais do Apolo/USP confirmam de novo a edição 26004 (01 a 04/02/2027, gratuita, a distância). A ficha (linkInscricao) e a notícia da EACH (www5.each.usp.br) não puderam ser lidas; faltam datas de inscrição. Pendência mantida.",
       "fontes": [
         "https://uspdigital.usp.br/apolo/apoListarCursoModalidadeTipo?id_modalidade=4",
-        "https://uspdigital.usp.br/apolo/apoListarCursoFormato?id_formato=dist"
+        "https://uspdigital.usp.br/apolo/apoListarCursoFormato?id_formato=dist",
+        "https://portalservicos.usp.br/apolo/apoListarUltimosCursosOferecidos?cod_unidade=86"
       ],
       "primeiraDeteccao": "2026-12-15",
       "marcos": [
@@ -10280,25 +10281,26 @@
       "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
       "inscricaoInicio": "",
       "inscricaoFim": "",
-      "cargaHoraria": "NÃO INFORMADO",
+      "cargaHoraria": "4 h (página oficial de edição de 2026; confirmar para a 26006)",
       "vagas": "NÃO INFORMADO",
       "mensalidade": "Gratuito",
       "taxa": "Gratuito",
-      "certificado": "PENDENTE DE CONFIRMAÇÃO",
+      "certificado": "Certificado USP, com nota mínima 7,0 (página oficial de edição de 2026; confirmar para a 26006)",
       "polos": "100% on-line",
-      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO na ficha da 26006 (página oficial de edição de 2026: aberto a todo o território nacional; público: profissionais e estudantes de Saúde e Segurança do Trabalho)",
       "atividadesPresenciais": "Nenhuma citada (curso a distância)",
       "aulasSincronas": "PENDENTE DE CONFIRMAÇÃO",
       "provasPresenciais": "PENDENTE DE CONFIRMAÇÃO",
-      "processoSeletivo": "PENDENTE DE CONFIRMAÇÃO",
+      "processoSeletivo": "Ordem de inscrição no Apolo (página oficial de edição de 2026; confirmar para a 26006)",
       "viabilidade": "C",
       "linkEdital": "",
       "linkInscricao": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=880400014&cod_edicao=26006&numseqofeedi=1",
-      "dataVerificacao": "2026-12-15",
-      "observacoes": "Oferta, gratuidade, modalidade a distância e período do curso confirmados na listagem oficial do Apolo/USP. A ficha individual (linkInscricao) não foi lida nesta execução: faltam datas de inscrição, vagas, requisitos e formato das aulas. Há edição anterior registrada (usp-eel-2026-ia-saude-seguranca-trabalho).",
+      "dataVerificacao": "2026-12-16",
+      "observacoes": "Oferta, gratuidade, modalidade a distância e período do curso confirmados na listagem oficial do Apolo/USP. A ficha individual (linkInscricao) não foi lida nesta execução: faltam datas de inscrição, vagas, requisitos e formato das aulas. Há edição anterior registrada (usp-eel-2026-ia-saude-seguranca-trabalho). 16/12 (12h58): a página oficial USPEX de edição de 2026 foi lida e confirma as regras usuais: gratuito, on-line, 4 h, aberto a todo o território nacional, ordem de inscrição, turmas de até 500 alunos com 30 dias para concluir, nota mínima 7,0 e certificado USP. Para a edição 26006 faltam datas de inscrição e vagas: a ficha (linkInscricao) segue sem leitura.",
       "fontes": [
         "https://uspdigital.usp.br/apolo/apoListarCursoModalidadeTipo?id_modalidade=4",
-        "https://uspdigital.usp.br/apolo/apoListarCursoFormato?id_formato=dist"
+        "https://uspdigital.usp.br/apolo/apoListarCursoFormato?id_formato=dist",
+        "https://uspex.usp.br/cursos/inteligencia-artificial-aplicada-a-saude-e-seguranca-do-trabalho-sst?cod_curso=880400014&cod_edicao=26003"
       ],
       "primeiraDeteccao": "2026-12-15",
       "marcos": [
@@ -10321,27 +10323,29 @@
       "tipo": "Extensão",
       "edital": "Curso de difusão, código 880400015, edição 26002 (Apolo/USP)",
       "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
-      "inscricaoInicio": "",
-      "inscricaoFim": "",
+      "inscricaoInicio": "2026-12-10",
+      "inscricaoFim": "2027-06-30",
       "cargaHoraria": "NÃO INFORMADO",
-      "vagas": "NÃO INFORMADO",
+      "vagas": "5.000 (fonte secundária; mesmo número na ficha oficial da edição 26001)",
       "mensalidade": "Gratuito",
       "taxa": "Gratuito",
       "certificado": "PENDENTE DE CONFIRMAÇÃO",
       "polos": "100% on-line",
-      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO na ficha da edição 26002 (na edição 26001, ficha oficial: professores, educadores, coordenadores, estudantes e profissionais interessados em IA na educação, sem exigir graduação e sem citar residência)",
       "atividadesPresenciais": "Nenhuma citada (curso a distância)",
-      "aulasSincronas": "PENDENTE DE CONFIRMAÇÃO",
-      "provasPresenciais": "PENDENTE DE CONFIRMAÇÃO",
-      "processoSeletivo": "PENDENTE DE CONFIRMAÇÃO",
+      "aulasSincronas": "PENDENTE DE CONFIRMAÇÃO (fonte secundária: 30 dias para concluir a partir do primeiro acesso, sem dizer se há aula ao vivo)",
+      "provasPresenciais": "Nenhuma citada; atividades e questionário final on-line, nota mínima 7,0 (ficha oficial da edição 26001)",
+      "processoSeletivo": "Ordem de inscrição no Apolo, até o limite de vagas (ficha oficial da edição 26001 e fonte secundária para a 26002)",
       "viabilidade": "C",
       "linkEdital": "",
       "linkInscricao": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=880400015&cod_edicao=26002&numseqofeedi=1",
-      "dataVerificacao": "2026-12-15",
-      "observacoes": "Oferta, gratuidade, modalidade a distância e período do curso confirmados na listagem oficial do Apolo/USP. A ficha individual (linkInscricao) não foi lida nesta execução: faltam datas de inscrição, vagas, requisitos e formato das aulas. A edição 26001 (2026) teve 2 mil vagas e público de professores, estudantes e interessados em IA na educação, segundo fonte secundária.",
+      "dataVerificacao": "2026-12-16",
+      "observacoes": "Oferta, gratuidade, modalidade a distância e período do curso confirmados na listagem oficial do Apolo/USP. A ficha individual (linkInscricao) não foi lida nesta execução: faltam datas de inscrição, vagas, requisitos e formato das aulas. A edição 26001 (2026) teve 2 mil vagas e público de professores, estudantes e interessados em IA na educação, segundo fonte secundária. 16/12 (12h58): o Hora Brasil (16/12/2026) informa inscrições de 10/12/2026 a 30/06/2027, ou até esgotar 5.000 vagas, por ordem de inscrição, com 30 dias para concluir a partir do primeiro acesso; não cita certificado. A ficha oficial da edição anterior (26001), lida hoje, confirma curso on-line gratuito, sem exigência de graduação, seleção por ordem de inscrição e nota mínima 7,0. As datas da edição 26002 vêm só de fonte secundária: a ficha dessa edição (linkInscricao) segue sem leitura. Se confirmada sem aulas ao vivo, tende a A.",
       "fontes": [
         "https://uspdigital.usp.br/apolo/apoListarCursoModalidadeTipo?id_modalidade=4",
-        "https://uspdigital.usp.br/apolo/apoListarCursoFormato?id_formato=dist"
+        "https://uspdigital.usp.br/apolo/apoListarCursoFormato?id_formato=dist",
+        "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=880400015&cod_edicao=26001&numseqofeedi=1",
+        "https://www.horabrasil.com.br/2026/12/16/usp-oferece-5-mil-vagas-em-curso-gratuito-online-de-inteligencia-artificial-para-professores"
       ],
       "primeiraDeteccao": "2026-12-15",
       "marcos": [
@@ -11678,13 +11682,90 @@
       ],
       "primeiraDeteccao": "2026-12-16",
       "marcos": []
+    },
+    {
+      "id": "usp-poli-30400202-26001-2026-lean-era-ia",
+      "curso": "Lean na Era da IA: como produzir mais gastando menos (curso de difusão, a distância)",
+      "instituicao": "USP · Escola Politécnica (Poli-USP)",
+      "estado": "SP",
+      "tipo": "Extensão",
+      "area": "Inteligência Artificial aplicada à gestão",
+      "edital": "Curso de difusão Poli-USP, código 30400202, edição 26001 (Apolo/USP)",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "inscricaoInicio": "2026-12-07",
+      "inscricaoFim": "2027-03-03",
+      "cargaHoraria": "5 h (fonte secundária)",
+      "vagas": "5.000 (fonte secundária)",
+      "mensalidade": "Gratuito (listagem oficial do Apolo)",
+      "taxa": "Gratuito (listagem oficial do Apolo)",
+      "certificado": "PENDENTE DE CONFIRMAÇÃO (fonte secundária: aprovação exige 75% de frequência)",
+      "polos": "100% on-line",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO",
+      "atividadesPresenciais": "Nenhuma citada (curso a distância)",
+      "aulasSincronas": "PENDENTE DE CONFIRMAÇÃO",
+      "provasPresenciais": "PENDENTE DE CONFIRMAÇÃO",
+      "processoSeletivo": "PENDENTE DE CONFIRMAÇÃO (fonte secundária: inscrição em poliusppro.com)",
+      "viabilidade": "C",
+      "linkEdital": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=30400202&cod_edicao=26001&numseqofeedi=1",
+      "linkInscricao": "https://poliusppro.com/",
+      "dataVerificacao": "2026-12-16",
+      "observacoes": "Oferta, gratuidade, modalidade a distância e período do curso (03/03 a 03/04/2027) confirmados na listagem oficial do Apolo/USP. Datas de inscrição, vagas e carga horária vêm de fonte secundária (F5 Cariri): a ficha individual (linkEdital) não pôde ser lida. Faltam público, formato das aulas e certificado. O foco é gestão enxuta (Lean) com apoio de IA, não formação técnica em IA. Faz parte do mesmo trio de cursos de Governança de TI e IA Generativa da Poli-USP, já registrados.",
+      "fontes": [
+        "https://uspdigital.usp.br/apolo/apoListarCursoModalidadeTipo?id_modalidade=4",
+        "https://www.f5cariri.com.br/2026/12/usp-abre-15-mil-vagas-em-tres-cursos.html"
+      ],
+      "primeiraDeteccao": "2026-12-16",
+      "marcos": [
+        {
+          "evento": "Início das aulas",
+          "data": "2027-03-03"
+        },
+        {
+          "evento": "Fim do curso",
+          "data": "2027-04-03"
+        }
+      ]
+    },
+    {
+      "id": "ufpr-aberta-817-2026-desenvolvimento-aplicacoes-web",
+      "curso": "Introdução ao Desenvolvimento de Aplicações Web (IDWEB, curso livre on-line)",
+      "instituicao": "UFPR · UFPR Aberta",
+      "estado": "PR",
+      "tipo": "Livre",
+      "area": "Programação / Desenvolvimento Web",
+      "edital": "Curso livre na plataforma UFPR Aberta (ID 817), sem edital localizado",
+      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "inscricaoInicio": "",
+      "inscricaoFim": "",
+      "cargaHoraria": "30 h (catálogo oficial da UFPR Aberta)",
+      "vagas": "NÃO INFORMADO",
+      "mensalidade": "Gratuito (fonte secundária)",
+      "taxa": "Gratuito (fonte secundária)",
+      "certificado": "PENDENTE DE CONFIRMAÇÃO (fonte secundária: certificado gratuito aos aprovados)",
+      "polos": "100% on-line",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (fonte secundária: qualquer pessoa interessada; catálogo oficial cita estudantes do fim do ensino médio ou técnico, universitários iniciantes e profissionais de TI)",
+      "atividadesPresenciais": "Nenhuma citada (curso on-line)",
+      "aulasSincronas": "Não, segundo fonte secundária (assíncrono, sem tutoria)",
+      "provasPresenciais": "PENDENTE DE CONFIRMAÇÃO",
+      "processoSeletivo": "PENDENTE DE CONFIRMAÇÃO (inscrição na própria plataforma, com conta)",
+      "viabilidade": "C",
+      "linkEdital": "https://ufpraberta.ufpr.br/course/index.php?categoryid=13",
+      "linkInscricao": "https://ufpraberta.ufpr.br/enrol/index.php?id=817",
+      "dataVerificacao": "2026-12-16",
+      "observacoes": "Curso, carga horária, conteúdo (CSS, JavaScript, jQuery, SQL, REST e MVC) e público confirmados no catálogo oficial da UFPR Aberta. Gratuidade, certificado e inscrição aberta vêm de fonte secundária (InfoEducação, 16/12/2026): a página do curso (ID 817) exige login e não pôde ser lida. Prazo de inscrição não informado. Se confirmados certificado gratuito e inscrição aberta a qualquer pessoa, passa a A.",
+      "fontes": [
+        "https://ufpraberta.ufpr.br/course/index.php?categoryid=13",
+        "https://infoeducacao.com.br/ufpr-recebe-inscricoes-para-curso-gratuito-online-de-desenvolvimento-de-aplicacoes-web"
+      ],
+      "primeiraDeteccao": "2026-12-16",
+      "marcos": []
     }
   ],
   "verificacoes": [
     {
       "data": "2026-12-16",
-      "resumo": "06h58 (portais Norte/Nordeste: buscas agrupadas por domínio, sem busca individual em cada portal, em IFs e universidades federais do N/NE, com foco em IFPE, IFSertãoPE, UFPE, UFRPE e UPE; cerca de 45 itens de agregadores (Hora Brasil, PEBSP, InfoEducação, F5 Cariri) conferidos, a maioria por título): nenhuma oferta nova aberta. Pendência C resolvida: IA na Saúde (UFMA/UNA-SUS) passou para A. UNIFAP (IA Aplicada e Ciências de Dados): fontes secundárias confirmam inscrições a partir de hoje, seguem em D. 2 registros de referência da UECE/Dell (cursos on-line de IA, encerrados). Pendências C mantidas: IFBA Seabra, IFSC São José, Fiocruz, Recife AWS e SES-PE. Conferidos e fora do escopo: IFRO 07 e 08/2026 (EaD sem TI; TI só presencial em RO), IFMG São João Evangelista 1.201/2026 e UNEB (sem TI), Unipampa Economia Criativa, IF Goiano Bioinsumos, Unilab (sem TI), IFSertãoPE Floresta 14/2026 (Machine Learning com Python, presencial fora da RMR, encerrado), IFRN e UFRN/IMD presenciais, UFAL (ensino médio), IFPE Autonomia e Renda (sem TI, encerrado). IFMA 30/2026 (técnicos EaD, encerrado em maio): fonte secundária cita cursos de TI, mas o edital oficial não abriu; não registrado. Não puderam ser lidos: páginas iniciais do PEBSP, Hora Brasil e Guia da Pós, Depsec/UNIFAP, Chamada Pública do IFBA, portal do IFMA e notícia do IFSC.",
-      "novas": 2,
+      "resumo": "06h58 (portais Norte/Nordeste: buscas agrupadas por domínio, sem busca individual em cada portal, em IFs e universidades federais do N/NE, com foco em IFPE, IFSertãoPE, UFPE, UFRPE e UPE; cerca de 45 itens de agregadores (Hora Brasil, PEBSP, InfoEducação, F5 Cariri) conferidos, a maioria por título): nenhuma oferta nova aberta. Pendência C resolvida: IA na Saúde (UFMA/UNA-SUS) passou para A. UNIFAP (IA Aplicada e Ciências de Dados): fontes secundárias confirmam inscrições a partir de hoje, seguem em D. 2 registros de referência da UECE/Dell (cursos on-line de IA, encerrados). Pendências C mantidas: IFBA Seabra, IFSC São José, Fiocruz, Recife AWS e SES-PE. Conferidos e fora do escopo: IFRO 07 e 08/2026 (EaD sem TI; TI só presencial em RO), IFMG São João Evangelista 1.201/2026 e UNEB (sem TI), Unipampa Economia Criativa, IF Goiano Bioinsumos, Unilab (sem TI), IFSertãoPE Floresta 14/2026 (Machine Learning com Python, presencial fora da RMR, encerrado), IFRN e UFRN/IMD presenciais, UFAL (ensino médio), IFPE Autonomia e Renda (sem TI, encerrado). IFMA 30/2026 (técnicos EaD, encerrado em maio): fonte secundária cita cursos de TI, mas o edital oficial não abriu; não registrado. Não puderam ser lidos: páginas iniciais do PEBSP, Hora Brasil e Guia da Pós, Depsec/UNIFAP, Chamada Pública do IFBA, portal do IFMA e notícia do IFSC. 12h58 (portais CO/SE: 4 buscas agrupadas cobrindo os 28 domínios do grupo, mais buscas próprias em IFMG, IFNMG, IFSULDEMINAS, IF Goiano e USP, sem busca individual nos demais; cerca de 45 itens de agregadores (Hora Brasil, PEBSP, F5 Cariri, InfoEducação) conferidos, a maioria por título): 2 registros novos, ambos aguardando confirmação oficial (C): Lean na Era da IA (Poli-USP) e Introdução ao Desenvolvimento de Aplicações Web (UFPR Aberta). IA Aplicada à Educação (EEL-USP, 26002) ganhou prazo de fonte secundária (10/12/2026 a 30/06/2027) e segue em C. Nenhuma pendência C mudou de viabilidade (Poli-USP, EEL, EACH, AVAMEC e IFBA Seabra revisados). Conferidos e fora do escopo: IFG Senador Canedo 47/2026 e UVA/UAB (docência e outras áreas), IFMG São João Evangelista 1.201/2026, Unipampa 359/2026, UFPR Primeira Infância, UFSC Ciência no Feed, IF Goiano cursos superiores (graduações sem EaD indicada), UFOP Ciência de Dados (prazo encerrado em fevereiro, gratuidade não informada). Já registrados: IFSULDEMINAS 246/2026, IFMT Cáceres, IF Goiano 33/2026, IF Baiano Uruçuca 15/2026, IFNMG 243/2026. Não puderam ser lidos: páginas iniciais do PEBSP, Hora Brasil e Guia da Pós, portais do IFNMG e do IFRJ (Edital FIC 67/2026), edital da Unitins e fichas individuais do Apolo/USP.",
+      "novas": 4,
       "fontesConsultadas": [
         "https://www.horabrasil.com.br/educacao/pos-graduacao/",
         "https://www.horabrasil.com.br/2026/12/16/universidade-federal-oferece-seis-especializacoes-em-inteligencia-artificial-saude-e-educacao/",
@@ -11701,7 +11782,20 @@
         "https://criar.cin.ufpe.br/cursos_extensao",
         "https://www.unifap.br/unifap-oferta-seis-novas-especializacoes-com-300-vagas/",
         "https://www.uece.br/noticias/uece-e-dell-oferecem-5-mil-vagas-gratuitas-em-cursos-de-inteligencia-artificial/",
-        "https://www.uece.br/noticias/dell-e-uece-oferecem-1-500-vagas-gratuitas-em-cursos-de-ia-para-educacao/"
+        "https://www.uece.br/noticias/dell-e-uece-oferecem-1-500-vagas-gratuitas-em-cursos-de-ia-para-educacao/",
+        "https://uspdigital.usp.br/apolo/apoListarCursoModalidadeTipo?id_modalidade=4",
+        "https://portalservicos.usp.br/apolo/apoListarCursoUnidade?cod_unidade=88",
+        "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=880400015&cod_edicao=26001&numseqofeedi=1",
+        "https://uspex.usp.br/cursos/inteligencia-artificial-aplicada-a-saude-e-seguranca-do-trabalho-sst?cod_curso=880400014&cod_edicao=26003",
+        "https://www.horabrasil.com.br/2026/12/16/usp-oferece-5-mil-vagas-em-curso-gratuito-online-de-inteligencia-artificial-para-professores",
+        "https://www.f5cariri.com.br/2026/12/usp-abre-15-mil-vagas-em-tres-cursos.html",
+        "https://www.pebsp.com/mec-abre-5-000-vagas-em-curso-de-extensao-gratuito-de-inteligencia-artificial-para-professores-dcs/",
+        "https://www.horabrasil.com.br/2026/12/14/ifg-oferece-especializacao-gratuita-para-graduados-de-qualquer-area",
+        "https://www.horabrasil.com.br/2026/12/14/ifmg-abre-inscricoes-para-cursos-de-pos-graduacao-a-distancia",
+        "https://www.f5cariri.com.br/2026/12/instituto-federal-abre-6010-vagas-em-12.html",
+        "https://infoeducacao.com.br/categorias/cursos-gratuitos/",
+        "https://infoeducacao.com.br/29-cursos-de-especializacao-gratuitos-online-ead-ou-presenciais-com-inscricoes-abertas-hoje-e-vagas-para-2027/",
+        "https://ufpraberta.ufpr.br/course/index.php?categoryid=13"
       ]
     },
     {
@@ -13420,5 +13514,5 @@
       ]
     }
   ],
-  "ultimaExecucao": "2026-12-16T06:58:00-03:00"
+  "ultimaExecucao": "2026-12-16T12:58:00-03:00"
 }
