@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-15",
+  "atualizadoEm": "2026-12-16",
   "oportunidades": [
     {
       "id": "see-pe-etepac-ead-2027-1-desenvolvimento-sistemas",
@@ -5205,8 +5205,8 @@
       "viabilidade": "C",
       "linkEdital": "https://portal.saude.pe.gov.br/ses-pe-abre-inscricoes-para-curso-autoinstrucional-de-inteligencia-artificial-na-saude/",
       "linkInscricao": "https://esppe.saude.pe.gov.br/",
-      "dataVerificacao": "2026-12-08",
-      "observacoes": "Lançado em 22/12/2025 (CONASS, 23/12/2025). A notícia oficial da SES-PE não informa gratuidade nem prazo; falta confirmar no AVA da ESPPE se a inscrição segue aberta e se é gratuita. Módulos: transformação digital em saúde, tipos de problemas e aprendizado, engenharia de prompts e ferramentas hardcode, lowcode e nocode. 02/11 (06h58): esppe.saude.pe.gov.br não pôde ser lido; segue sem confirmação. 03/11 (17h58): AVA da ESPPE segue sem leitura; pendência mantida. 08/11 (17h58): página do AVA da ESPPE segue sem leitura automática; pendência mantida. 08/12 (06h58): leitura automática das fontes oficiais indisponível nesta execução (pedido de acesso não respondido); buscas não trouxeram fonte oficial alternativa. Pendência mantida.",
+      "dataVerificacao": "2026-12-16",
+      "observacoes": "Lançado em 22/12/2025 (CONASS, 23/12/2025). A notícia oficial da SES-PE não informa gratuidade nem prazo; falta confirmar no AVA da ESPPE se a inscrição segue aberta e se é gratuita. Módulos: transformação digital em saúde, tipos de problemas e aprendizado, engenharia de prompts e ferramentas hardcode, lowcode e nocode. 02/11 (06h58): esppe.saude.pe.gov.br não pôde ser lido; segue sem confirmação. 03/11 (17h58): AVA da ESPPE segue sem leitura; pendência mantida. 08/11 (17h58): página do AVA da ESPPE segue sem leitura automática; pendência mantida. 08/12 (06h58): leitura automática das fontes oficiais indisponível nesta execução (pedido de acesso não respondido); buscas não trouxeram fonte oficial alternativa. Pendência mantida. 16/12 (06h58): a notícia da SES-PE (linkEdital) retornou erro na leitura; pendência mantida.",
       "fontes": [
         "https://portal.saude.pe.gov.br/ses-pe-abre-inscricoes-para-curso-autoinstrucional-de-inteligencia-artificial-na-saude/",
         "https://www.conass.org.br/?p=53328"
@@ -5933,8 +5933,8 @@
       "viabilidade": "C",
       "linkEdital": "https://www2.recife.pe.gov.br/noticias/17/03/2026/prefeitura-do-recife-abre-10-mil-vagas-gratuitas-em-capacitacao-de-inteligencia",
       "linkInscricao": "https://conecta.recife.pe.gov.br/servico/1427",
-      "dataVerificacao": "2026-12-15",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: as páginas da Prefeitura do Recife bloqueiam leitura automática; só os títulos da notícia de 17/03/2026 e do serviço 'Programa Treina AI Recife' foram vistos. Lançado em março; não se sabe se as inscrições seguem abertas nem o prazo. Público citado: estudantes, jovens em vulnerabilidade, profissionais, empreendedores, pequenas e médias empresas e terceiro setor. O Portal de Prefeitura indica inscrição em domínio de terceiro (ontidwit.com, Instituto Gabriel Gastal): confirmar no portal Conecta Recife antes de enviar dados. 03/11 (17h58): nova busca não trouxe prazo nem fonte oficial legível; pendência mantida. 08/11 (17h58): página da Prefeitura do Recife segue sem leitura automática; pendência mantida. 08/12 (06h58): leitura automática das fontes oficiais indisponível nesta execução (pedido de acesso não respondido); buscas não trouxeram fonte oficial alternativa. Pendência mantida. 11/12 (06h58): buscas não trouxeram fonte oficial legível com os dados pendentes; pendência mantida. 13/12 (17h58): página do Conecta Recife (serviço 1427) não pôde ser lida automaticamente (permissão não respondida); pendência mantida. 15/12 (06h58): a notícia da Prefeitura (linkEdital) voltou a não abrir para leitura automática; pendência mantida.",
+      "dataVerificacao": "2026-12-16",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: as páginas da Prefeitura do Recife bloqueiam leitura automática; só os títulos da notícia de 17/03/2026 e do serviço 'Programa Treina AI Recife' foram vistos. Lançado em março; não se sabe se as inscrições seguem abertas nem o prazo. Público citado: estudantes, jovens em vulnerabilidade, profissionais, empreendedores, pequenas e médias empresas e terceiro setor. O Portal de Prefeitura indica inscrição em domínio de terceiro (ontidwit.com, Instituto Gabriel Gastal): confirmar no portal Conecta Recife antes de enviar dados. 03/11 (17h58): nova busca não trouxe prazo nem fonte oficial legível; pendência mantida. 08/11 (17h58): página da Prefeitura do Recife segue sem leitura automática; pendência mantida. 08/12 (06h58): leitura automática das fontes oficiais indisponível nesta execução (pedido de acesso não respondido); buscas não trouxeram fonte oficial alternativa. Pendência mantida. 11/12 (06h58): buscas não trouxeram fonte oficial legível com os dados pendentes; pendência mantida. 13/12 (17h58): página do Conecta Recife (serviço 1427) não pôde ser lida automaticamente (permissão não respondida); pendência mantida. 15/12 (06h58): a notícia da Prefeitura (linkEdital) voltou a não abrir para leitura automática; pendência mantida. 16/12 (06h58): notícia da Prefeitura voltou a não abrir para leitura automática; busca só trouxe notícias de março de 2026. Pendência mantida.",
       "fontes": [
         "https://www2.recife.pe.gov.br/noticias/17/03/2026/prefeitura-do-recife-abre-10-mil-vagas-gratuitas-em-capacitacao-de-inteligencia",
         "https://conecta.recife.pe.gov.br/servico/1427",
@@ -9191,7 +9191,7 @@
     {
       "mensalidade": "PENDENTE DE CONFIRMAÇÃO (portal informa cursos gratuitos; página do curso não explicita)",
       "aulasSincronas": "NÃO INFORMADO",
-      "dataVerificacao": "2026-11-28",
+      "dataVerificacao": "2026-12-16",
       "primeiraDeteccao": "2026-11-28",
       "id": "fiocruz-campusvirtual-2026-intro-ia-saude",
       "curso": "Introdução à Inteligência Artificial aplicada à saúde",
@@ -9215,7 +9215,7 @@
       "viabilidade": "C",
       "linkEdital": "https://cursosqualificacao.campusvirtual.fiocruz.br/hotsite/ia-aplicada-saude",
       "linkInscricao": "https://cursosqualificacao.campusvirtual.fiocruz.br/hotsite/ia-aplicada-saude/inscricao",
-      "observacoes": "Divulgado pelo Hora Brasil (26/11/2026). C apenas pela gratuidade não explicitada na página do curso e pela ausência de prazo de inscrição; se confirmada a gratuidade, passa a A.",
+      "observacoes": "Divulgado pelo Hora Brasil (26/11/2026). C apenas pela gratuidade não explicitada na página do curso e pela ausência de prazo de inscrição; se confirmada a gratuidade, passa a A. 16/12 (06h58): duas páginas do Campus Virtual Fiocruz relidas; não mencionam gratuidade nem prazo. Só fonte secundária (F5 Cariri) diz que é gratuito. Pendência mantida.",
       "fontes": [
         "https://cursosqualificacao.campusvirtual.fiocruz.br/hotsite/ia-aplicada-saude"
       ],
@@ -9223,8 +9223,8 @@
     },
     {
       "mensalidade": "Gratuito (notícia oficial da UFMA)",
-      "aulasSincronas": "NÃO INFORMADO",
-      "dataVerificacao": "2026-11-28",
+      "aulasSincronas": "Não: autoinstrucional, sem horários fixos de aula (UFMA, 29/09/2026)",
+      "dataVerificacao": "2026-12-16",
       "primeiraDeteccao": "2026-11-28",
       "id": "ufma-unasus-2026-saude-digital-ii-ia-saude",
       "curso": "Inteligência Artificial na Saúde (Programa de Aperfeiçoamento em Saúde Digital II)",
@@ -9236,23 +9236,31 @@
       "situacao": "INSCRIÇÕES ABERTAS",
       "inscricaoInicio": "2026-08-17",
       "inscricaoFim": "",
-      "cargaHoraria": "Programa de 180 h com 12 cursos; carga do curso de IA NÃO INFORMADA",
+      "cargaHoraria": "15 h (curso de IA); o programa completo tem 12 cursos e 180 h",
       "vagas": "NÃO INFORMADO",
       "taxa": "Sem taxa",
-      "certificado": "Certificado UFMA/UNA-SUS (detalhes NÃO INFORMADOS)",
+      "certificado": "Certificado gratuito por curso ao cumprir os requisitos (aproveitamento mínimo na atividade final e enquetes); o certificado integral de 180 h exige nota 7,0 em todos os cursos",
       "polos": "Online",
-      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (público-alvo não verificado na plataforma)",
-      "atividadesPresenciais": "Nenhuma segundo a notícia (online, autoinstrucional)",
-      "provasPresenciais": "Não",
+      "pePodeParticipar": "Sim: aberto a profissionais de saúde, gestores, estudantes, pesquisadores, profissionais de TI e demais interessados (notícias da UNA-SUS e da UFMA); a plataforma cita também nível superior de qualquer área. Sem restrição de residência citada",
+      "atividadesPresenciais": "Nenhuma (on-line e autoinstrucional)",
+      "provasPresenciais": "Não; atividades avaliativas no ambiente virtual",
       "processoSeletivo": "Inscrição direta na plataforma",
-      "viabilidade": "C",
+      "viabilidade": "A",
       "linkEdital": "https://portalpadrao.ufma.br/site/noticias/programa-de-aperfeicoamento-em-saude-digital-ii-lanca-quatro-cursos-gratuitos-e-on-line",
-      "linkInscricao": "https://seidigi.ufma.br/",
-      "observacoes": "Notícia oficial da UFMA confirma cursos gratuitos e on-line desde 17/08/2026, sem prazo final informado. Falta ler a plataforma seidigi.ufma.br para confirmar público-alvo e prazo.",
+      "linkInscricao": "https://seidigi.ufma.br/pre-enrollment-improvement/10",
+      "observacoes": "16/12 (06h58): pendência resolvida, C para A. Notícias oficiais da UNA-SUS e da UFMA confirmam gratuidade, formato autoinstrucional sem horário fixo, certificado por curso e público aberto, incluindo profissionais de TI e estudantes. A página da plataforma informa 15 h por curso e fim do programa em 31/03/2027. Prazo de inscrição do curso de IA não informado; para os quatro cursos lançados em 29/09 o prazo é 26/02/2027. A plataforma cita preferência por profissionais de TI que atuem no SUS, sem exigir esse vínculo.",
       "fontes": [
-        "https://portalpadrao.ufma.br/site/noticias/programa-de-aperfeicoamento-em-saude-digital-ii-lanca-quatro-cursos-gratuitos-e-on-line"
+        "https://portalpadrao.ufma.br/site/noticias/programa-de-aperfeicoamento-em-saude-digital-ii-lanca-quatro-cursos-gratuitos-e-on-line",
+        "https://www.unasus.gov.br/noticia/programa-de-aperfeicoamento-em-saude-digital-ii-lanca-quatro-cursos-gratuitos-e-on-line",
+        "https://portalpadrao.ufma.br/site/noticias/una-sus-ufma-amplia-oferta-do-programa-de-aperfeicoamento-em-saude-digital-ii-com-quatro-novos-cursos",
+        "https://seidigi.ufma.br/pre-enrollment-improvement/10"
       ],
-      "marcos": []
+      "marcos": [
+        {
+          "evento": "Fim do programa",
+          "data": "2027-03-31"
+        }
+      ]
     },
     {
       "mensalidade": "Gratuito (instituição federal)",
@@ -9485,14 +9493,14 @@
     },
     {
       "mensalidade": "Gratuito",
-      "dataVerificacao": "2026-12-13",
+      "dataVerificacao": "2026-12-16",
       "primeiraDeteccao": "2026-12-09",
       "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
       "viabilidade": "C",
       "marcos": [],
       "inscricaoInicio": "",
       "inscricaoFim": "",
-      "linkEdital": "",
+      "linkEdital": "https://www.ifsc.edu.br/web/noticias/w/ifsc-sao-jose-oferece-curso-gratuito-e-nacional-sobre-inteligencia-artificial-generativa-na-educacao",
       "id": "ifsc-saojose-2026-ia-generativa-educacao",
       "curso": "Inteligência Artificial Generativa Aplicada à Educação (curso livre on-line)",
       "instituicao": "IFSC · Campus São José",
@@ -9511,10 +9519,11 @@
       "provasPresenciais": "NÃO INFORMADO",
       "processoSeletivo": "PENDENTE DE CONFIRMAÇÃO (inscrição por formulário on-line)",
       "linkInscricao": "https://docs.google.com/forms/d/1LngyYVEqY5FUvgsaPJZB8P3yFkSeBbXIRLp3PLmTohg/viewform",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: não foi localizada página oficial do IFSC (portal do campus São José) com a oferta; o link de inscrição é um formulário Google citado pela matéria. Temas: fundamentos e história da IA, engenharia de prompt, ética e integridade. Prazo final de inscrição NÃO INFORMADO. 09/12 (17h58): 2ª fonte secundária (F5 Cariri) informa 6ª turma, 24 h, Moodle do IFSC (moodle.ifsc.edu.br/course/view.php?id=1158), aberta a pessoas de todo o Brasil, sem custo, com webconferências síncronas; certificados previstos a partir de 20/02/2027; prazo final de inscrição não informado. Página do Moodle não pôde ser lida automaticamente; segue C. 11/12/2026 (17h58): nova busca em ifsc.edu.br não localizou página oficial da oferta; mantida C. 13/12 (17h58): busca no domínio do IFSC não localizou página oficial com prazo; só nova fonte secundária (BMC News); mantida C.",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: não foi localizada página oficial do IFSC (portal do campus São José) com a oferta; o link de inscrição é um formulário Google citado pela matéria. Temas: fundamentos e história da IA, engenharia de prompt, ética e integridade. Prazo final de inscrição NÃO INFORMADO. 09/12 (17h58): 2ª fonte secundária (F5 Cariri) informa 6ª turma, 24 h, Moodle do IFSC (moodle.ifsc.edu.br/course/view.php?id=1158), aberta a pessoas de todo o Brasil, sem custo, com webconferências síncronas; certificados previstos a partir de 20/02/2027; prazo final de inscrição não informado. Página do Moodle não pôde ser lida automaticamente; segue C. 11/12/2026 (17h58): nova busca em ifsc.edu.br não localizou página oficial da oferta; mantida C. 13/12 (17h58): busca no domínio do IFSC não localizou página oficial com prazo; só nova fonte secundária (BMC News); mantida C. 16/12 (06h58): localizada a notícia no portal do IFSC (linkEdital), mas a página retornou erro na leitura. O Hora Brasil (06/12) informa inscrições até 20/02/2027, data que outra fonte trata como início da emissão dos certificados; por isso o prazo não foi gravado. Falta ler a notícia do IFSC para confirmar prazo, público e obrigatoriedade das webconferências.",
       "fontes": [
         "https://www.horabrasil.com.br/2026/12/06/ifsc-recebe-inscricoes-para-cursos-gratuito-totalmente-online-e-com-certificado",
-        "https://www.f5cariri.com.br/2026/12/instituto-federal-oferece-curso.html"
+        "https://www.f5cariri.com.br/2026/12/instituto-federal-oferece-curso.html",
+        "https://www.ifsc.edu.br/web/noticias/w/ifsc-sao-jose-oferece-curso-gratuito-e-nacional-sobre-inteligencia-artificial-generativa-na-educacao"
       ]
     },
     {
@@ -9826,13 +9835,13 @@
       "provasPresenciais": "NÃO INFORMADO",
       "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
       "viabilidade": "D",
-      "dataVerificacao": "2026-12-15",
+      "dataVerificacao": "2026-12-16",
       "primeiraDeteccao": "2026-12-15",
       "marcos": [],
       "id": "unifap-depsec-2026-esp-ia-aplicada",
       "curso": "Especialização em Inteligência Artificial Aplicada (híbrida, encontros presenciais mensais em Macapá)",
       "instituicao": "UNIFAP · Unifap Digital / DEaD",
-      "edital": "Edital Depsec/UNIFAP 2026 (número NÃO INFORMADO)",
+      "edital": "Edital nº 03/2026 (Depsec/UNIFAP; número por fonte secundária)",
       "inscricaoInicio": "2026-12-16",
       "inscricaoFim": "2027-01-16",
       "cargaHoraria": "360 h, 10 meses prorrogáveis por 6 (fonte secundária)",
@@ -9848,9 +9857,10 @@
         "https://www.unifap.br/unifap-oferta-seis-novas-especializacoes-com-300-vagas/",
         "https://depsec.unifap.br/concursos/processos/6b1af88ad0f52b87eaca1365",
         "https://infoeducacao.com.br/unifap-abre-336-vagas-em-cursos-de-especializacao-gratuitos/",
-        "https://www.diariodoamapa.com.br/cadernos/cidades/unifap-lanca-edital-para-seis-novos-cursos-gratuitos/"
+        "https://www.diariodoamapa.com.br/cadernos/cidades/unifap-lanca-edital-para-seis-novos-cursos-gratuitos/",
+        "https://www.horabrasil.com.br/2026/12/16/universidade-federal-oferece-seis-especializacoes-em-inteligencia-artificial-saude-e-educacao/"
       ],
-      "observacoes": "Oferta, vagas e encontros presenciais mensais confirmados na notícia oficial da UNIFAP (10/12/2026). Período de inscrição, carga horária, requisitos e local vêm de fonte secundária (InfoEducação e Diário do Amapá): a página do Depsec (linkEdital) não pôde ser lida nesta execução. D: encontros mensais obrigatórios em Macapá. Início das aulas previsto para março de 2027, sem dia definido. Há oferta anterior registrada: Especialização em Projetos em IA (fevereiro de 2026). 15/12 (17h58): nova busca não localizou o edital legível; segue aguardando confirmação do período de inscrição."
+      "observacoes": "Oferta, vagas e encontros presenciais mensais confirmados na notícia oficial da UNIFAP (10/12/2026). Período de inscrição, carga horária, requisitos e local vêm de fonte secundária (InfoEducação e Diário do Amapá): a página do Depsec (linkEdital) não pôde ser lida nesta execução. D: encontros mensais obrigatórios em Macapá. Início das aulas previsto para março de 2027, sem dia definido. Há oferta anterior registrada: Especialização em Projetos em IA (fevereiro de 2026). 15/12 (17h58): nova busca não localizou o edital legível; segue aguardando confirmação do período de inscrição. 16/12 (06h58): Hora Brasil (16/12) e Diário do Amapá (14/12) confirmam inscrições de 16/12/2026 a 16/01/2027, cursos gratuitos, e o Hora Brasil cita o Edital 03/2026. A página do Depsec (linkEdital) segue sem leitura: faltam cronograma, critérios de seleção e taxa."
     },
     {
       "estado": "AP",
@@ -9862,13 +9872,13 @@
       "provasPresenciais": "NÃO INFORMADO",
       "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
       "viabilidade": "D",
-      "dataVerificacao": "2026-12-15",
+      "dataVerificacao": "2026-12-16",
       "primeiraDeteccao": "2026-12-15",
       "marcos": [],
       "id": "unifap-depsec-2026-esp-ciencia-dados-cadeias-produtivas",
       "curso": "Especialização em Ciências de Dados para Otimização de Cadeias Produtivas (híbrida, encontros presenciais mensais em Macapá)",
       "instituicao": "UNIFAP · Unifap Digital / DEaD",
-      "edital": "Edital Depsec/UNIFAP 2026 (número NÃO INFORMADO)",
+      "edital": "Edital nº 03/2026 (Depsec/UNIFAP; número por fonte secundária)",
       "inscricaoInicio": "2026-12-16",
       "inscricaoFim": "2027-01-16",
       "cargaHoraria": "360 h, 10 meses prorrogáveis por 6 (fonte secundária)",
@@ -9884,9 +9894,10 @@
         "https://www.unifap.br/unifap-oferta-seis-novas-especializacoes-com-300-vagas/",
         "https://depsec.unifap.br/concursos/processos/6b1af88ad0f52b87eaca1365",
         "https://infoeducacao.com.br/unifap-abre-336-vagas-em-cursos-de-especializacao-gratuitos/",
-        "https://www.diariodoamapa.com.br/cadernos/cidades/unifap-lanca-edital-para-seis-novos-cursos-gratuitos/"
+        "https://www.diariodoamapa.com.br/cadernos/cidades/unifap-lanca-edital-para-seis-novos-cursos-gratuitos/",
+        "https://www.horabrasil.com.br/2026/12/16/universidade-federal-oferece-seis-especializacoes-em-inteligencia-artificial-saude-e-educacao/"
       ],
-      "observacoes": "Oferta, vagas e encontros presenciais mensais confirmados na notícia oficial da UNIFAP (10/12/2026). Período de inscrição, carga horária, requisitos e local vêm de fonte secundária (InfoEducação e Diário do Amapá): a página do Depsec (linkEdital) não pôde ser lida nesta execução. D: encontros mensais obrigatórios em Macapá. Início das aulas previsto para março de 2027, sem dia definido. Há oferta anterior registrada: Especialização em Projetos em IA (fevereiro de 2026). 15/12 (17h58): nova busca não localizou o edital legível; segue aguardando confirmação do período de inscrição."
+      "observacoes": "Oferta, vagas e encontros presenciais mensais confirmados na notícia oficial da UNIFAP (10/12/2026). Período de inscrição, carga horária, requisitos e local vêm de fonte secundária (InfoEducação e Diário do Amapá): a página do Depsec (linkEdital) não pôde ser lida nesta execução. D: encontros mensais obrigatórios em Macapá. Início das aulas previsto para março de 2027, sem dia definido. Há oferta anterior registrada: Especialização em Projetos em IA (fevereiro de 2026). 15/12 (17h58): nova busca não localizou o edital legível; segue aguardando confirmação do período de inscrição. 16/12 (06h58): Hora Brasil (16/12) e Diário do Amapá (14/12) confirmam inscrições de 16/12/2026 a 16/01/2027, cursos gratuitos, e o Hora Brasil cita o Edital 03/2026. A página do Depsec (linkEdital) segue sem leitura: faltam cronograma, critérios de seleção e taxa."
     },
     {
       "estado": "AP",
@@ -10108,7 +10119,7 @@
       "taxa": "Gratuito",
       "certificado": "Certificado gratuito integral (40 h) ou parcial (20 h), conforme frequência e aproveitamento",
       "polos": "100% on-line",
-      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (atividades remotas; a página oficial não cita restrição de residência, mas a Chamada Pública não foi lida)",
+      "pePodeParticipar": "PENDENTE DE CONFIRMAÇÃO (página oficial: cursos remotos, abertos à comunidade, sem citar restrição de residência; a Chamada Pública, com os requisitos, não foi lida)",
       "atividadesPresenciais": "Nenhuma citada (formato remoto, página oficial)",
       "aulasSincronas": "Sim, há atividades síncronas e assíncronas (página oficial); 24 h ao vivo e frequência mínima de 75% (fonte secundária). Horários não informados",
       "provasPresenciais": "NÃO INFORMADO",
@@ -10116,8 +10127,8 @@
       "viabilidade": "C",
       "linkEdital": "https://portal.ifba.edu.br/seabra/editais/editais-2026/Chamada_Publica__Curso_Verao_2027__IFBA.SEA_assinado.pdf",
       "linkInscricao": "https://forms.gle/MsYXuFhG9fB5iZ479",
-      "dataVerificacao": "2026-12-15",
-      "observacoes": "Classificação por ordem de inscrição, com poucas vagas: quem se inscreve antes tem vantagem. Requisito citado por fonte secundária: ensino fundamental completo e informática básica. Falta ler a Chamada Pública 01/2026 (linkEdital) para confirmar horários ao vivo e participação de residentes de outros estados. 15/12 (17h58): nova tentativa; a página do campus e a Chamada Pública 01/2026 não puderam ser lidas e a busca não trouxe cópia. Pendência mantida.",
+      "dataVerificacao": "2026-12-16",
+      "observacoes": "Classificação por ordem de inscrição, com poucas vagas: quem se inscreve antes tem vantagem. Requisito citado por fonte secundária: ensino fundamental completo e informática básica. Falta ler a Chamada Pública 01/2026 (linkEdital) para confirmar horários ao vivo e participação de residentes de outros estados. 15/12 (17h58): nova tentativa; a página do campus e a Chamada Pública 01/2026 não puderam ser lidas e a busca não trouxe cópia. Pendência mantida. 16/12 (06h58): página oficial do campus lida; confirma formato remoto, atividades síncronas e assíncronas, abertura à comunidade e seleção por ordem de inscrição, e remete à Chamada Pública 01/2026 (linkEdital) para público, requisitos e horários. Esse PDF ainda não pôde ser lido. Pendência mantida.",
       "fontes": [
         "https://portal.ifba.edu.br/seabra/ifba-seabra-oferece-cursos-de-verao-gratuitos-edicao-2027",
         "https://www.horabrasil.com.br/2026/12/14/instituto-federal-abre-260-vagas-em-cursos-gratuitos-online-de-ingles-espanhol-e-outras-areas"
@@ -11601,9 +11612,98 @@
       ],
       "primeiraDeteccao": "2026-12-15",
       "marcos": []
+    },
+    {
+      "id": "uece-dell-2026-ia-educacao-estudos-criativos",
+      "curso": "IA para Educação I e II e IA para Estudos Criativos (cursos livres on-line)",
+      "instituicao": "UECE · parceria Dell (LEAD)",
+      "estado": "CE",
+      "tipo": "Livre",
+      "area": "Inteligência Artificial aplicada",
+      "edital": "Oferta de outubro de 2026, sem edital numerado na notícia oficial",
+      "situacao": "INSCRIÇÕES ENCERRADAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "2026-10-12",
+      "cargaHoraria": "10 h (IA para Educação I), 10 h (IA para Educação II) e 15 h (IA para Estudos Criativos)",
+      "vagas": "5.000 no total, incluindo Inglês Básico com Ênfase em TI (40 h)",
+      "mensalidade": "Gratuito",
+      "taxa": "NÃO INFORMADO (cursos gratuitos)",
+      "certificado": "Certificado gratuito emitido pela UECE para aprovados",
+      "polos": "On-line (plataforma Dell Accessible Learning)",
+      "pePodeParticipar": "Sim: aberto a pessoas de todas as regiões do país (notícia oficial de 07/10/2026)",
+      "atividadesPresenciais": "Nenhuma citada (cursos on-line)",
+      "aulasSincronas": "NÃO INFORMADO",
+      "provasPresenciais": "NÃO INFORMADO",
+      "processoSeletivo": "NÃO INFORMADO (inscrição on-line no portal LEAD)",
+      "viabilidade": "C",
+      "linkEdital": "https://www.uece.br/noticias/uece-e-dell-oferecem-5-mil-vagas-gratuitas-em-cursos-de-inteligencia-artificial/",
+      "linkInscricao": "https://leadfortaleza.com.br/dal/",
+      "dataVerificacao": "2026-12-16",
+      "observacoes": "Registro de referência. Dados da notícia oficial da UECE de 07/10/2026. C porque a notícia não informa se há aulas ao vivo. Há ofertas registradas em dezembro de 2025 e outubro de 2026, o que indica repetição, sem calendário fixo conhecido.",
+      "fontes": [
+        "https://www.uece.br/noticias/uece-e-dell-oferecem-5-mil-vagas-gratuitas-em-cursos-de-inteligencia-artificial/"
+      ],
+      "primeiraDeteccao": "2026-12-16",
+      "marcos": []
+    },
+    {
+      "id": "uece-dell-2025-ia-power-bi-educacao",
+      "curso": "Power BI para Educação, IA para Educação I e II e IA para Estudos Criativos (cursos livres on-line)",
+      "instituicao": "UECE · parceria Dell (LEAD)",
+      "estado": "CE",
+      "tipo": "Livre",
+      "area": "Inteligência Artificial aplicada",
+      "edital": "Oferta de dezembro de 2025, sem edital numerado na notícia oficial",
+      "situacao": "INSCRIÇÕES ENCERRADAS",
+      "inscricaoInicio": "",
+      "inscricaoFim": "2026-01-09",
+      "cargaHoraria": "10 h por curso",
+      "vagas": "1.500 no total",
+      "mensalidade": "Gratuito",
+      "taxa": "NÃO INFORMADO (cursos gratuitos)",
+      "certificado": "Certificado gratuito emitido pela UECE para aprovados",
+      "polos": "On-line (plataforma Dell Accessible Learning)",
+      "pePodeParticipar": "Cursos on-line para todo o Brasil, com prioridade a estudantes, professores e profissionais de educação",
+      "atividadesPresenciais": "Nenhuma citada (cursos on-line)",
+      "aulasSincronas": "NÃO INFORMADO",
+      "provasPresenciais": "NÃO INFORMADO",
+      "processoSeletivo": "NÃO INFORMADO (inscrição on-line no portal LEAD)",
+      "viabilidade": "C",
+      "linkEdital": "https://www.uece.br/noticias/dell-e-uece-oferecem-1-500-vagas-gratuitas-em-cursos-de-ia-para-educacao/",
+      "linkInscricao": "https://leadfortaleza.com.br/dal/",
+      "dataVerificacao": "2026-12-16",
+      "observacoes": "Registro de referência. Dados da notícia oficial da UECE de 02/12/2025. C porque a notícia não informa se há aulas ao vivo nem se aceita quem não é da área de educação. Há ofertas registradas em dezembro de 2025 e outubro de 2026, o que indica repetição, sem calendário fixo conhecido.",
+      "fontes": [
+        "https://www.uece.br/noticias/dell-e-uece-oferecem-1-500-vagas-gratuitas-em-cursos-de-ia-para-educacao/"
+      ],
+      "primeiraDeteccao": "2026-12-16",
+      "marcos": []
     }
   ],
   "verificacoes": [
+    {
+      "data": "2026-12-16",
+      "resumo": "06h58 (portais Norte/Nordeste: buscas agrupadas por domínio, sem busca individual em cada portal, em IFs e universidades federais do N/NE, com foco em IFPE, IFSertãoPE, UFPE, UFRPE e UPE; cerca de 45 itens de agregadores (Hora Brasil, PEBSP, InfoEducação, F5 Cariri) conferidos, a maioria por título): nenhuma oferta nova aberta. Pendência C resolvida: IA na Saúde (UFMA/UNA-SUS) passou para A. UNIFAP (IA Aplicada e Ciências de Dados): fontes secundárias confirmam inscrições a partir de hoje, seguem em D. 2 registros de referência da UECE/Dell (cursos on-line de IA, encerrados). Pendências C mantidas: IFBA Seabra, IFSC São José, Fiocruz, Recife AWS e SES-PE. Conferidos e fora do escopo: IFRO 07 e 08/2026 (EaD sem TI; TI só presencial em RO), IFMG São João Evangelista 1.201/2026 e UNEB (sem TI), Unipampa Economia Criativa, IF Goiano Bioinsumos, Unilab (sem TI), IFSertãoPE Floresta 14/2026 (Machine Learning com Python, presencial fora da RMR, encerrado), IFRN e UFRN/IMD presenciais, UFAL (ensino médio), IFPE Autonomia e Renda (sem TI, encerrado). IFMA 30/2026 (técnicos EaD, encerrado em maio): fonte secundária cita cursos de TI, mas o edital oficial não abriu; não registrado. Não puderam ser lidos: páginas iniciais do PEBSP, Hora Brasil e Guia da Pós, Depsec/UNIFAP, Chamada Pública do IFBA, portal do IFMA e notícia do IFSC.",
+      "novas": 2,
+      "fontesConsultadas": [
+        "https://www.horabrasil.com.br/educacao/pos-graduacao/",
+        "https://www.horabrasil.com.br/2026/12/16/universidade-federal-oferece-seis-especializacoes-em-inteligencia-artificial-saude-e-educacao/",
+        "https://www.pebsp.com/cursos/especializacao/",
+        "https://infoeducacao.com.br/categorias/pos-graduacao/especializacao-gratuita/",
+        "https://www.unasus.gov.br/noticia/programa-de-aperfeicoamento-em-saude-digital-ii-lanca-quatro-cursos-gratuitos-e-on-line",
+        "https://portalpadrao.ufma.br/site/noticias/una-sus-ufma-amplia-oferta-do-programa-de-aperfeicoamento-em-saude-digital-ii-com-quatro-novos-cursos",
+        "https://seidigi.ufma.br/pre-enrollment-improvement/10",
+        "https://portal.ifba.edu.br/seabra/ifba-seabra-oferece-cursos-de-verao-gratuitos-edicao-2027",
+        "https://campusvirtual.fiocruz.br/portal/?q=ia-aplicada-saude",
+        "https://selecao.ifro.edu.br/unificado/2056-edital-n-08-2026-processo-seletivo-2027-1-cursos-graduacao",
+        "https://selecao.ifro.edu.br/unificado/2057-edital-n-2026-processo-seletivo-2027-1-cursos-tecnicos-subsequentes",
+        "https://ifsertaope.edu.br/floresta/editais/edital-no-14-2026-cursos-fic-do-ifsertaope-campus-floresta/",
+        "https://criar.cin.ufpe.br/cursos_extensao",
+        "https://www.unifap.br/unifap-oferta-seis-novas-especializacoes-com-300-vagas/",
+        "https://www.uece.br/noticias/uece-e-dell-oferecem-5-mil-vagas-gratuitas-em-cursos-de-inteligencia-artificial/",
+        "https://www.uece.br/noticias/dell-e-uece-oferecem-1-500-vagas-gratuitas-em-cursos-de-ia-para-educacao/"
+      ]
+    },
     {
       "data": "2026-12-15",
       "resumo": "06h58 (portais Norte/Nordeste: buscas restritas e agrupadas por domínio, com foco em IFPE, IFSertãoPE, UFPE, UFRPE, UPE, IF Baiano, IFRN, IFPB, IFCE, IFTO, UFPA, UFMA e UNIFAP; cerca de 35 itens de agregadores (PEBSP, Hora Brasil, InfoEducação) conferidos): 5 registros novos, todos D: IF Baiano Teixeira de Freitas 47/2026 e Uruçuca 16/2026 (Técnico em Informática EaD), UNIFAP IA Aplicada e Ciências de Dados (especializações híbridas em Macapá, inscrições de 16/12 a 16/01 a confirmar no edital) e a especialização em IA da UNIFAP de fevereiro de 2026 (referência). IF Baiano Xique-Xique 08/2026 reabriu inscrições até 02/02/2027. O portal de ingresso do IF Baiano pôde ser lido: 6 pendências C resolvidas para D (Ruy Barbosa, Remanso e Uruçuca 15/2026, em Informática e, nos dois últimos, Redes; e Itaberaba), por causa dos encontros presenciais no polo na BA. IFTO Paraíso (IA na Sala de Aula) encerrado em 14/12. Conferidos e fora do escopo: Unifesspa PSR 2027 (graduações presenciais no PA), IFSul Montador de Andaimes, IFPB 134/2026 (técnicos de TI presenciais, encerrado), IFCE Fortaleza EaD (Eventos e Meio Ambiente), IFG Telecomunicações: Prédios Inteligentes (fora de IA/dados), curso Bradesco/DIO (oferta privada), Ifes, IFSC, IFMG e IFRR (especializações em educação e outras áreas). Sem leitura nesta execução: páginas iniciais do PEBSP, Hora Brasil e Guia da Pós, UPE Petrolina (formação em IA e IoT), IFRO e o edital da UNIFAP no Depsec. Pendências mantidas: UFMT 31/2026, Recife AWS e Ifes MOOC. 12h58 (portais CO/SE: buscas agrupadas por domínio em IFMG, IFNMG, IFSULDEMINAS, IF Sudeste MG, IFTM, CEFET-MG/RJ, IFB, IFG, IF Goiano, IFMT, IFMS, Ifes, IFRJ, IFF, IFSP, UFMG, UFOP, UFJF, UFU, UnB, UFG, UFMT, UFMS, UFF, UFRJ, UFSCar e Unifesp, mais USP; cerca de 30 itens de agregadores conferidos): 13 registros novos. Com inscrições abertas: IA Generativa (Poli-USP, C), Python para Análise de Dados, IA na Gestão de Projetos e Inteligência Financeira com Dados (Esalq/USP, B), HTML e CSS (IFBA Seabra, C), NoSQL com MongoDB (MOOC Ifes, A) e Meninas Programadoras (ICMC/USP, D). Inscrição futura: Análise de Dados no R (IRI/USP, A). Aguardando confirmação: 5 cursos da USP (EACH, EEL e Esalq). Pendências C: MOOC Ifes de IA para Data Science passou para A; UFMT 31/2026 passou para D; Governança de TI da Poli-USP teve a oferta confirmada, mas segue em C. Conferidos e fora do escopo: UFU Ciência de Dados Aplicada (pago), UFG IA para Gestão Pública (prazo encerrado em maio, gratuidade não informada), Unipampa Economia Criativa, IFPE novos campi (técnicos integrados, sem TI), bootcamp AWS/DIO (privado). Não puderam ser lidos: páginas iniciais do PEBSP, Hora Brasil e Guia da Pós, parte das fichas do Apolo/USP, página do Edital 31/2026 da UFMT, Edital FIC 67/2026 do IFRJ e a Chamada Pública do IFBA Seabra. 17h58 (portais Sul e programas nacionais: buscas por domínio em IFPR, IFSC, IFC, IFRS, IFSul, IFFar, UTFPR, UFPR, UFSC, UFRGS, UFSM, UFPel, FURG, UAB/CAPES, CEDERJ, UNIVESP, EV.G, Aprenda Mais, Centro Paula Souza e SEE-PE; cerca de 30 itens de agregadores conferidos por busca): 29 registros novos. Com inscrições abertas: 24 cursos livres de TI do Aprenda Mais/MEC, Turma 2026B (23 A e 1 B; IFTM, IFSC, IFSP, IFRS e IFPE), com conclusão até 31/01/2027, e EducaIA da UFSC (D, só docentes e licenciandos). Aguardando confirmação: IA do Centro Paula Souza, Ética em IA (EV.G), Gemini Notebook (Ifes) e IA e Conteúdo Real 2027 (UFC). Pendências C tentadas sem solução: IFBA Seabra, dois cursos da Poli-USP e AVAMEC; UNIFAP e IFSC Criciúma seguem em D, sem leitura do edital. Conferidos e fora do escopo: UFPR IA para Professores (paga), UFMG Ciência de Dados (paga), FURG Robótica e IA (sem edital aberto), IFAM 139/2026 (presencial em Manaus), IFSul Pelotas (presencial, encerrado), Unipampa Economia Criativa, UNIFAP graduações presenciais, UEMS Ciências de Dados e IA (prazo encerrado em maio; página oficial não lida), AWS cibersegurança (oferta privada). CEDERJ 2027.1 em fase de resultados. Não puderam ser lidos: páginas iniciais do PEBSP e Hora Brasil, portais do IFPR e da UFRPE (CODAI) e notícia do IFSC.",
@@ -13318,39 +13418,7 @@
         "vestibulandoweb.com.br (IFPR 2027)",
         "UFMT ingressoead (via PEBSP)"
       ]
-    },
-    {
-      "data": "2026-10-17",
-      "resumo": "06h58: 4 oportunidades do IFPE Edital 41/2026 confirmadas no Anexo A oficial e reclassificadas de C para B (Técnico EaD em Manutenção e Suporte em Informática, polo Recife, 30 vagas, encontros quinzenais aos sábados; Técnico Subsequente em Informática para Internet e Tecnologia em ADS no campus Jaboatão; Tecnologia em Sistemas para Internet no campus Igarassu). Técnicos EaD do IF Baiano marcados como encerrados (prazo 16/10). Nenhuma oportunidade nova de TI. Alerta de 1 dia: FIC IA do IFSULDEMINAS Inconfidentes (até 18/10, ainda sem confirmação oficial). 08h50 (ajuste manual): +1 Especialização em IA do IFMG Ouro Preto (Edital 1100/2026, gratuita, híbrida com aulas presenciais semanais em Ouro Preto/MG, viabilidade D); a varredura não a encontrou. +1 Especialização em IA Aplicada do IFG Anápolis (Edital 44/2026-PROPPG, gratuita, presencial em Anápolis/GO, D), também não encontrada pela varredura. Edital 36/2026 do IF Sudeste MG (técnicos EaD) conferido: sem curso de TI. 11h55 (sob demanda; portais CO/SE; 11 itens de TI dos agregadores conferidos): +2 abertas — EV.G \"Eixo 4 – IA, Machine Learning e Aplicações Éticas\" (A), Residência em TIC UFCA (D, prova e imersão presenciais no CE), e 3 aguardando confirmação oficial (IFRS Bento manutenção de computadores; IFMS Cursos Livres IA e Ciência de Dados); +3 registros de referência (IFSULDEMINAS Três Corações Ed. 147/2026 Informática para Internet; IFSULDEMINAS Passos Ed. 123/2026 Esp. Desenvolvimento Web; Ifes Alegre Ed. 03/2026 ADS). Pendências C resolvidas: EV.G \"IA e Transformação Digital\" C→A; IFCE Ed. 22/2026 C→D (aulas presenciais semanais no campus). IF Baiano Catu: cronograma retificado detalhado, segue C. Conferidos sem inclusão: Uece/Dell IA (encerrado 12/10), IFSC Esp. Computação Científica (presencial em Florianópolis), UFMA Esp. Tecnologias Digitais (educação), IFSULDEMINAS Ed. 229/2026 (pós EaD sem IA/dados), UFG Esp. Data Science e BPM/IA (pagas). Páginas iniciais de PEBSP e Guia da Pós bloquearam leitura; cobertura por buscas. 12h58 (portais CO/SE; ~12 itens de agregadores conferidos): nenhuma oportunidade nova aberta; +1 registro de referência (Esp. IA Aplicada à Administração Pública UEM/Unicentro, Ed. Conjunto 14/2026, restrita a servidores do PR, D). Pendências C (IFRS Bento manutenção, IFMS Cursos Livres, IFSULDEMINAS FIC IA) seguem bloqueadas à leitura automática. Conferidos sem inclusão: UFRGS Esp. IA Avançada (paga), IFB Swift (encerrado em fev/2026), UFPE Python PET (2023), IFSULDEMINAS Poços FIC ENA (não é TI), UnB EaD 2027 (sem TI), IFG Ed. 047/2025 (edição anterior do curso já registrado). 17h58 (portais Sul e programas nacionais; 6 itens de agregadores conferidos): nenhuma oportunidade nova. Pendências C (IFSULDEMINAS FIC IA, IFMS Cursos Livres, IFRS Bento manutenção) seguem sem página oficial legível. Conferidos sem inclusão: IFFar Ed. 296/2026 (técnicos EaD com Informática/Redes, encerrado em 09/10; edital oficial não localizado), IFFar Ed. 326/2026 (pós sem TI), IFFar Ed. 260/2026 e 217/2026 (Profuncionário, sem TI), IFF Ed. 33/2026 (técnicos presenciais no RJ), IF Sudeste MG Ed. 33/2026 (vagas complementares encerradas em 31/08), IFPR 2027 (presencial, encerrado).",
-      "novas": 11,
-      "fontesConsultadas": [
-        "https://portal.ifpe.edu.br/ingresso/ingresso-2027-1-1/",
-        "https://drive.google.com/file/d/1FibzFrBkLKVOzOBwc4jcukpEGsRfQ49Z/view",
-        "https://www.pebsp.com/",
-        "https://www.f5cariri.com.br/",
-        "https://infoeducacao.com.br/",
-        "https://portal.cin.ufpe.br/",
-        "https://www.ifmg.edu.br/portal/noticias/vagas-abertas-em-pos-graduacao-gratuita-em-inteligencia-artificial",
-        "https://www.ifg.edu.br/attachments/article/47733/Edital%20Intelig%C3%AAncia%20Artificial%202026.pdf",
-        "https://www.ifsudestemg.edu.br/noticias/reitoria/2026/9/if-sudeste-mg-publica-novas-vagas-em-edital-de-cursos-tecnicos-a-distancia",
-        "https://www.horabrasil.com.br/?m=0",
-        "https://guiadaposgraduacao.com.br/category/oportunidades/",
-        "https://www.escolavirtual.gov.br/curso/1588",
-        "https://www.escolavirtual.gov.br/curso/1436",
-        "https://portal.ifce.edu.br/cursos/limoeiro-do-norte-informatica-para-internet/",
-        "https://ingresso.ifbaiano.edu.br/concursos/subsequente-ead-catu-2027/",
-        "https://www.ufca.edu.br/noticias/",
-        "https://www.uece.br/noticias/uece-e-dell-oferecem-5-mil-vagas-gratuitas-em-cursos-de-inteligencia-artificial/",
-        "https://portal.ifsuldeminas.edu.br/",
-        "https://portal.nead.uem.br/site/web/images/_459eF3d/20260728_193655-2026_edital_conjunto_14_2026_seap_seti_especializacao_em_inteligencia_artificial_uem_retificado_edital_16_2026docx1.pdf",
-        "https://www.inf.ufrgs.br/site/wp-content/uploads/2026/08/Especializacao-IAA-Edital-de-Selecao-2026.pdf",
-        "https://ingresso.ifbaiano.edu.br/wp-content/uploads/2026/09/Edital-No-12.pdf",
-        "https://www.pebsp.com/?p=50533",
-        "https://www.pebsp.com/?p=51011",
-        "https://www.iffar.edu.br/component/k2/attachments/download/59831/72850c835295e4ce95af9c5d5e768d93",
-        "https://www.iffar.edu.br/component/k2/attachments/download/59463/d7aa7a21f386c32637d180bc91580f7b"
-      ]
     }
   ],
-  "ultimaExecucao": "2026-12-15T17:58:00-03:00"
+  "ultimaExecucao": "2026-12-16T06:58:00-03:00"
 }
