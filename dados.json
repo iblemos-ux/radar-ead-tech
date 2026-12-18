@@ -12602,7 +12602,7 @@
   "verificacoes": [
     {
       "data": "2026-12-18",
-      "resumo": "06h58 (portais Norte e Nordeste: buscas agrupadas por domínio em IFCE, IFRN, IFPB, IFPI, IFBA, IFMA, IFAL, IFS, IFSertãoPE, IFAM, IFPA, IFTO, IFRO, IFAP, IFRR, além de buscas próprias em IFPE, UFPE, UFRPE e UPE; cerca de 30 itens de agregadores conferidos, a maioria por título): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IFNMG Teófilo Otoni 243/244 (já registrado, encerrado), IFSC/IFMG especializações em Educação e Meio Ambiente (sem TI), UnB IA na Pesquisa (já registrado), UFMS Ciência dos Dados 344 (já registrado), SEE-PE técnicos EaD 2027.1 (já registrado), UFRN IA para educadores (2025) e UFPB IA-1 (já registrados). Pendências C revisadas sem mudança: SES-PE IA na Saúde, Recife/AWS, IA para Todos (SECTI-PE) e Redes Complexas (EACH-USP). Não puderam ser lidos: páginas iniciais do PEBSP e da Hora Brasil, notícias da SES-PE e da Prefeitura do Recife. Sem alertas de prazo (7/3/1 dias) hoje.",
+      "resumo": "06h58 (portais Norte e Nordeste: buscas agrupadas por domínio em IFCE, IFRN, IFPB, IFPI, IFBA, IFMA, IFAL, IFS, IFSertãoPE, IFAM, IFPA, IFTO, IFRO, IFAP, IFRR, além de buscas próprias em IFPE, UFPE, UFRPE e UPE; cerca de 30 itens de agregadores conferidos, a maioria por título): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IFNMG Teófilo Otoni 243/244 (já registrado, encerrado), IFSC/IFMG especializações em Educação e Meio Ambiente (sem TI), UnB IA na Pesquisa (já registrado), UFMS Ciência dos Dados 344 (já registrado), SEE-PE técnicos EaD 2027.1 (já registrado), UFRN IA para educadores (2025) e UFPB IA-1 (já registrados). Pendências C revisadas sem mudança: SES-PE IA na Saúde, Recife/AWS, IA para Todos (SECTI-PE) e Redes Complexas (EACH-USP). Não puderam ser lidos: páginas iniciais do PEBSP e da Hora Brasil, notícias da SES-PE e da Prefeitura do Recife. Sem alertas de prazo (7/3/1 dias) hoje. 12h58 (portais Centro-Oeste e Sudeste: buscas agrupadas por domínio em IFB, IF Goiano, IFMS, IFMT, IFG, IFNMG, IFTM, IF Sudeste MG, CEFET-MG, IFMG, IFES, IFSP, IFRJ, IFF, CEFET-RJ, UnB, UFG, UFMS, UFMG, UFOP, UFJF, UFU, UFF, UFRJ, UNIFESP; cerca de 15 itens de agregadores conferidos via busca, pois as páginas iniciais do PEBSP e da Hora Brasil seguem sem leitura direta): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IFSULDEMINAS 246/2026 (já registrado), IFTO IA na Sala de Aula (já registrado, encerrado), IFG Anápolis Esp. IA 44/2026 (já registrado), IFMS cursos livres e técnico 077/2026 (já registrados), IFMG São João Evangelista 1201/2026 (especializações sem TI), IF Sudeste MG especialização técnica 32/2026 (saúde, sem TI), UFG Esp. Sistemas e Agentes Inteligentes e Esp. Gestão de Projetos, BPM e IA (pagas, fora do escopo), UFMG DEDD Edital 2606/2026 (chamada interna, não é curso). Pendências C (IFSC São José IA Generativa, Fiocruz IA na Saúde) buscadas de novo sem fonte oficial nova; mantidas.",
       "novas": 0,
       "fontesConsultadas": [
         "https://www.pebsp.com/?p=52861",
@@ -12611,7 +12611,14 @@
         "https://www.pebsp.com/ufms-ciencia-dados-2027-ead/",
         "https://catracalivre.com.br/educacao/ufrn-abre-40-mil-vagas-em-curso-gratuito-de-inteligencia-artificial/",
         "https://www.unovacursos.com.br/blog/ufpb-lanca-curso-online-e-gratuito-de-ia-inscricoes-abertas-para-formacao-continuada",
-        "Buscas site: em ifce, ifrn, ifpb, ifpi, ifba, ifma, ifal, ifs, ifsertao-pe, ifam, ifpa, ifto, ifro, ifap, ifrr (.edu.br)"
+        "Buscas site: em ifce, ifrn, ifpb, ifpi, ifba, ifma, ifal, ifs, ifsertao-pe, ifam, ifpa, ifto, ifro, ifap, ifrr (.edu.br)",
+        "https://www.pebsp.com/instituto-federal-oferece-curso-de-inteligencia-artificial-para-professores-de-todo-o-brasil/",
+        "https://www.pebsp.com/insituto-federal-abre-vagas-gratuitas-na-especializacao-em-inteligencia-artificial-dcs/",
+        "https://files.cercomp.ufg.br/weby/up/1218/o/Edital_Turma_2_P%C3%B3s_Agentes_Inteligentes.pdf",
+        "https://files.cercomp.ufg.br/weby/up/1218/o/edital-especializacao-iabpm-2026.pdf",
+        "https://www.pebsp.com/?p=52782",
+        "https://www.pebsp.com/?p=52995",
+        "Buscas site: em ifb, ifgoiano, ifms, ifmt, ifg, ifnmg, iftm, ifsudestemg, cefetmg, ifmg, ifes, ifsp, ifrj, iff, cefet-rj, unb, ufg, ufms, ufmg, ufop, ufjf, ufu, uff, ufrj, unifesp (18/12, 12h58)"
       ]
     },
     {
@@ -14355,5 +14362,5 @@
       ]
     }
   ],
-  "ultimaExecucao": "2026-12-18T06:58:00-03:00"
+  "ultimaExecucao": "2026-12-18T12:58:00-03:00"
 }
