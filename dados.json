@@ -9716,7 +9716,7 @@
       "viabilidade": "C",
       "linkEdital": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=30400200&cod_edicao=26001&numseqofeedi=1",
       "linkInscricao": "https://poliusppro.com/",
-      "dataVerificacao": "2026-12-17",
+      "dataVerificacao": "2026-12-19",
       "primeiraDeteccao": "2026-12-14",
       "fontes": [
         "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=30400200&cod_edicao=26001&numseqofeedi=1",
@@ -9733,7 +9733,7 @@
           "data": "2027-03-25"
         }
       ],
-      "observacoes": "15/12 (12h58): oferta confirmada na ficha do Apolo/USP e no site da Poli-USP (inscrições de 07/12/2026 a 24/02/2027, gratuito, 5.000 vagas). Fica em C só porque as fontes oficiais não informam se há aulas ao vivo obrigatórias nem como sai o certificado. Registro detectado em 14/12 por fonte secundária (PEBSP). 15/12 (17h58): busca não trouxe página oficial que informe se as aulas são gravadas ou ao vivo; pendência mantida. 16/12 (12h58): ficha oficial relida: mantém 75% de frequência mínima e não diz se as aulas são ao vivo nem cita certificado. Pendência mantida. 17/12 (12h58): notícia da Poli-USP e cobertura da imprensa buscadas de novo; nenhuma informa se as aulas são ao vivo nem como sai o certificado. Pendência mantida. 17/12 (17h58): fonte secundária (antihype.com.br) cita certificado da USP sem custo, com 75% de frequência, e cerca de 5 h; não diz se as aulas são ao vivo. Falta confirmação oficial. Pendência mantida."
+      "observacoes": "15/12 (12h58): oferta confirmada na ficha do Apolo/USP e no site da Poli-USP (inscrições de 07/12/2026 a 24/02/2027, gratuito, 5.000 vagas). Fica em C só porque as fontes oficiais não informam se há aulas ao vivo obrigatórias nem como sai o certificado. Registro detectado em 14/12 por fonte secundária (PEBSP). 15/12 (17h58): busca não trouxe página oficial que informe se as aulas são gravadas ou ao vivo; pendência mantida. 16/12 (12h58): ficha oficial relida: mantém 75% de frequência mínima e não diz se as aulas são ao vivo nem cita certificado. Pendência mantida. 17/12 (12h58): notícia da Poli-USP e cobertura da imprensa buscadas de novo; nenhuma informa se as aulas são ao vivo nem como sai o certificado. Pendência mantida. 17/12 (17h58): fonte secundária (antihype.com.br) cita certificado da USP sem custo, com 75% de frequência, e cerca de 5 h; não diz se as aulas são ao vivo. Falta confirmação oficial. Pendência mantida. 19/12 (12h58): buscas em poliusppro.com e na imprensa não trouxeram a página oficial deste curso. Indício apenas: outro minicurso gratuito da Poli USP Pro (Gestão Estratégica de TI, ago/2026, segundo guiadoscursos.com) teve aula ao vivo no YouTube com gravação liberada no dia seguinte e certificado com 75% de frequência e nota mínima 7; não confirma o formato deste curso. Pendência mantida."
     },
     {
       "estado": "BA",
@@ -9956,8 +9956,8 @@
       "viabilidade": "C",
       "linkEdital": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=30400201&cod_edicao=26001&numseqofeedi=1",
       "linkInscricao": "https://poliusppro.com/",
-      "dataVerificacao": "2026-12-17",
-      "observacoes": "Dados confirmados na ficha oficial do Apolo/USP. Fica em C só porque a ficha não informa se há aulas ao vivo obrigatórias nem como sai o certificado. Realização de 10/03 a 10/04/2027. 15/12 (17h58): busca não trouxe página oficial que informe se as aulas são gravadas ou ao vivo; pendência mantida. 17/12 (06h58): Hora Brasil (16/12) confirma as datas e 75% de frequência, mas também não diz se as aulas são ao vivo nem cita certificado. Pendência mantida. 17/12 (12h58): notícia da Poli-USP e cobertura da imprensa buscadas de novo; nenhuma informa se as aulas são ao vivo nem como sai o certificado. Pendência mantida.",
+      "dataVerificacao": "2026-12-19",
+      "observacoes": "Dados confirmados na ficha oficial do Apolo/USP. Fica em C só porque a ficha não informa se há aulas ao vivo obrigatórias nem como sai o certificado. Realização de 10/03 a 10/04/2027. 15/12 (17h58): busca não trouxe página oficial que informe se as aulas são gravadas ou ao vivo; pendência mantida. 17/12 (06h58): Hora Brasil (16/12) confirma as datas e 75% de frequência, mas também não diz se as aulas são ao vivo nem cita certificado. Pendência mantida. 17/12 (12h58): notícia da Poli-USP e cobertura da imprensa buscadas de novo; nenhuma informa se as aulas são ao vivo nem como sai o certificado. Pendência mantida. 19/12 (12h58): buscas em poliusppro.com e na imprensa não trouxeram a página oficial deste curso. Indício apenas: outro minicurso gratuito da Poli USP Pro (Gestão Estratégica de TI, ago/2026, segundo guiadoscursos.com) teve aula ao vivo no YouTube com gravação liberada no dia seguinte e certificado com 75% de frequência e nota mínima 7; não confirma o formato deste curso. Pendência mantida.",
       "fontes": [
         "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=30400201&cod_edicao=26001&numseqofeedi=1",
         "https://www.f5cariri.com.br/2026/12/usp-abre-15-mil-vagas-em-tres-cursos.html"
@@ -12602,7 +12602,7 @@
   "verificacoes": [
     {
       "data": "2026-12-19",
-      "resumo": "06h58 (portais Norte e Nordeste: buscas agrupadas por domínio em IFRN, IFPB, IFCE, IFPI, IFMA, IFAL, IFS, IFBA, IF Baiano, IFSertãoPE, IFAC, IFAP, IFAM, IFPA, IFRO, IFRR, IFTO, UFPA, UFAM, UFPE, UFRPE, UPE, UFRN, UFPB, UFC, UFBA, UFMA, UFPI, UFAL, UFS, além de buscas próprias em IFPE (FIC/EaD) e RMR; cerca de 25 itens de agregadores conferidos via busca, pois as páginas iniciais do PEBSP e da Hora Brasil seguem sem leitura direta): nenhuma oportunidade nova. Conferidos e fora do escopo: IF Baiano Bom Jesus da Lapa 56/2026 (Tecnologia em Gestão da TI, presencial noturno na BA, seleção pelo ENEM), IFCE Fortaleza 27/2026 (extensão presencial em Ciência de Dados, encerrada), Ifes/Cefor 102/2026 (Esp. Tecnologias Digitais Aplicadas à Educação, sem foco em IA/dados, encerrada em 17/12), IFPE EaD 22/2026 (Esp. Gestão Pública), USP Encontro USP-Escola IA e Robótica (presencial em SP, encerrado), Porto Digital SAP/ServiceNow (junho, encerrado), UFBA Capacitação em Ciência de Dados (2023), IFTO Araguatins ADS vagas remanescentes (setembro, mesmo curso já registrado). Já registrados: IFPB Esp. Ciência de Dados 29/2026, IF Goiano ADS Cerfor 13/2026, IFSULDEMINAS 246/2026, UFMS ADS/Ciência dos Dados. Situação atualizada para encerrada: IFFar 340/2026 (7 cursos) e USP ICMC Meninas Programadoras. Pendências C tentadas sem fonte oficial nova: IFSC São José IA Generativa e EACH-USP Redes Complexas. Sem alertas de prazo (7/3/1 dias) hoje.",
+      "resumo": "06h58 (portais Norte e Nordeste: buscas agrupadas por domínio em IFRN, IFPB, IFCE, IFPI, IFMA, IFAL, IFS, IFBA, IF Baiano, IFSertãoPE, IFAC, IFAP, IFAM, IFPA, IFRO, IFRR, IFTO, UFPA, UFAM, UFPE, UFRPE, UPE, UFRN, UFPB, UFC, UFBA, UFMA, UFPI, UFAL, UFS, além de buscas próprias em IFPE (FIC/EaD) e RMR; cerca de 25 itens de agregadores conferidos via busca, pois as páginas iniciais do PEBSP e da Hora Brasil seguem sem leitura direta): nenhuma oportunidade nova. Conferidos e fora do escopo: IF Baiano Bom Jesus da Lapa 56/2026 (Tecnologia em Gestão da TI, presencial noturno na BA, seleção pelo ENEM), IFCE Fortaleza 27/2026 (extensão presencial em Ciência de Dados, encerrada), Ifes/Cefor 102/2026 (Esp. Tecnologias Digitais Aplicadas à Educação, sem foco em IA/dados, encerrada em 17/12), IFPE EaD 22/2026 (Esp. Gestão Pública), USP Encontro USP-Escola IA e Robótica (presencial em SP, encerrado), Porto Digital SAP/ServiceNow (junho, encerrado), UFBA Capacitação em Ciência de Dados (2023), IFTO Araguatins ADS vagas remanescentes (setembro, mesmo curso já registrado). Já registrados: IFPB Esp. Ciência de Dados 29/2026, IF Goiano ADS Cerfor 13/2026, IFSULDEMINAS 246/2026, UFMS ADS/Ciência dos Dados. Situação atualizada para encerrada: IFFar 340/2026 (7 cursos) e USP ICMC Meninas Programadoras. Pendências C tentadas sem fonte oficial nova: IFSC São José IA Generativa e EACH-USP Redes Complexas. Sem alertas de prazo (7/3/1 dias) hoje. | 12h58 (portais Centro-Oeste e Sudeste: buscas agrupadas por domínio em IFMG, IFNMG, IFTM, IF Sudeste MG, IFSULDEMINAS, IFG, IF Goiano, IFB, IFMS, IFMT, Ifes, IFSP, IFRJ, IFF, CEFET-MG, CEFET-RJ, UnB, UFG, UFMG, UFJF, UFU, UFF, UFRJ, UFSCar, Unifesp e UFOP; página inicial do PEBSP lida, cerca de 20 itens de agregadores conferidos; Hora Brasil sem leitura direta): nenhuma oportunidade nova. Conferidos e fora do escopo: IFTM Edital 16/2026 vagas remanescentes 2027/1 (ADS, Ciência e Eng. da Computação, Técnico em Informática, Redes e IoT em campi de MG; matéria não indica EaD para cursos de TI e a página oficial não pôde ser lida, tratados como presenciais fora da RMR; inscrições até 22/01/2027), IFBA Ubaitaba Edital 30/2026 (Esp. Tecnologias Digitais para Educação, presencial na BA, sem foco em IA/dados), UFG Esp. Data Science e Estatística Aplicada (paga), IF Sudeste MG 36/2026 (sem TI), UFMG DEDD cursos de educação digital (jan/2026), PEBSP '9 especializações' de 13/12 (sem TI), IFPR técnicos EaD 2027 (cursos não nomeados; fica para a rodada Sul). Já registrados: IFSULDEMINAS 246/2026, IFNMG 243/244/2026, IF Goiano Urutaí 33/2026. Pendências C tentadas sem fonte oficial nova: Poli-USP Governança de TI e IA Generativa nos Negócios.",
       "novas": 0,
       "fontesConsultadas": [
         "buscas agrupadas por domínio em IFs e universidades federais do Norte e Nordeste",
@@ -12611,7 +12611,13 @@
         "ifbaiano.edu.br/unidades/lapa",
         "portal.ifce.edu.br",
         "selecoes.ead.ifpe.edu.br",
-        "computacao.ufba.br"
+        "computacao.ufba.br",
+        "buscas agrupadas por domínio em IFs e universidades federais do Centro-Oeste e Sudeste",
+        "pebsp.com (página inicial)",
+        "pebsp.com/iftm-abre-987-vagas-remanescentes-para-cursos-tecnicos-e-de-graduacao-em-2027-dcs",
+        "pebsp.com/ifba-lanca-especializacao-em-tecnologias-digitais-e-em-relacoes-etnico-raciais-dcs",
+        "files.cercomp.ufg.br (Edital 02/2026 Esp. Data Science, paga)",
+        "guiadoscursos.com (Poli USP Pro)"
       ]
     },
     {
@@ -14359,5 +14365,5 @@
       ]
     }
   ],
-  "ultimaExecucao": "2026-12-19T06:58:00-03:00"
+  "ultimaExecucao": "2026-12-19T12:58:00-03:00"
 }
