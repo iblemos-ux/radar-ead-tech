@@ -12602,7 +12602,7 @@
   "verificacoes": [
     {
       "data": "2026-12-20",
-      "resumo": "06h58 (portais Norte/Nordeste; 11 itens de agregadores conferidos): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IFNMG Teófilo Otoni 243/2026 (já registrado), IFSULDEMINAS 246/2026 (já registrado), IFPE seleção novos campi Bezerros/Goiana/Santa Cruz (técnicos integrados presenciais sem TI), IFPE 41/2026 (já registrado, encerrado), IFSertãoPE FIC Python agro Petrolina (presencial fora da RMR, encerrado), IFCE Fortaleza Edital 27/2026 extensão Ciência de Dados (presencial em Fortaleza, encerrado), PEBSP '9 especializações' de 13/12 (nenhuma de TI/dados), IFAM processo seletivo 2027 (técnicos presenciais), UFPE/UFRPE/UPE (sem extensão de TI nova). Leitura direta das páginas iniciais do PEBSP e do Hora Brasil indisponível nesta execução; agregadores conferidos via itens retornados por busca. Pendência C tentada: SECTI-PE IA para Todos (só fontes secundárias; mantida C). Sem alertas de prazo.",
+      "resumo": "06h58 (portais Norte/Nordeste; 11 itens de agregadores conferidos): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IFNMG Teófilo Otoni 243/2026 (já registrado), IFSULDEMINAS 246/2026 (já registrado), IFPE seleção novos campi Bezerros/Goiana/Santa Cruz (técnicos integrados presenciais sem TI), IFPE 41/2026 (já registrado, encerrado), IFSertãoPE FIC Python agro Petrolina (presencial fora da RMR, encerrado), IFCE Fortaleza Edital 27/2026 extensão Ciência de Dados (presencial em Fortaleza, encerrado), PEBSP '9 especializações' de 13/12 (nenhuma de TI/dados), IFAM processo seletivo 2027 (técnicos presenciais), UFPE/UFRPE/UPE (sem extensão de TI nova). Leitura direta das páginas iniciais do PEBSP e do Hora Brasil indisponível nesta execução; agregadores conferidos via itens retornados por busca. Pendência C tentada: SECTI-PE IA para Todos (só fontes secundárias; mantida C). Sem alertas de prazo. 12h58 (portais CO/SE; 8 itens de agregadores conferidos): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IF Goiano Urutaí 33/2026 Esp. IA (já registrado), IFMS 077/2026 (já registrado, encerrado), IFNMG Teófilo Otoni 243/2026 (já registrado), IFSULDEMINAS 246/2026 e Muzambinho 113/2026 (já registrados), PEBSP '9 especializações' de 13/12 (nenhuma de TI/dados), UFMG Dest 'Análise de dados em aprendizado de máquinas' (pago, fora do escopo) e Especialização em Ciência de Dados UFMG (taxa/edição 2026, encerrada). Pendências C tentadas: USP EACH Redes Complexas com Python e UFMT 31/2026 BCT (sem fonte oficial nova; mantidas). Páginas iniciais do PEBSP e Hora Brasil não puderam ser lidas diretamente. Sem alertas de prazo (alertas só na 1ª execução do dia).",
       "novas": 0,
       "fontesConsultadas": [
         "https://www.pebsp.com/ifpe-abre-240-vagas-em-cursos-tecnicos-nos-novos-campi/",
@@ -12611,7 +12611,14 @@
         "https://www.pebsp.com/?p=52995",
         "https://portal.ifce.edu.br/documents/25060/Fortaleza_Edital_27_2026.pdf",
         "https://www.vestibulandoweb.com.br/vestibular/processo-seletivo-ifam-2027/amp/",
-        "buscas site: ifpe.edu.br, ifce.edu.br, ifrn.edu.br, ifpb.edu.br, ifma.edu.br, ifpi.edu.br, ifal.edu.br, ifs.edu.br, ifba.edu.br, ifam.edu.br, ifpa.edu.br, ifro.edu.br, ifto.edu.br, ifac.edu.br, ifap.edu.br, ufpe.br, ufrpe.br, upe.br"
+        "buscas site: ifpe.edu.br, ifce.edu.br, ifrn.edu.br, ifpb.edu.br, ifma.edu.br, ifpi.edu.br, ifal.edu.br, ifs.edu.br, ifba.edu.br, ifam.edu.br, ifpa.edu.br, ifro.edu.br, ifto.edu.br, ifac.edu.br, ifap.edu.br, ufpe.br, ufrpe.br, upe.br",
+        "https://www.pebsp.com/?p=53408",
+        "https://www.pebsp.com/institutos-federais-tem-mais-de-2-500-vagas-em-cursos-tecnicos-ead-gratuitos/",
+        "https://www.pebsp.com/?p=52906",
+        "https://www.pebsp.com/?p=52862",
+        "https://www.ufmg.br/?p=21412",
+        "https://www.ufmg.br/comunicacao/eventos/cursos/aprendizado-de-maquinas-e-tema-de-curso-on-line-oferecido-pelo-departamento-de-estatistica/",
+        "buscas site: ifmg.edu.br, ifsp.edu.br, ifrj.edu.br, ifg.edu.br, ifb.edu.br, ifmt.edu.br, ifes.edu.br, ufmg.br, ufu.br, ufjf.br, ufop.br, unifesp.br, ufmt.br"
       ]
     },
     {
@@ -14350,5 +14357,5 @@
       ]
     }
   ],
-  "ultimaExecucao": "2026-12-20T06:58:00-03:00"
+  "ultimaExecucao": "2026-12-20T12:58:00-03:00"
 }
