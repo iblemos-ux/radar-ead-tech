@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-21",
+  "atualizadoEm": "2026-12-22",
   "oportunidades": [
     {
       "id": "see-pe-etepac-ead-2027-1-desenvolvimento-sistemas",
@@ -9571,7 +9571,7 @@
       "estado": "CE",
       "area": "Desenvolvimento Web / Programação",
       "edital": "Edital nº 26/2026 IFCE (Processo Seletivo Complementar 2027.1, vagas remanescentes de cursos técnicos) — fonte secundária",
-      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "situacao": "INSCRIÇÕES ENCERRADAS",
       "inscricaoInicio": "2026-12-07",
       "inscricaoFim": "2026-12-21",
       "cargaHoraria": "1.020 h (20% presencial no campus, 80% a distância), 1,5 ano (página oficial do curso em Limoeiro do Norte)",
@@ -9586,7 +9586,7 @@
       "viabilidade": "D",
       "linkEdital": "https://qselecao.ifce.edu.br/download.aspx?cod_arquivo_download=75814",
       "linkInscricao": "https://qselecao.ifce.edu.br",
-      "dataVerificacao": "2026-12-21",
+      "dataVerificacao": "2026-12-22",
       "primeiraDeteccao": "2026-12-10",
       "fontes": [
         "https://www.pebsp.com/ifce-abre-520-vagas-remanescentes-em-cursos-tecnicos-de-13-campi-dcs/",
@@ -9605,14 +9605,14 @@
       "instituicao": "IFCE · Campus Limoeiro do Norte",
       "vagas": "10 (vagas remanescentes, turno noite; fonte secundária)",
       "polos": "Campus Limoeiro do Norte (CE)",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: o PDF do Edital 26/2026 no Q-Seleção (linkEdital) não pôde ser lido automaticamente nesta execução. PEBSP (edital publicado em 04/12/2026) informa inscrições de 07 a 21/12/2026 e resultado final em 08/01/2027. Viabilidade D com base na página oficial do curso (aulas presenciais semanais no campus no Ceará; mesmo curso do registro ifce-22-2026-informatica-internet, oferta anterior). Demais cursos de TI do edital são presenciais (Canindé, Guaramiranga, Iguatu, Jaguaruana, Tauá, Umirim, Paracuru Redes) e ficam fora do escopo. 13/12 (06h58): PEBSP (06/12) repete dados e link oficial (qselecao.ifce.edu.br, cod_arquivo_download=75814), mas a leitura do PDF não foi autorizada; mantido. 21/12 (06h58): o portal do IFCE confirma o Edital 26/2026 (Processo Seletivo Complementar 2027.1, cursos técnicos, multicampi), \"em andamento\", sem detalhar cursos nem datas. Hoje é o último dia de inscrição, segundo fonte secundária. Falta ler o PDF do edital (linkEdital)."
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: o PDF do Edital 26/2026 no Q-Seleção (linkEdital) não pôde ser lido automaticamente nesta execução. PEBSP (edital publicado em 04/12/2026) informa inscrições de 07 a 21/12/2026 e resultado final em 08/01/2027. Viabilidade D com base na página oficial do curso (aulas presenciais semanais no campus no Ceará; mesmo curso do registro ifce-22-2026-informatica-internet, oferta anterior). Demais cursos de TI do edital são presenciais (Canindé, Guaramiranga, Iguatu, Jaguaruana, Tauá, Umirim, Paracuru Redes) e ficam fora do escopo. 13/12 (06h58): PEBSP (06/12) repete dados e link oficial (qselecao.ifce.edu.br, cod_arquivo_download=75814), mas a leitura do PDF não foi autorizada; mantido. 21/12 (06h58): o portal do IFCE confirma o Edital 26/2026 (Processo Seletivo Complementar 2027.1, cursos técnicos, multicampi), \"em andamento\", sem detalhar cursos nem datas. Hoje é o último dia de inscrição, segundo fonte secundária. Falta ler o PDF do edital (linkEdital). 22/12 (06h58): inscrições encerradas em 21/12/2026; situação atualizada."
     },
     {
       "tipo": "Técnico",
       "estado": "CE",
       "area": "Desenvolvimento Web / Programação",
       "edital": "Edital nº 26/2026 IFCE (Processo Seletivo Complementar 2027.1, vagas remanescentes de cursos técnicos) — fonte secundária",
-      "situacao": "AGUARDANDO CONFIRMAÇÃO OFICIAL",
+      "situacao": "INSCRIÇÕES ENCERRADAS",
       "inscricaoInicio": "2026-12-07",
       "inscricaoFim": "2026-12-21",
       "cargaHoraria": "1.020 h (20% presencial no campus, 80% a distância), 1,5 ano (página oficial do curso em Limoeiro do Norte)",
@@ -9627,7 +9627,7 @@
       "viabilidade": "D",
       "linkEdital": "https://qselecao.ifce.edu.br/download.aspx?cod_arquivo_download=75814",
       "linkInscricao": "https://qselecao.ifce.edu.br",
-      "dataVerificacao": "2026-12-21",
+      "dataVerificacao": "2026-12-22",
       "primeiraDeteccao": "2026-12-10",
       "fontes": [
         "https://www.pebsp.com/ifce-abre-520-vagas-remanescentes-em-cursos-tecnicos-de-13-campi-dcs/",
@@ -9646,7 +9646,7 @@
       "instituicao": "IFCE · Campus Paracuru",
       "vagas": "Cadastro de reserva, sem número fixo de vagas (fonte secundária)",
       "polos": "Campus Paracuru (CE)",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: o PDF do Edital 26/2026 no Q-Seleção (linkEdital) não pôde ser lido automaticamente nesta execução. PEBSP (edital publicado em 04/12/2026) informa inscrições de 07 a 21/12/2026 e resultado final em 08/01/2027. Viabilidade D com base na página oficial do curso (aulas presenciais semanais no campus no Ceará; mesmo curso do registro ifce-22-2026-informatica-internet, oferta anterior). Demais cursos de TI do edital são presenciais (Canindé, Guaramiranga, Iguatu, Jaguaruana, Tauá, Umirim, Paracuru Redes) e ficam fora do escopo. Em Paracuru a oferta é só cadastro de reserva. 21/12 (06h58): o portal do IFCE confirma o Edital 26/2026 (Processo Seletivo Complementar 2027.1, cursos técnicos, multicampi), \"em andamento\", sem detalhar cursos nem datas. Hoje é o último dia de inscrição, segundo fonte secundária. Falta ler o PDF do edital (linkEdital)."
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: o PDF do Edital 26/2026 no Q-Seleção (linkEdital) não pôde ser lido automaticamente nesta execução. PEBSP (edital publicado em 04/12/2026) informa inscrições de 07 a 21/12/2026 e resultado final em 08/01/2027. Viabilidade D com base na página oficial do curso (aulas presenciais semanais no campus no Ceará; mesmo curso do registro ifce-22-2026-informatica-internet, oferta anterior). Demais cursos de TI do edital são presenciais (Canindé, Guaramiranga, Iguatu, Jaguaruana, Tauá, Umirim, Paracuru Redes) e ficam fora do escopo. Em Paracuru a oferta é só cadastro de reserva. 21/12 (06h58): o portal do IFCE confirma o Edital 26/2026 (Processo Seletivo Complementar 2027.1, cursos técnicos, multicampi), \"em andamento\", sem detalhar cursos nem datas. Hoje é o último dia de inscrição, segundo fonte secundária. Falta ler o PDF do edital (linkEdital). 22/12 (06h58): inscrições encerradas em 21/12/2026; situação atualizada."
     },
     {
       "id": "ifsc-criciuma-27-2027-informatica-internet",
@@ -10261,8 +10261,8 @@
       "viabilidade": "C",
       "linkEdital": "",
       "linkInscricao": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=860400375&cod_edicao=26004&numseqofeedi=1",
-      "dataVerificacao": "2026-12-21",
-      "observacoes": "Oferta, gratuidade, modalidade a distância e período do curso confirmados na listagem oficial do Apolo/USP. A ficha individual (linkInscricao) não foi lida nesta execução: faltam datas de inscrição, vagas, requisitos e formato das aulas. Na edição 25002 (julho/2025) houve sorteio de 700 vagas e aprovação com pelo menos 6 h de transmissão ao vivo. 16/12 (12h58): listagens oficiais do Apolo/USP confirmam de novo a edição 26004 (01 a 04/02/2027, gratuita, a distância). A ficha (linkInscricao) e a notícia da EACH (www5.each.usp.br) não puderam ser lidas; faltam datas de inscrição. Pendência mantida. 17/12 (12h58): o Hora Brasil (17/12/2026) informa inscrições de 14/12/2026 a 08/01/2027, 1.000 vagas por sorteio em 13/01/2027 e frequência contada só na transmissão ao vivo. Esses dados vêm de fonte secundária: a ficha oficial (linkInscricao) e a página da EACH não puderam ser lidas. Se confirmados, passa a B, por causa das aulas ao vivo. 17/12 (17h58): localizada a página oficial da EACH com a notícia do curso (www5.each.usp.br, avisos-ccex), mas ela retornou erro na leitura, e a ficha do Apolo (linkInscricao) segue sem acesso automático. Pendência mantida. 18/12 (06h58): busca não trouxe a página oficial da EACH nem a ficha do Apolo legível; pendência mantida. 19/12 (06h58): busca não trouxe a página da EACH nem a ficha do Apolo; pendência mantida. 20/12 (17h58): busca não retornou página oficial nova (Apolo/EACH); mantida C. Falta ler a página do curso no sistema Apolo da USP. 21/12 (06h58): a ficha do Apolo (linkInscricao) continua sem leitura automática e a página de notícias da CCEx/EACH não cita o curso. Datas, vagas e regra de frequência seguem só em fonte secundária. Pendência mantida. 21/12 (12h58): nova tentativa de ler a ficha do Apolo sem sucesso. Fonte secundária relida (Hora Brasil, 17/12) repete inscrições até 08/01/2027, sorteio em 13/01 e aulas ao vivo de 01 a 04/02/2027. Pendência mantida.",
+      "dataVerificacao": "2026-12-22",
+      "observacoes": "Oferta, gratuidade, modalidade a distância e período do curso confirmados na listagem oficial do Apolo/USP. A ficha individual (linkInscricao) não foi lida nesta execução: faltam datas de inscrição, vagas, requisitos e formato das aulas. Na edição 25002 (julho/2025) houve sorteio de 700 vagas e aprovação com pelo menos 6 h de transmissão ao vivo. 16/12 (12h58): listagens oficiais do Apolo/USP confirmam de novo a edição 26004 (01 a 04/02/2027, gratuita, a distância). A ficha (linkInscricao) e a notícia da EACH (www5.each.usp.br) não puderam ser lidas; faltam datas de inscrição. Pendência mantida. 17/12 (12h58): o Hora Brasil (17/12/2026) informa inscrições de 14/12/2026 a 08/01/2027, 1.000 vagas por sorteio em 13/01/2027 e frequência contada só na transmissão ao vivo. Esses dados vêm de fonte secundária: a ficha oficial (linkInscricao) e a página da EACH não puderam ser lidas. Se confirmados, passa a B, por causa das aulas ao vivo. 17/12 (17h58): localizada a página oficial da EACH com a notícia do curso (www5.each.usp.br, avisos-ccex), mas ela retornou erro na leitura, e a ficha do Apolo (linkInscricao) segue sem acesso automático. Pendência mantida. 18/12 (06h58): busca não trouxe a página oficial da EACH nem a ficha do Apolo legível; pendência mantida. 19/12 (06h58): busca não trouxe a página da EACH nem a ficha do Apolo; pendência mantida. 20/12 (17h58): busca não retornou página oficial nova (Apolo/EACH); mantida C. Falta ler a página do curso no sistema Apolo da USP. 21/12 (06h58): a ficha do Apolo (linkInscricao) continua sem leitura automática e a página de notícias da CCEx/EACH não cita o curso. Datas, vagas e regra de frequência seguem só em fonte secundária. Pendência mantida. 21/12 (12h58): nova tentativa de ler a ficha do Apolo sem sucesso. Fonte secundária relida (Hora Brasil, 17/12) repete inscrições até 08/01/2027, sorteio em 13/01 e aulas ao vivo de 01 a 04/02/2027. Pendência mantida. 22/12 (06h58): busca sem página oficial nova da EACH/Apolo; pendência mantida (falta ler a ficha do Apolo em linkInscricao).",
       "fontes": [
         "https://uspdigital.usp.br/apolo/apoListarCursoModalidadeTipo?id_modalidade=4",
         "https://uspdigital.usp.br/apolo/apoListarCursoFormato?id_formato=dist",
@@ -12783,7 +12783,7 @@
       ]
     },
     {
-      "dataVerificacao": "2026-12-21",
+      "dataVerificacao": "2026-12-22",
       "primeiraDeteccao": "2026-12-21",
       "marcos": [],
       "id": "ufrn-sedis-2026-ia-educadores-oferta2",
@@ -12810,7 +12810,7 @@
       "viabilidade": "C",
       "linkEdital": "https://www.metropoledigital.ufrn.br/portal/noticias/8023/ufrn-abre-inscri%C3%A7%C3%B5es-para-segunda-turma-do-curso-ia-para-educadores",
       "linkInscricao": "https://sigaa.ufrn.br/sigaa/public/extensao/paginaListaPeriodosInscricoesAtividadesPublico.jsf?aba=p-extensaoCaso",
-      "observacoes": "Prazo e vagas conferidos na lista oficial do SIGAA/UFRN. C porque falta confirmar se o público inclui quem não é estudante nem profissional da educação; confirmado, passa a A. Falta ler a notícia da SEDIS (sedis.ufrn.br, setembro de 2026), que não abriu para leitura automática. 21/12 (12h58): o edital oficial da 1ª oferta (Edital 01/2025 SEDIS/IMD, itens 1.1, 4.2 e 6.4) limitava o público a professores da rede pública e estudantes de licenciatura da UAB, com comprovante de vínculo; a 2ª oferta foi divulgada com público mais amplo. Falta ler a página iaparaeducadores.sedis.ufrn.br, que não abriu, para saber se aceita quem não é estudante nem da educação. Pendência mantida. 21/12 (17h58): Agora RN (maio de 2026) também limita o público citado a trabalhadores em educação e estudantes do ensino médio e superior; a página iaparaeducadores.sedis.ufrn.br segue sem leitura. Pendência mantida.",
+      "observacoes": "Prazo e vagas conferidos na lista oficial do SIGAA/UFRN. C porque falta confirmar se o público inclui quem não é estudante nem profissional da educação; confirmado, passa a A. Falta ler a notícia da SEDIS (sedis.ufrn.br, setembro de 2026), que não abriu para leitura automática. 21/12 (12h58): o edital oficial da 1ª oferta (Edital 01/2025 SEDIS/IMD, itens 1.1, 4.2 e 6.4) limitava o público a professores da rede pública e estudantes de licenciatura da UAB, com comprovante de vínculo; a 2ª oferta foi divulgada com público mais amplo. Falta ler a página iaparaeducadores.sedis.ufrn.br, que não abriu, para saber se aceita quem não é estudante nem da educação. Pendência mantida. 21/12 (17h58): Agora RN (maio de 2026) também limita o público citado a trabalhadores em educação e estudantes do ensino médio e superior; a página iaparaeducadores.sedis.ufrn.br segue sem leitura. Pendência mantida. 22/12 (06h58): busca trouxe só retificações do Edital 01/2025 (1ª oferta) e editais de mediadores; nenhuma página oficial da 2ª oferta com público-alvo. Pendência mantida (falta ler iaparaeducadores.sedis.ufrn.br).",
       "fontes": [
         "https://sigaa.ufrn.br/sigaa/public/extensao/paginaListaPeriodosInscricoesAtividadesPublico.jsf?aba=p-extensaoCaso",
         "https://www.metropoledigital.ufrn.br/portal/noticias/8023/ufrn-abre-inscri%C3%A7%C3%B5es-para-segunda-turma-do-curso-ia-para-educadores",
@@ -13071,6 +13071,20 @@
     }
   ],
   "verificacoes": [
+    {
+      "data": "2026-12-22",
+      "resumo": "06h58 (portais Norte/Nordeste: buscas agrupadas por domínio em IFBA, IFAL, IFS, IFPI, IFPA, IFAM, IFTO, IFRO, IFCE, IFRN, IFPB, IFMA, com buscas próprias em IFPE, UFPE, UFRPE, UPE e IFSertãoPE; cerca de 20 itens de agregadores conferidos via busca, pois a página inicial do PEBSP não teve leitura autorizada): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IFPE novos campi 240/355 vagas (integrados presenciais sem TI), IFSULDEMINAS 229/2026 Informática na Educação e 246/2026 (já registrados), UFC/IFCE Educação Inclusiva (sem TI), ICMC-USP Python e Estatística para Ciência de Dados (edições de jan/2026, pagas), ICMC Codifique (fev/2026, ensino médio), Porto Digital SAP/ServiceNow (junho, encerrado), UEM/UFGD/UFRJ transferência e portador de diploma (presenciais fora da RMR). Situação atualizada para encerrada: IFCE 26/2026 Informática para Internet (Limoeiro e Paracuru). Pendências C tentadas e mantidas: UFRN IA para Educadores e EACH-USP Redes Complexas. UFPE transferência/portador de diploma 2027.1 segue sem edital legível. Sem alertas de prazo (7/3/1 dias) hoje.",
+      "novas": 0,
+      "fontesConsultadas": [
+        "https://www.pebsp.com/informatica-na-educacao-120-vagas-gratuitas-em-especializacao-ead/",
+        "https://www.pebsp.com/?p=52756",
+        "https://www.pebsp.com/3-universidades-federais-com-selecoes-abertas-para-quem-ja-tem-graduacao-5-mil-vagas-abertas/",
+        "https://agencia.fapesp.br/usp-de-sao-carlos-recebe-inscricoes-para-curso-on-line-de-python/56886",
+        "https://agencia.fapesp.br/curso-de-estatistica-e-otimizacao-para-ciencia-de-dados-e-pesquisa-operacional-com-inscricoes-abertas/56960",
+        "https://jornal.usp.br/?p=979961",
+        "https://portaldeprefeitura.com.br/oportunidades/porto digital abre dezenas de vagas em cursos gratuitos de tecnologia/623184/"
+      ]
+    },
     {
       "data": "2026-12-21",
       "resumo": "06h58 (portais Norte/Nordeste: buscas agrupadas por domínio, com buscas próprias em IFPE, UFPE, UFRPE, UPE, IFSertãoPE, IFTO e IFRN; cerca de 25 itens de agregadores conferidos): 9 registros novos. Futuras: UFRPE Ingresso Extra 35/2026, inscrições de 04 a 11/01/2027 (Sistemas de Informação e duas ofertas de Licenciatura em Computação). Aberta: UFRN IA para Educadores, até 31/12. Aguardando confirmação: dois cursos de IA da FFLCH-USP e a especialização do IFTO Araguatins (D). Referência: IFRN Java 46/2025 e Sistemas para Internet 26/2026. Pendências C resolvidas: Fiocruz IA na saúde (C→A) e IFSC São José IA Generativa (C→B). Mantidas em C: MEC/AVAMEC, EACH-USP Redes Complexas e SECTI-PE. A conferir: UFPE, transferência externa e portador de diploma 2027.1 (inscrições de 21/12/2026 a 18/01/2027), não registrada porque os editais não puderam ser lidos e nenhuma fonte confirma vagas em cursos de TI. Conferidos e fora do escopo: UPE Mobilidade Externa 2027.1 (TI só fora da RMR, encerrada), IFSC editais 30 a 34 (sem TI), IFPR Araucária, IMPA Tech (presencial), Eldorado e AWS/DIO (ofertas privadas), Fiocruz violência contra mulheres, IFRR Turismo, CODAI/UFRPE, IF Baiano (abertos já registrados). Não puderam ser lidos: páginas iniciais do PEBSP, Hora Brasil e Guia da Pós, fichas do Apolo/USP, sistema do IFAP e a matéria sobre o IFSP com mil vagas. Sem alertas de prazo (7/3/1 dias) hoje. 12h58 (portais Centro-Oeste/Sudeste: buscas agrupadas por domínio, sem busca individual em cada um; cerca de 25 itens de agregadores conferidos, por busca): nenhuma oportunidade nova aberta; 1 registro de referência (UFFS Erechim, especialização em IA na Educação, encerrada em março, D). Pendências C tentadas e mantidas: Poli-USP Governança de TI e IA Generativa, EACH-USP Redes Complexas e UFRN IA para Educadores. Conferidos e fora do escopo: IFPR 9.740 vagas em técnicos EaD, inscrições de 21/12 a 25/01 (seis cursos, nenhum de TI, segundo o Hora Brasil), IFPB 173/2026 (IA e Informática integrados ao ensino médio, presenciais), IFSC editais 30 a 34 (sem TI), IF Goiano 12/2026 (Alimentos), UFU Ciência de Dados Aplicada, UFG Data Science e UFG IA para Gestão Pública (pagos), UFVJM 47/2026 (graduações presenciais), IFMT Rondonópolis e IFG 22/2026 (FIC presenciais, encerrados), IF Sudeste MG 36/2026 (técnicos EaD, encerrado em 19/10; cursos não identificados na página lida). Já registrados: IF Goiano Urutaí 33/2026 (edital relido, sem retificação) e IFSULDEMINAS 246/2026. Não puderam ser lidos: páginas iniciais do PEBSP, Hora Brasil e Guia da Pós, notícia do IFNMG sobre o processo seletivo 1/2027, catálogo de extensão da Unifesp (SIEX), listas de editais do IFTM e página da UFRJ sobre curso de IA para mulheres. 17h58 (portais Sul e programas nacionais: buscas agrupadas por domínio, sem busca individual em cada um; cerca de 25 itens de agregadores conferidos, por busca): nenhuma oportunidade nova. Pendências C tentadas e mantidas: UFRN IA para Educadores, ESPPE IA na Saúde, EV.G Ética em IA e SECTI-PE. Conferidos e fora do escopo: IFSC editais 30 e 32 (relidos após a retificação de 21/12; sem programação, IA ou dados), IFSC edital 35 (cadastro de reserva de graduação; só o título foi visto, edital não lido), IFPB 173/2026 (integrados presenciais), UFGD pós (sem TI), Unisa cursos de férias (instituição privada), UFPR IA para Professores turma 2027 (inscrições até 31/01; registrada como paga em verificação anterior), Ifes 102/2026 (encerrado), IFCE 1.720 vagas (só professores do CE), IFSul Sistemas para Internet EaD (edital de 2025), Enap Agentes de IA (servidores federais, sem turma aberta). Já registrados: UNIFAP, IFB 24/2026, IFRS Erechim 46/2025, Python da Esalq e IF Goiano Urutaí 33/2026. SEE-PE divulgou hoje o resultado dos técnicos subsequentes presenciais. Não puderam ser lidos: páginas iniciais do PEBSP, Hora Brasil e Guia da Pós, matérias do PEBSP sobre vagas remanescentes (UFVJM/UNIFAL) e sobre 1.830 vagas em federais, notícia do IFPR sobre técnicos EaD e página do vestibular da UNIVESP.",
@@ -14823,37 +14837,7 @@
         "escolavirtual.gov.br",
         "SECTI-PE"
       ]
-    },
-    {
-      "data": "2026-10-23",
-      "resumo": "06h58 (portais Norte/Nordeste por buscas — IFPE, IFSertãoPE, UFPE, UFRPE, UPE, IFRN, IFPB, IFPI, IFAL, IFMA, IF Baiano; 12 itens de agregadores conferidos — PEBSP página inicial e posts de 21 e 22/10; Hora Brasil não lido): +1 FIC EaD do IFSULDEMINAS Muzambinho (IA para Pequenos Negócios, Edital 110/2026, inscrições até 23/10) como AGUARDANDO CONFIRMAÇÃO OFICIAL (C). Pendências C (UFMT 023/2026, IF Baiano Catu 21/2026, IFPA 08/2026, IFSULDEMINAS 113/2026) sem confirmação: PDFs e páginas oficiais não puderam ser lidos. Conferidos e descartados: IFFar Edital 326/2026 pós lato sensu 2027/1 (4 especializações sem TI), demais FIC de Muzambinho (Excel, ferramentas digitais, redes sociais, gestão financeira, inclusão e segurança digital — fora de TI/dados/IA), IF Baiano Xique-Xique (Libras), IFPE Connepi (não é curso). Alertas de prazo: isenção IFPE 41/2026 e pagamento da taxa IFRN 55/2026 em 26/10. 12h58 (portais CO/SE por buscas restritas — IFMG, IFSP, IFES, IFB, IFG, IFNMG, IFSULDEMINAS, IF Sudeste MG, IFTM, IFRJ, IFF, CEFET-RJ, CEFET-MG, IFMT, IFMS, IF Goiano, UFMG, UFOP, UFJF, UFU, UFF, UFRJ, UFSCar, UNIFESP, UnB, UFG, UFMT, UFMS; 14 itens de agregadores conferidos via busca — PEBSP, Hora Brasil, F5 Cariri; páginas iniciais do PEBSP e Hora Brasil não puderam ser lidas diretamente): nenhuma novidade. Itens conferidos já registrados (IFMG Ouro Preto 1100/2026, IFG Anápolis 44/2026, IF Goiano Cerfor 13/2026, UFMS 344/2026, IF Sudeste MG 19/2026, IFRS Bento, IFSULDEMINAS Inconfidentes 50/2026). Descartados: UFG especialização Gestão de Projetos, BPM e IA para Negócios (paga, R$ 10.199,83), Cecierj Aperfeiçoamento em IA para a Educação (público: profissionais da educação; inscrições encerradas em 30/08), UFMT Edital 002/2026 (reopção de polo, só alunos), IFPE editais 163, 165 e 166/2026 Autonomia e Renda (sem cursos de TI). Pendências C (UFMT 023/2026, IFSULDEMINAS Muzambinho 110 e 113/2026, IFRS Bento manutenção) sem confirmação: páginas oficiais seguem sem leitura automática. 17h58 (portais Sul e programas nacionais por buscas restritas — IFSC, IFPR, IFC, IFSul, IFRS, IFFar, UTFPR, UFRGS, UFSC, UFPR, UFSM, UFPel, UAB/CAPES, UNIVESP, CPS, EV.G, SEE-PE; 9 itens de agregadores conferidos via busca — PEBSP; páginas iniciais do PEBSP e Hora Brasil não puderam ser lidas): nenhuma novidade. Descartados: UFMG Esp. Ciências de Dados 2026/2 (paga, mensalidades), UFRGS Esp. IA Avançada 2026 (paga, R$ 19.200), UTFPR Ponta Grossa Esp. IA (Edital 50/2025 via FUNTEF; gratuidade do curso não confirmada), IFRS Sertão Edital 28/2026 (especializações sem TI), UFR Esp. Comunicação/Marketing, IFSULDEMINAS Capacita 238/2026 (presencial no Sul de MG). Pendências C (IFSULDEMINAS 110 e 113/2026, UFMT 023/2026, IFRS Bento manutenção) sem confirmação: páginas oficiais não puderam ser lidas.",
-      "novas": 1,
-      "fontesConsultadas": [
-        "https://www.pebsp.com/",
-        "https://www.pebsp.com/ultimo-dia-7-oportunidades-para-cursos-tecnicos-superiores-e-extensoes-encerram-inscricoes-nesta-sexta/",
-        "https://www.pebsp.com/8-cursos-gratuitos-e-ead-do-ifsuldeminas-abrem-800-vagas/",
-        "https://www.pebsp.com/instituto-federal-abre-140-vagas-em-especializacoes-gratuitas/",
-        "https://www.pebsp.com/?p=51482",
-        "https://www.pebsp.com/?p=51351",
-        "https://www.pebsp.com/6-especializacoes-ead-gratuitas-oferecem-890-vagas-veja-cursos-e-prazos/",
-        "https://www.ifmg.edu.br/portal/noticias/vagas-abertas-em-pos-graduacao-gratuita-em-inteligencia-artificial",
-        "https://www.pebsp.com/insituto-federal-abre-vagas-gratuitas-na-especializacao-em-inteligencia-artificial-dcs/",
-        "https://www.pebsp.com/instituto-federal-abre-450-vagas-para-analise-e-desenvolvimento-de-sistemas-ead/",
-        "https://www.pebsp.com/universidade-federal-abre-inscricoes-para-8-cursos-de-graduacao-ead-sao-2-100-vagas/",
-        "https://www.f5cariri.com.br/2026/10/instituto-federal-abre-1000-vagas-para.html",
-        "https://files.cercomp.ufg.br/weby/up/1218/o/Edital_complementar_Gest%C3%A3o_de_Projetos__BPM_e_IA_para_Neg%C3%B3cios.docx.pdf",
-        "https://extensao.cecierj.edu.br/cursos/aperfeicoamento-uso-etico-de-ferramentas-de-inteligencia-artificial-para-a-educacao/2026/Edital-UEFIAE-2026.pdf",
-        "https://setec.ufmt.br/uploads/files/processoseletivos/2026/BCT/SEI_8824854_Edital_02.pdf",
-        "https://portaldeprefeitura.com.br/oportunidades/ifpe-encerra-inscricoes-150-vagas-cursos-gratuitos-na-sexta-23/634582/",
-        "ifsc.edu.br",
-        "ifpr.edu.br",
-        "ifrs.edu.br",
-        "utfpr.edu.br",
-        "inf.ufrgs.br",
-        "ufmg.br",
-        "pebsp.com"
-      ]
     }
   ],
-  "ultimaExecucao": "2026-12-21T17:58:00-03:00"
+  "ultimaExecucao": "2026-12-22T06:58:00-03:00"
 }
