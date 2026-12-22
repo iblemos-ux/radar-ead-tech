@@ -13073,7 +13073,7 @@
   "verificacoes": [
     {
       "data": "2026-12-22",
-      "resumo": "06h58 (portais Norte/Nordeste: buscas agrupadas por domínio em IFBA, IFAL, IFS, IFPI, IFPA, IFAM, IFTO, IFRO, IFCE, IFRN, IFPB, IFMA, com buscas próprias em IFPE, UFPE, UFRPE, UPE e IFSertãoPE; cerca de 20 itens de agregadores conferidos via busca, pois a página inicial do PEBSP não teve leitura autorizada): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IFPE novos campi 240/355 vagas (integrados presenciais sem TI), IFSULDEMINAS 229/2026 Informática na Educação e 246/2026 (já registrados), UFC/IFCE Educação Inclusiva (sem TI), ICMC-USP Python e Estatística para Ciência de Dados (edições de jan/2026, pagas), ICMC Codifique (fev/2026, ensino médio), Porto Digital SAP/ServiceNow (junho, encerrado), UEM/UFGD/UFRJ transferência e portador de diploma (presenciais fora da RMR). Situação atualizada para encerrada: IFCE 26/2026 Informática para Internet (Limoeiro e Paracuru). Pendências C tentadas e mantidas: UFRN IA para Educadores e EACH-USP Redes Complexas. UFPE transferência/portador de diploma 2027.1 segue sem edital legível. Sem alertas de prazo (7/3/1 dias) hoje.",
+      "resumo": "06h58 (portais Norte/Nordeste: buscas agrupadas por domínio em IFBA, IFAL, IFS, IFPI, IFPA, IFAM, IFTO, IFRO, IFCE, IFRN, IFPB, IFMA, com buscas próprias em IFPE, UFPE, UFRPE, UPE e IFSertãoPE; cerca de 20 itens de agregadores conferidos via busca, pois a página inicial do PEBSP não teve leitura autorizada): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IFPE novos campi 240/355 vagas (integrados presenciais sem TI), IFSULDEMINAS 229/2026 Informática na Educação e 246/2026 (já registrados), UFC/IFCE Educação Inclusiva (sem TI), ICMC-USP Python e Estatística para Ciência de Dados (edições de jan/2026, pagas), ICMC Codifique (fev/2026, ensino médio), Porto Digital SAP/ServiceNow (junho, encerrado), UEM/UFGD/UFRJ transferência e portador de diploma (presenciais fora da RMR). Situação atualizada para encerrada: IFCE 26/2026 Informática para Internet (Limoeiro e Paracuru). Pendências C tentadas e mantidas: UFRN IA para Educadores e EACH-USP Redes Complexas. UFPE transferência/portador de diploma 2027.1 segue sem edital legível. Sem alertas de prazo (7/3/1 dias) hoje. 12h58 (portais Centro-Oeste/Sudeste: buscas agrupadas por domínio em IFMG, IFG, IF Goiano, IFB, IFES, IFSP, IFRJ, IFF, CEFET-MG, CEFET-RJ, IFSULDEMINAS, IFNMG, IFTM, IF Sudeste MG, IFMT, IFMS, UFMG, UFOP, UFJF, UFU, UnB, UFG, UFMT e UFMS; cerca de 15 itens de agregadores conferidos via busca, pois as páginas iniciais do PEBSP e do Hora Brasil não tiveram leitura autorizada): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IF Goiano PS Graduação 2027 (Edital 09/2026, cursos de TI presenciais em GO, inscrições até 10/01/2027), Ifes Cefor Edital 102/2026 (especializações em educação, encerrado em 17/12), UFG INF Sistemas e Agentes Inteligentes e UFRGS IA Avançada (pagas), IFMS 077/2026, IFTO IA na Sala de Aula e IFB CP 11/2026 (já registrados), UFRGS InfoCom (público restrito, fora de TI), CPQD (fonte oficial não localizada; presencial em Campinas). Pendências C tentadas e mantidas: Serpro Introdução à IA (Agência Gov não cita certificado nem carga horária) e Poli USP Governança de TI (página do curso não localizada).",
       "novas": 0,
       "fontesConsultadas": [
         "https://www.pebsp.com/informatica-na-educacao-120-vagas-gratuitas-em-especializacao-ead/",
@@ -13082,7 +13082,13 @@
         "https://agencia.fapesp.br/usp-de-sao-carlos-recebe-inscricoes-para-curso-on-line-de-python/56886",
         "https://agencia.fapesp.br/curso-de-estatistica-e-otimizacao-para-ciencia-de-dados-e-pesquisa-operacional-com-inscricoes-abertas/56960",
         "https://jornal.usp.br/?p=979961",
-        "https://portaldeprefeitura.com.br/oportunidades/porto digital abre dezenas de vagas em cursos gratuitos de tecnologia/623184/"
+        "https://portaldeprefeitura.com.br/oportunidades/porto digital abre dezenas de vagas em cursos gratuitos de tecnologia/623184/",
+        "https://www.pebsp.com/?p=53134",
+        "https://www.pebsp.com/?p=53158",
+        "https://files.cercomp.ufg.br/weby/up/1218/o/Edital_Turma_2_P%C3%B3s_Agentes_Inteligentes.pdf",
+        "https://www.inf.ufrgs.br/site/wp-content/uploads/2026/08/Especializacao-IAA-Edital-de-Selecao-2026.pdf",
+        "https://agenciagov.ebc.com.br/noticias/202608/quer-entender-de-ia-curso-gratuito-do-serpro-apresenta-fundamentos-da-tecnologia",
+        "https://www.ufrgs.br/infocom/?p=4135"
       ]
     },
     {
@@ -14839,5 +14845,5 @@
       ]
     }
   ],
-  "ultimaExecucao": "2026-12-22T06:58:00-03:00"
+  "ultimaExecucao": "2026-12-22T12:58:00-03:00"
 }
