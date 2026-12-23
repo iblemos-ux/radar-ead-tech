@@ -13073,7 +13073,7 @@
   "verificacoes": [
     {
       "data": "2026-12-23",
-      "resumo": "06h58 (portais Norte/Nordeste: buscas agrupadas em IFPE, IFSertãoPE, UFPE, UFRPE, UPE, IFCE, IFRN, IFPB, IFPI, IFMA, IFBA, IF Baiano, IFAL, IFS, IFPA, IFAM, IFTO, IFRO, IFAC, IFAP e IFRR; cerca de 14 itens de agregadores conferidos via busca, pois as páginas iniciais do PEBSP e do Hora Brasil não tiveram leitura autorizada): nenhuma oportunidade nova e nenhum alerta de prazo (7/3/1 dias) hoje. Conferidos e já registrados ou fora do escopo: IF Goiano PROPPI 33/2026, IFSULDEMINAS 246/2026, IFRN 55/2026 (encerrado), UFPE CIn CRIAR Deep Learning (encerrado), UFMA AGEUFMA 22/2026, UFAL Esp. IA Políticas Públicas, IFPE Edital 22/2026 (Esp. Gestão Pública, sem TI), IFRN 62/2026 (especializações sem TI), IFMA técnicos EaD 2026.2 (encerrado em maio; edição 2027.1 não localizada), IFAM/FAEPI 139/2026 (trilha de IA presencial em Manaus, só graduandos; fora do escopo), Qualificar ES (2024). UFRGS IME 'Python e a Matemática de Dados Financeiros': página oficial não abriu para leitura; não registrado. Pendências C tentadas e mantidas: UFRN IA para Educadores (2ª oferta), USP EACH Redes Complexas, IA para Todos (SECTI-PE) e AWS Treina Brasil (Recife).",
+      "resumo": "06h58 (portais Norte/Nordeste: buscas agrupadas em IFPE, IFSertãoPE, UFPE, UFRPE, UPE, IFCE, IFRN, IFPB, IFPI, IFMA, IFBA, IF Baiano, IFAL, IFS, IFPA, IFAM, IFTO, IFRO, IFAC, IFAP e IFRR; cerca de 14 itens de agregadores conferidos via busca, pois as páginas iniciais do PEBSP e do Hora Brasil não tiveram leitura autorizada): nenhuma oportunidade nova e nenhum alerta de prazo (7/3/1 dias) hoje. Conferidos e já registrados ou fora do escopo: IF Goiano PROPPI 33/2026, IFSULDEMINAS 246/2026, IFRN 55/2026 (encerrado), UFPE CIn CRIAR Deep Learning (encerrado), UFMA AGEUFMA 22/2026, UFAL Esp. IA Políticas Públicas, IFPE Edital 22/2026 (Esp. Gestão Pública, sem TI), IFRN 62/2026 (especializações sem TI), IFMA técnicos EaD 2026.2 (encerrado em maio; edição 2027.1 não localizada), IFAM/FAEPI 139/2026 (trilha de IA presencial em Manaus, só graduandos; fora do escopo), Qualificar ES (2024). UFRGS IME 'Python e a Matemática de Dados Financeiros': página oficial não abriu para leitura; não registrado. Pendências C tentadas e mantidas: UFRN IA para Educadores (2ª oferta), USP EACH Redes Complexas, IA para Todos (SECTI-PE) e AWS Treina Brasil (Recife). 12h58 (portais Centro-Oeste/Sudeste: buscas agrupadas por domínio em IFMG, IFSP, IFES, IFG, IF Goiano, IFB, IFRJ, IFF, CEFET-RJ, CEFET-MG, IFMT, IFMS, UFMG, UFOP, UFJF, UFU, UnB, UFG, UFMT e UFMS; cerca de 12 itens de agregadores conferidos via busca, pois a página inicial do PEBSP não teve leitura autorizada): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IFSULDEMINAS 246/2026 (Manutenção e Suporte, registrado), Vestibulinho Etec 2027 EaD (encerrado, registrado), IFSULDEMINAS Muzambinho IA Essencial (encerrado, registrado), Esalq IA na Educação (encerrado, registrado), IFMG Ipatinga 971/2026 Python (presencial em MG, encerrado), UFMG extensão Aprendizado de Máquinas (pago) e cursos DEDD (jan/2026, híbridos, encerrados), UFG Agentes Inteligentes e IA/BPM (pagos). Pendências C tentadas e mantidas: USP EACH Redes Complexas e UFRN IA para Educadores (2ª oferta).",
       "novas": 0,
       "fontesConsultadas": [
         "https://www.pebsp.com/?p=52259",
@@ -13083,7 +13083,10 @@
         "https://www.f5cariri.com.br/2026/11/instituto-federal-abre-inscricoes-para.html",
         "https://blog.pensarcursos.com.br/instituto-federal-oferece-curso-gratuito-de-inteligencia-artificial-com-bolsas-de-ate-r-1-500/",
         "https://agorarn.com.br/ultimas/ufrn-lanca-nova-turma-de-inteligencia-artificial-para-educadores/",
-        "https://guiadoscursos.com/curso-gratuito-de-ia-tem-1-milhao-de-vagas-em-pernambuco/"
+        "https://guiadoscursos.com/curso-gratuito-de-ia-tem-1-milhao-de-vagas-em-pernambuco/",
+        "https://www.pebsp.com/?p=52795",
+        "https://www.ifmg.edu.br/ipatinga/SEI_2866142_Edital_971cursoPython.pdf",
+        "https://www.ufmg.br/?p=16687"
       ]
     },
     {
@@ -14828,5 +14831,5 @@
       ]
     }
   ],
-  "ultimaExecucao": "2026-12-23T06:58:00-03:00"
+  "ultimaExecucao": "2026-12-23T12:58:00-03:00"
 }
