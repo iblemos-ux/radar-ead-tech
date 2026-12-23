@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-22",
+  "atualizadoEm": "2026-12-23",
   "oportunidades": [
     {
       "id": "see-pe-etepac-ead-2027-1-desenvolvimento-sistemas",
@@ -13072,6 +13072,21 @@
   ],
   "verificacoes": [
     {
+      "data": "2026-12-23",
+      "resumo": "06h58 (portais Norte/Nordeste: buscas agrupadas em IFPE, IFSertãoPE, UFPE, UFRPE, UPE, IFCE, IFRN, IFPB, IFPI, IFMA, IFBA, IF Baiano, IFAL, IFS, IFPA, IFAM, IFTO, IFRO, IFAC, IFAP e IFRR; cerca de 14 itens de agregadores conferidos via busca, pois as páginas iniciais do PEBSP e do Hora Brasil não tiveram leitura autorizada): nenhuma oportunidade nova e nenhum alerta de prazo (7/3/1 dias) hoje. Conferidos e já registrados ou fora do escopo: IF Goiano PROPPI 33/2026, IFSULDEMINAS 246/2026, IFRN 55/2026 (encerrado), UFPE CIn CRIAR Deep Learning (encerrado), UFMA AGEUFMA 22/2026, UFAL Esp. IA Políticas Públicas, IFPE Edital 22/2026 (Esp. Gestão Pública, sem TI), IFRN 62/2026 (especializações sem TI), IFMA técnicos EaD 2026.2 (encerrado em maio; edição 2027.1 não localizada), IFAM/FAEPI 139/2026 (trilha de IA presencial em Manaus, só graduandos; fora do escopo), Qualificar ES (2024). UFRGS IME 'Python e a Matemática de Dados Financeiros': página oficial não abriu para leitura; não registrado. Pendências C tentadas e mantidas: UFRN IA para Educadores (2ª oferta), USP EACH Redes Complexas, IA para Todos (SECTI-PE) e AWS Treina Brasil (Recife).",
+      "novas": 0,
+      "fontesConsultadas": [
+        "https://www.pebsp.com/?p=52259",
+        "https://www.pebsp.com/?p=52906",
+        "https://selecoes.ead.ifpe.edu.br/data/files/edital_222026.pdf",
+        "https://portaln10.com.br/educacao/cursos-bolsas/ifrn-50-vagas-sistemas-internet-ead-2027-353116/",
+        "https://www.f5cariri.com.br/2026/11/instituto-federal-abre-inscricoes-para.html",
+        "https://blog.pensarcursos.com.br/instituto-federal-oferece-curso-gratuito-de-inteligencia-artificial-com-bolsas-de-ate-r-1-500/",
+        "https://agorarn.com.br/ultimas/ufrn-lanca-nova-turma-de-inteligencia-artificial-para-educadores/",
+        "https://guiadoscursos.com/curso-gratuito-de-ia-tem-1-milhao-de-vagas-em-pernambuco/"
+      ]
+    },
+    {
       "data": "2026-12-22",
       "resumo": "06h58 (portais Norte/Nordeste: buscas agrupadas por domínio em IFBA, IFAL, IFS, IFPI, IFPA, IFAM, IFTO, IFRO, IFCE, IFRN, IFPB, IFMA, com buscas próprias em IFPE, UFPE, UFRPE, UPE e IFSertãoPE; cerca de 20 itens de agregadores conferidos via busca, pois a página inicial do PEBSP não teve leitura autorizada): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IFPE novos campi 240/355 vagas (integrados presenciais sem TI), IFSULDEMINAS 229/2026 Informática na Educação e 246/2026 (já registrados), UFC/IFCE Educação Inclusiva (sem TI), ICMC-USP Python e Estatística para Ciência de Dados (edições de jan/2026, pagas), ICMC Codifique (fev/2026, ensino médio), Porto Digital SAP/ServiceNow (junho, encerrado), UEM/UFGD/UFRJ transferência e portador de diploma (presenciais fora da RMR). Situação atualizada para encerrada: IFCE 26/2026 Informática para Internet (Limoeiro e Paracuru). Pendências C tentadas e mantidas: UFRN IA para Educadores e EACH-USP Redes Complexas. UFPE transferência/portador de diploma 2027.1 segue sem edital legível. Sem alertas de prazo (7/3/1 dias) hoje. 12h58 (portais Centro-Oeste/Sudeste: buscas agrupadas por domínio em IFMG, IFG, IF Goiano, IFB, IFES, IFSP, IFRJ, IFF, CEFET-MG, CEFET-RJ, IFSULDEMINAS, IFNMG, IFTM, IF Sudeste MG, IFMT, IFMS, UFMG, UFOP, UFJF, UFU, UnB, UFG, UFMT e UFMS; cerca de 15 itens de agregadores conferidos via busca, pois as páginas iniciais do PEBSP e do Hora Brasil não tiveram leitura autorizada): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IF Goiano PS Graduação 2027 (Edital 09/2026, cursos de TI presenciais em GO, inscrições até 10/01/2027), Ifes Cefor Edital 102/2026 (especializações em educação, encerrado em 17/12), UFG INF Sistemas e Agentes Inteligentes e UFRGS IA Avançada (pagas), IFMS 077/2026, IFTO IA na Sala de Aula e IFB CP 11/2026 (já registrados), UFRGS InfoCom (público restrito, fora de TI), CPQD (fonte oficial não localizada; presencial em Campinas). Pendências C tentadas e mantidas: Serpro Introdução à IA (Agência Gov não cita certificado nem carga horária) e Poli USP Governança de TI (página do curso não localizada). 17h58 (portais Sul e programas nacionais: buscas agrupadas em IFRS, IFSul, IFC, IFSC, IFPR, UTFPR, UFPR, UFSC, UFRGS, UFSM, UFPel, FURG, UAB/CAPES, CEDERJ, UNIVESP, EV.G, Aprenda Mais e SEE-PE; cerca de 18 itens de agregadores conferidos via busca, pois as páginas iniciais do PEBSP e do Hora Brasil não tiveram leitura autorizada): nenhuma oportunidade nova. Conferidos e fora do escopo ou já registrados: IFPR Edital 84/2026 (técnicos EaD sem TI: Logística, Meio Ambiente, Segurança do Trabalho, Serviços Públicos, Transações Imobiliárias e Vendas; inscrições 21/12/2026 a 25/01/2027), IFSC especializações 2027/1 (Editais 23 a 26, sem TI), IF Baiano Itapetinga Edital 12/2026 (sem TI), UTFPR UAB Licenciatura em Computação Edital 01/2026 (seleção de mediador, não de alunos), IFPE Palmares extensão IA na produção acadêmica (presencial, só alunos da UPE, encerrado), UFMS 344/2026, IFFar 296/2026, CEDERJ 2027.1 e IFRS Moodle (já registrados). Pendências C tentadas e mantidas: AVAMEC 16073, SES-PE IA na Saúde, IA para Todos (SECTI-PE) e UFPR Aberta 817.",
       "novas": 0,
@@ -14811,45 +14826,7 @@
         "https://portaldeprefeitura.com.br/oportunidades/ifpe-encerra-inscricoes-150-vagas-cursos-gratuitos-na-sexta-23/634582/",
         "buscas site:ifsc.edu.br, ifpr.edu.br, ifc.edu.br, ifsul.edu.br, utfpr.edu.br; UAB/CAPES, UNIVESP, Centro Paula Souza, EV.G, Secretaria de Educação de PE"
       ]
-    },
-    {
-      "data": "2026-10-24",
-      "resumo": "06h59 (portais Norte/Nordeste; 14 itens de agregadores conferidos — PEBSP, Hora Brasil, F5 Cariri, Portal de Prefeitura, VestibulandoWeb): nenhuma novidade. Conferidos e já registrados ou fora do escopo: IFG Anápolis Esp. IA, IFPB Cajazeiras Esp. Ciência de Dados, UFMA Esp. Dados e IA, IFSULDEMINAS Inconfidentes FIC IA, IF Goiano Cerfor 13/2026 ADS, IF Baiano Guanambi 32/2026; descartados: IFRN subsequentes 2027 (presenciais no RN), IFS 2027 (integrados presenciais), IFSertãoPE 114/2026 (TI só presencial integrado), UEMS Vestibular 2027 (presencial no MS), IF Baiano Alagoinhas 21/2026 e Itapetinga 12/2026 (sem TI), IFPE extensão em Olinda (fora de TI), IFMA Esp. Informática na Educação (edital de 2020). Encerradas: IFNMG 1631/2026, IFCE 22/2026, IFSULDEMINAS Muzambinho 110 e 113/2026. Pendências C (IFRS Bento manutenção, IFPA 08/2026, UFMT 023/2026) sem confirmação: páginas oficiais não puderam ser lidas. 12h58 (portais Centro-Oeste/Sudeste; 12 itens de agregadores conferidos — PEBSP, VestibulandoWeb, Midiamax, Folha PE): nenhuma novidade. Conferidos e já registrados ou fora do escopo: IFG Anápolis Esp. IA, IFCE 5/2026 IA, UFMS 344/2026, IFMS cursos livres, UFMT BCT 022/2026 (não é TI); descartados: UFRGS Esp. IA Avançada 2026 e UFMG Esp. Ciência de Dados 2026 (pagas), IF Goiano Rio Verde Téc. Integrado em IA (presencial, edital 2025), UnB/UAB 2027 (sem TI), IFB CP 4/2026 IA na Educação e IFSP Itapetininga MOOCs 10/2026 (encerrados, fora da janela de verificação oficial), UFRRJ extensão IA na Educação (encerrada), bootcamp Santander (privado). Pendências C (UFMT 023/2026, IFMS cursos livres) sem confirmação: páginas oficiais não puderam ser lidas. 17h58 (portais Sul e programas nacionais; 9 itens de agregadores conferidos — PEBSP, F5 Cariri, VestibulandoWeb): nenhuma novidade. Conferidos e já registrados ou fora do escopo: UFMT 023/2026 (2º ciclo IA/Dados/Eng. Software), IFPA PSU 2027 (Edital 08/2026), IFSULDEMINAS Muzambinho 108–115/2026 e Inconfidentes 50/2026 (encerrados), IFCE 5/2026, IFNMG 1631/2026, UTFPR Ponta Grossa Esp. IA (paga); descartados: IFSP Capivari Introdução à IA (edital de 2025). Pendências C (IFRS Bento manutenção, UFMT 023/2026, IFPA 08/2026) sem confirmação: páginas oficiais não puderam ser lidas. 23h10 (a pedido): Edital 55/2026 do IFRN (Sistemas para Internet EaD) conferido de novo no PDF; mantida a viabilidade B (avaliações presenciais em Natal); inscrições terminam em 25/10.",
-      "novas": 0,
-      "fontesConsultadas": [
-        "https://www.pebsp.com/",
-        "https://www.horabrasil.com.br/",
-        "https://portal.ifrn.edu.br/",
-        "https://ingresso.ifbaiano.edu.br/",
-        "https://www.vestibulandoweb.com.br/",
-        "https://portaldeprefeitura.com.br/",
-        "https://www.f5cariri.com.br/",
-        "pebsp.com (buscas)",
-        "vestibulandoweb.com.br",
-        "midiamax.com.br",
-        "inf.ufrgs.br",
-        "ufmg.br",
-        "ps.ifgoiano.edu.br",
-        "buscas site: ifmg, ifsp, ifes, ifb, ifg, ifsudestemg, ifsuldeminas, iftm, ifnmg, ifrj, iff, cefet-rj, cefetmg, ifms, ifmt, ifgoiano, ufmg, ufop, ufjf, ufu, unb, ufg, ufscar, unifesp, uff, ufrj",
-        "ifsc.edu.br",
-        "ifpr.edu.br",
-        "ifrs.edu.br",
-        "ifsul.edu.br",
-        "iffarroupilha.edu.br",
-        "ifc.edu.br",
-        "utfpr.edu.br",
-        "ufpr.br",
-        "ufsc.br",
-        "ufrgs.br",
-        "ufsm.br",
-        "furg.br",
-        "ufpel.edu.br",
-        "UAB/CAPES",
-        "UNIVESP",
-        "escolavirtual.gov.br",
-        "SECTI-PE"
-      ]
     }
   ],
-  "ultimaExecucao": "2026-12-22T17:58:00-03:00"
+  "ultimaExecucao": "2026-12-23T06:58:00-03:00"
 }
