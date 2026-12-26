@@ -10261,8 +10261,8 @@
       "viabilidade": "C",
       "linkEdital": "",
       "linkInscricao": "https://uspdigital.usp.br/apolo/apoObterCurso?cod_curso=860400375&cod_edicao=26004&numseqofeedi=1",
-      "dataVerificacao": "2026-12-25",
-      "observacoes": "Oferta, gratuidade, modalidade a distância e período do curso confirmados na listagem oficial do Apolo/USP. A ficha individual (linkInscricao) não foi lida nesta execução: faltam datas de inscrição, vagas, requisitos e formato das aulas. Na edição 25002 (julho/2025) houve sorteio de 700 vagas e aprovação com pelo menos 6 h de transmissão ao vivo. 16/12 (12h58): listagens oficiais do Apolo/USP confirmam de novo a edição 26004 (01 a 04/02/2027, gratuita, a distância). A ficha (linkInscricao) e a notícia da EACH (www5.each.usp.br) não puderam ser lidas; faltam datas de inscrição. Pendência mantida. 17/12 (12h58): o Hora Brasil (17/12/2026) informa inscrições de 14/12/2026 a 08/01/2027, 1.000 vagas por sorteio em 13/01/2027 e frequência contada só na transmissão ao vivo. Esses dados vêm de fonte secundária: a ficha oficial (linkInscricao) e a página da EACH não puderam ser lidas. Se confirmados, passa a B, por causa das aulas ao vivo. 17/12 (17h58): localizada a página oficial da EACH com a notícia do curso (www5.each.usp.br, avisos-ccex), mas ela retornou erro na leitura, e a ficha do Apolo (linkInscricao) segue sem acesso automático. Pendência mantida. 18/12 (06h58): busca não trouxe a página oficial da EACH nem a ficha do Apolo legível; pendência mantida. 19/12 (06h58): busca não trouxe a página da EACH nem a ficha do Apolo; pendência mantida. 20/12 (17h58): busca não retornou página oficial nova (Apolo/EACH); mantida C. Falta ler a página do curso no sistema Apolo da USP. 21/12 (06h58): a ficha do Apolo (linkInscricao) continua sem leitura automática e a página de notícias da CCEx/EACH não cita o curso. Datas, vagas e regra de frequência seguem só em fonte secundária. Pendência mantida. 21/12 (12h58): nova tentativa de ler a ficha do Apolo sem sucesso. Fonte secundária relida (Hora Brasil, 17/12) repete inscrições até 08/01/2027, sorteio em 13/01 e aulas ao vivo de 01 a 04/02/2027. Pendência mantida. 22/12 (06h58): busca sem página oficial nova da EACH/Apolo; pendência mantida (falta ler a ficha do Apolo em linkInscricao). 24/12 (12h58): a ficha do Apolo (linkInscricao) segue sem leitura automática; pendência mantida (falta ler a ficha oficial para confirmar inscrições até 08/01/2027 e a regra de frequência ao vivo). 25/12 (12h58): a ficha do Apolo (linkInscricao) segue sem leitura automática e a busca não trouxe página oficial da EACH; pendência mantida. 25/12 (17h58): nova tentativa de ler a ficha do Apolo (linkInscricao) sem acesso automático; pendência mantida.",
+      "dataVerificacao": "2026-12-26",
+      "observacoes": "Oferta, gratuidade, modalidade a distância e período do curso confirmados na listagem oficial do Apolo/USP. A ficha individual (linkInscricao) não foi lida nesta execução: faltam datas de inscrição, vagas, requisitos e formato das aulas. Na edição 25002 (julho/2025) houve sorteio de 700 vagas e aprovação com pelo menos 6 h de transmissão ao vivo. 16/12 (12h58): listagens oficiais do Apolo/USP confirmam de novo a edição 26004 (01 a 04/02/2027, gratuita, a distância). A ficha (linkInscricao) e a notícia da EACH (www5.each.usp.br) não puderam ser lidas; faltam datas de inscrição. Pendência mantida. 17/12 (12h58): o Hora Brasil (17/12/2026) informa inscrições de 14/12/2026 a 08/01/2027, 1.000 vagas por sorteio em 13/01/2027 e frequência contada só na transmissão ao vivo. Esses dados vêm de fonte secundária: a ficha oficial (linkInscricao) e a página da EACH não puderam ser lidas. Se confirmados, passa a B, por causa das aulas ao vivo. 17/12 (17h58): localizada a página oficial da EACH com a notícia do curso (www5.each.usp.br, avisos-ccex), mas ela retornou erro na leitura, e a ficha do Apolo (linkInscricao) segue sem acesso automático. Pendência mantida. 18/12 (06h58): busca não trouxe a página oficial da EACH nem a ficha do Apolo legível; pendência mantida. 19/12 (06h58): busca não trouxe a página da EACH nem a ficha do Apolo; pendência mantida. 20/12 (17h58): busca não retornou página oficial nova (Apolo/EACH); mantida C. Falta ler a página do curso no sistema Apolo da USP. 21/12 (06h58): a ficha do Apolo (linkInscricao) continua sem leitura automática e a página de notícias da CCEx/EACH não cita o curso. Datas, vagas e regra de frequência seguem só em fonte secundária. Pendência mantida. 21/12 (12h58): nova tentativa de ler a ficha do Apolo sem sucesso. Fonte secundária relida (Hora Brasil, 17/12) repete inscrições até 08/01/2027, sorteio em 13/01 e aulas ao vivo de 01 a 04/02/2027. Pendência mantida. 22/12 (06h58): busca sem página oficial nova da EACH/Apolo; pendência mantida (falta ler a ficha do Apolo em linkInscricao). 24/12 (12h58): a ficha do Apolo (linkInscricao) segue sem leitura automática; pendência mantida (falta ler a ficha oficial para confirmar inscrições até 08/01/2027 e a regra de frequência ao vivo). 25/12 (12h58): a ficha do Apolo (linkInscricao) segue sem leitura automática e a busca não trouxe página oficial da EACH; pendência mantida. 25/12 (17h58): nova tentativa de ler a ficha do Apolo (linkInscricao) sem acesso automático; pendência mantida. 26/12 (12h58): nova tentativa; a ficha do Apolo/página oficial não pôde ser lida (acesso automático não autorizado) e a busca não trouxe página oficial nova. Pendência mantida.",
       "fontes": [
         "https://uspdigital.usp.br/apolo/apoListarCursoModalidadeTipo?id_modalidade=4",
         "https://uspdigital.usp.br/apolo/apoListarCursoFormato?id_formato=dist",
@@ -12818,7 +12818,7 @@
       ]
     },
     {
-      "dataVerificacao": "2026-12-21",
+      "dataVerificacao": "2026-12-26",
       "primeiraDeteccao": "2026-12-21",
       "marcos": [
         {
@@ -12858,7 +12858,7 @@
       "viabilidade": "C",
       "linkEdital": "https://sce.fflch.usp.br/evento-especial-de-verao-2027",
       "linkInscricao": "https://uspdigital.usp.br/apolo/",
-      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a página da FFLCH (linkEdital) e o cronograma em PDF não puderam ser lidos. Conteúdo de uso e reflexão ética, não de formação técnica. Se confirmado com aulas ao vivo, tende a B.",
+      "observacoes": "Dados de fonte secundária; edital oficial não verificado. Motivo: a página da FFLCH (linkEdital) e o cronograma em PDF não puderam ser lidos. Conteúdo de uso e reflexão ética, não de formação técnica. Se confirmado com aulas ao vivo, tende a B. 26/12 (12h58): nova tentativa; a ficha do Apolo/página oficial não pôde ser lida (acesso automático não autorizado) e a busca não trouxe página oficial nova. Pendência mantida.",
       "fontes": [
         "https://www.pebsp.com/usp-anuncia-100-cursos-de-verao-on-line-e-gratuitos-com-oferta-de-9-mil-vagas-em-2027/",
         "https://www.f5cariri.com.br/2026/12/usp-anuncia-100-cursos-de-verao-on-line.html",
@@ -13106,7 +13106,7 @@
   "verificacoes": [
     {
       "data": "2026-12-26",
-      "resumo": "06h58 (portais Norte/Nordeste: buscas agrupadas em IFPE, IFSertãoPE, UFPE, UFRPE, UPE, IFCE, IFRN, IFPB, IFMA, IFPI, IFAM, IFPA, IFRO, IFTO, IFAC, IFAP, IFRR, IFBA, IFAL, IFS e IF Baiano; cerca de 25 itens de agregadores conferidos via buscas no PEBSP, Hora Brasil, Convergência Digital e Agência FAPESP): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IFPE 2027.1 (Edital 41/2026, registrado), IFRN 55/2026 Sistemas para Internet (registrado), IF Goiano Urutaí esp. IA (registrado), UFPE CIn/CRIAR Deep Learning (registrado), IFCE editais 4/2026 CREAD e 25/2026 Paracuru (seleção de professores/coordenador UAB, não são cursos), IF Baiano Itapetinga/Potiraguá EaD 2027 (já conferido), UnB e UVA/UAB 2027 (sem TI), Porto Digital e IFPE novos campi (já conferidos). Não registrados por falta de página oficial: ICMC-USP 'Desmistificando a IA: PyTorch do Zero' (encerrado em 08/2026) e ICMC-USP/UFERSA IA na Educação Básica (só professores da rede pública, encerrado em 07/2026), ambos só em Agência FAPESP/Convergência Digital. Pendências C tentadas e mantidas: UFRN IA para Educadores (2ª oferta) e MEC/AVAMEC 16073 (sem página oficial legível). Sem alertas de prazo hoje.",
+      "resumo": "06h58 (portais Norte/Nordeste: buscas agrupadas em IFPE, IFSertãoPE, UFPE, UFRPE, UPE, IFCE, IFRN, IFPB, IFMA, IFPI, IFAM, IFPA, IFRO, IFTO, IFAC, IFAP, IFRR, IFBA, IFAL, IFS e IF Baiano; cerca de 25 itens de agregadores conferidos via buscas no PEBSP, Hora Brasil, Convergência Digital e Agência FAPESP): nenhuma oportunidade nova. Conferidos e já registrados ou fora do escopo: IFPE 2027.1 (Edital 41/2026, registrado), IFRN 55/2026 Sistemas para Internet (registrado), IF Goiano Urutaí esp. IA (registrado), UFPE CIn/CRIAR Deep Learning (registrado), IFCE editais 4/2026 CREAD e 25/2026 Paracuru (seleção de professores/coordenador UAB, não são cursos), IF Baiano Itapetinga/Potiraguá EaD 2027 (já conferido), UnB e UVA/UAB 2027 (sem TI), Porto Digital e IFPE novos campi (já conferidos). Não registrados por falta de página oficial: ICMC-USP 'Desmistificando a IA: PyTorch do Zero' (encerrado em 08/2026) e ICMC-USP/UFERSA IA na Educação Básica (só professores da rede pública, encerrado em 07/2026), ambos só em Agência FAPESP/Convergência Digital. Pendências C tentadas e mantidas: UFRN IA para Educadores (2ª oferta) e MEC/AVAMEC 16073 (sem página oficial legível). Sem alertas de prazo hoje. 12h58 (portais Centro-Oeste/Sudeste: buscas agrupadas por domínio em IFMG, IFNMG, IFTM, IFSULDEMINAS, IF Sudeste MG, CEFET-MG, IFG, IF Goiano, IFMS, IFMT, IFSP, IFRJ, IFF, Ifes, UnB, UFG, UFMG, UFJF, UFU, UFF, UFSCar e Unifesp; cerca de 20 itens de agregadores conferidos via buscas no PEBSP, Hora Brasil e F5 Cariri, pois as páginas iniciais não tiveram leitura autorizada): nenhuma oportunidade nova. Conferidos e fora do escopo ou já registrados: IFRJ Edital 80/2026 técnicos EaD 2027 (Metrologia e Brinquedoteca, sem TI), IFB Ceilândia CP 6/2026 FIC 2027.1 (único curso de TI, PlateadosTech+, é para pessoas com 60 anos ou mais e não é EaD), IF Sudeste MG 32/2026 (especializações técnicas em saúde), IFNMG 1723/2026 (já conferido), IFMS 077/2026, IFB CP 11/2026, IF Goiano Urutaí esp. IA, UFG/AKCIT e Qualificar ES (já registrados), IFMG Ipatinga Python 971/2026 (presencial em MG, fora do escopo). Pendências C tentadas e mantidas: EACH-USP Redes Complexas e FFLCH-USP IA generativa (páginas oficiais sem leitura).",
       "novas": 0,
       "fontesConsultadas": [
         "https://www.pebsp.com/",
@@ -13117,7 +13117,10 @@
         "https://ingresso.ifbaiano.edu.br/",
         "https://criar.cin.ufpe.br/",
         "https://agencia.fapesp.br/",
-        "https://convergenciadigital.com.br/"
+        "https://convergenciadigital.com.br/",
+        "https://www.pebsp.com/ifrj-abre-100-vagas-em-cursos-tecnicos-ead-gratuitos-para-2027/",
+        "https://www.f5cariri.com.br/2026/12/instituto-federal-abre-285-vagas-em.html",
+        "https://www.ifmg.edu.br/ipatinga/SEI_2866142_Edital_971cursoPython.pdf"
       ]
     },
     {
@@ -14835,5 +14838,5 @@
       ]
     }
   ],
-  "ultimaExecucao": "2026-12-26T06:58:00-03:00"
+  "ultimaExecucao": "2026-12-26T12:58:00-03:00"
 }
